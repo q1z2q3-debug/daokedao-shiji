@@ -1,8 +1,8 @@
 {
  "version": "0.1.1",
  "total": 130,
- "vols": 1,
- "chapters": 6,
+ "vols": 2,
+ "chapters": 8,
  "list": [
   {
    "key": "sh001-01",
@@ -39,6 +39,18 @@
    "title": "太史公曰",
    "vol": 1,
    "no": 6
+  },
+  {
+   "key": "sh002-01",
+   "title": "禹治水",
+   "vol": 2,
+   "no": 1
+  },
+  {
+   "key": "sh002-02",
+   "title": "禹受禅",
+   "vol": 2,
+   "no": 2
   }
  ]
 }
