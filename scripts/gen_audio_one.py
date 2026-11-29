@@ -34,8 +34,10 @@ def main():
     part = int(m2.group(1)) if m2 else 1
     title = re.sub(r"-p\d$", "", src_name[m.end():])
     if part > 1:
+        title = "%s　第%d段" % (title, part)
+    if part > 1:
         key = key  # 同章多段，输出文件名另定
-    outdir = os.path.join(ROOT, "audio_work", key)
+    outdir = os.path.join(ROOT, "audio_work", key + ("" if part == 1 else "-p%d" % part))
     os.makedirs(outdir, exist_ok=True)
     os.makedirs(CACHE, exist_ok=True)
 
