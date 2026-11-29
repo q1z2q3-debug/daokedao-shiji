@@ -28,8 +28,13 @@ def duration(path):
 def main():
     src_name = sys.argv[1]
     src = os.path.join(ROOT, "audio_src", src_name + ".md")
-    key = src_name.split("-")[0].lower()
-    title = re.sub(r"^SJ\d{3}-", "", src_name)
+    m = re.match(r"SH(\d{3})(?:-(\d{2}))?(?:-p(\d))?-", src_name)
+    key = ("sh%s" % m.group(1)) + ("-%s" % m.group(2) if m.group(2) else "")
+    m2 = re.search(r"-p(\d)$", src_name)
+    part = int(m2.group(1)) if m2 else 1
+    title = re.sub(r"-p\d$", "", src_name[m.end():])
+    if part > 1:
+        key = key  # 同章多段，输出文件名另定
     outdir = os.path.join(ROOT, "audio_work", key)
     os.makedirs(outdir, exist_ok=True)
     os.makedirs(CACHE, exist_ok=True)
@@ -55,11 +60,12 @@ def main():
 
     dest = os.path.join(ROOT, "docs", "audio", key)
     os.makedirs(dest, exist_ok=True)
-    run(["cp", mixed, os.path.join(dest, "lang-du.mp3")])
+    name = "lang-du.mp3" if part == 1 else "lang-du-%d.mp3" % part
+    run(["cp", mixed, os.path.join(dest, name)])
     srt = glob.glob(os.path.join(outdir, "*.srt"))
     if srt:
-        run(["cp", srt[0], os.path.join(dest, "lang-du.srt")])
-    print(f"{key} {title} raw {d:.2f}s -> {duration(os.path.join(dest, 'lang-du.mp3')):.2f}s")
+        run(["cp", srt[0], os.path.join(dest, name.replace(".mp3", ".srt"))])
+    print(f"{key} p{part} {title} raw {d:.2f}s -> {duration(os.path.join(dest, name)):.2f}s")
 
 
 if __name__ == "__main__":

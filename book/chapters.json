@@ -1,12 +1,44 @@
 {
- "version": "0.1.0",
+ "version": "0.1.1",
  "total": 130,
- "count": 1,
- "chapters": [
+ "vols": 1,
+ "chapters": 6,
+ "list": [
   {
-   "no": 1,
-   "key": "sh001",
-   "title": "五帝本纪上"
+   "key": "sh001-01",
+   "title": "黄帝",
+   "vol": 1,
+   "no": 1
+  },
+  {
+   "key": "sh001-02",
+   "title": "帝颛顼",
+   "vol": 1,
+   "no": 2
+  },
+  {
+   "key": "sh001-03",
+   "title": "帝喾",
+   "vol": 1,
+   "no": 3
+  },
+  {
+   "key": "sh001-04",
+   "title": "帝尧",
+   "vol": 1,
+   "no": 4
+  },
+  {
+   "key": "sh001-05",
+   "title": "虞舜",
+   "vol": 1,
+   "no": 5
+  },
+  {
+   "key": "sh001-06",
+   "title": "太史公曰",
+   "vol": 1,
+   "no": 6
   }
  ]
 }
