@@ -1,8 +1,8 @@
 {
- "version": "0.2.1",
+ "version": "0.3.0",
  "total": 130,
  "vols": 3,
- "chapters": 12,
+ "chapters": 14,
  "list": [
   {
    "key": "sh001-01",
@@ -75,6 +75,18 @@
    "title": "汤",
    "vol": 3,
    "no": 2
+  },
+  {
+   "key": "sh003-03",
+   "title": "太甲",
+   "vol": 3,
+   "no": 3
+  },
+  {
+   "key": "sh003-04",
+   "title": "太戊",
+   "vol": 3,
+   "no": 4
   }
  ]
 }
