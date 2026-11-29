@@ -1,8 +1,8 @@
 {
- "version": "0.3.2",
+ "version": "0.4.0",
  "total": 130,
- "vols": 3,
- "chapters": 19,
+ "vols": 4,
+ "chapters": 24,
  "list": [
   {
    "key": "sh001-01",
@@ -117,6 +117,36 @@
    "title": "太史公曰",
    "vol": 3,
    "no": 9
+  },
+  {
+   "key": "sh004-01",
+   "title": "弃",
+   "vol": 4,
+   "no": 1
+  },
+  {
+   "key": "sh004-02",
+   "title": "先公",
+   "vol": 4,
+   "no": 2
+  },
+  {
+   "key": "sh004-03",
+   "title": "古公",
+   "vol": 4,
+   "no": 3
+  },
+  {
+   "key": "sh004-04",
+   "title": "文王",
+   "vol": 4,
+   "no": 4
+  },
+  {
+   "key": "sh004-05",
+   "title": "武王",
+   "vol": 4,
+   "no": 5
   }
  ]
 }
