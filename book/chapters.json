@@ -1,8 +1,8 @@
 {
  "version": "0.2.1",
  "total": 130,
- "vols": 2,
- "chapters": 10,
+ "vols": 3,
+ "chapters": 12,
  "list": [
   {
    "key": "sh001-01",
@@ -63,6 +63,18 @@
    "title": "桀",
    "vol": 2,
    "no": 4
+  },
+  {
+   "key": "sh003-01",
+   "title": "契",
+   "vol": 3,
+   "no": 1
+  },
+  {
+   "key": "sh003-02",
+   "title": "汤",
+   "vol": 3,
+   "no": 2
   }
  ]
 }
