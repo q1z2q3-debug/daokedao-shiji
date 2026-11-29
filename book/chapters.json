@@ -1,8 +1,8 @@
 {
- "version": "0.3.0",
+ "version": "0.3.2",
  "total": 130,
  "vols": 3,
- "chapters": 14,
+ "chapters": 19,
  "list": [
   {
    "key": "sh001-01",
@@ -87,6 +87,36 @@
    "title": "太戊",
    "vol": 3,
    "no": 4
+  },
+  {
+   "key": "sh003-05",
+   "title": "盘庚",
+   "vol": 3,
+   "no": 5
+  },
+  {
+   "key": "sh003-06",
+   "title": "武丁",
+   "vol": 3,
+   "no": 6
+  },
+  {
+   "key": "sh003-07",
+   "title": "武乙",
+   "vol": 3,
+   "no": 7
+  },
+  {
+   "key": "sh003-08",
+   "title": "纣",
+   "vol": 3,
+   "no": 8
+  },
+  {
+   "key": "sh003-09",
+   "title": "太史公曰",
+   "vol": 3,
+   "no": 9
   }
  ]
 }
