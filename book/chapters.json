@@ -1,8 +1,8 @@
 {
- "version": "0.1.1",
+ "version": "0.2.1",
  "total": 130,
  "vols": 2,
- "chapters": 8,
+ "chapters": 10,
  "list": [
   {
    "key": "sh001-01",
@@ -51,6 +51,18 @@
    "title": "禹受禅",
    "vol": 2,
    "no": 2
+  },
+  {
+   "key": "sh002-03",
+   "title": "启",
+   "vol": 2,
+   "no": 3
+  },
+  {
+   "key": "sh002-04",
+   "title": "桀",
+   "vol": 2,
+   "no": 4
   }
  ]
 }
