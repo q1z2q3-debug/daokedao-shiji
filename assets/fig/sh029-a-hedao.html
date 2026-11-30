@@ -1,0 +1,78 @@
+<!--h:600--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>九川水道</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+svg text{font-family:inherit}</style></head>
+<body><div class="wrap"><h1>九川水道</h1><div class="subline">书七　河渠书　导河积石　播为九河　鸿沟郑国　漕渠龙首</div><hr>
+
+<div style="max-width:820px;margin:0 auto">
+<div id="map" style="height:430px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+
+<hr><div class="tip">黄河自积石至勃海，一线东行；鸿沟、郑国、漕渠、龙首四支旁出，点各见原文</div></div>
+<script>const DATA=[{"k": "积石", "x": 86, "y": 118, "t": "河", "say": "道河自積石歷龍門，南到華陰，東下砥柱，及孟津、雒汭，至於大邳。"}, {"k": "龙门", "x": 172, "y": 146, "t": "河", "say": "導河自積石，歷龍門。"}, {"k": "华阴", "x": 252, "y": 176, "t": "河", "say": "南到華陰，東折而東。"}, {"k": "砥柱", "x": 330, "y": 208, "t": "河", "say": "東下砥柱；其後河東守番系言漕更砥柱之限，敗亡甚多。"}, {"k": "孟津", "x": 410, "y": 238, "t": "河", "say": "及孟津、雒汭，至於大邳。"}, {"k": "大邳", "x": 492, "y": 268, "t": "河", "say": "至於大邳；禹以爲河所從來者高，水湍悍，難以行平地。"}, {"k": "大陆", "x": 566, "y": 298, "t": "河", "say": "北載之高地，過降水，至於大陸。"}, {"k": "九河", "x": 646, "y": 326, "t": "河", "say": "播爲九河，同爲逆河，入於勃海。"}, {"k": "勃海", "x": 716, "y": 350, "t": "河", "say": "入於勃海；九川既疏，九澤既灑，諸夏艾安，功施於三代。"}, {"k": "鸿沟", "x": 470, "y": 356, "t": "渠", "say": "滎陽下引河東南爲鴻溝，以通宋、鄭、陳、蔡、曹、衛，與濟、汝、淮、泗會。"}, {"k": "郑国渠", "x": 286, "y": 300, "t": "渠", "say": "鑿涇水自中山西邸瓠口爲渠，並北山，東注洛，三百餘里，欲以溉田。"}, {"k": "漕渠", "x": 366, "y": 336, "t": "渠", "say": "引渭穿渠，起長安，並南山下，至河三百餘里，徑，易漕，度可令三月罷。"}, {"k": "龙首渠", "x": 420, "y": 372, "t": "渠", "say": "穿洛以溉重泉以東萬餘頃故鹵地；岸善崩，乃鑿井，深者四十餘丈，井下相通行水。"}];
+
+const NS='http://www.w3.org/2000/svg';
+const W=760,H=430;
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 430');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='470px';svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+
+svg.appendChild(el('text',{x:380,y:34,'text-anchor':'middle','font-size':11,fill:'#3B3630'},'西　→　东'));
+const main=DATA.filter(d=>d.t==='河');
+let dpath='M '+main[0].x+' '+main[0].y;
+main.slice(1).forEach(d=>{ dpath+=' L '+d.x+' '+d.y; });
+svg.appendChild(el('path',{d:dpath,fill:'none',stroke:'#1B1A17','stroke-width':2.2,'stroke-opacity':.85}));
+
+// 九河分汊
+const jiu=main[main.length-2], hai=main[main.length-1];
+[0,-26,26].forEach(off=>{
+  const x1=jiu.x, y1=jiu.y, x2=hai.x, y2=hai.y+off;
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:'#1B1A17','stroke-width':1,'stroke-opacity':.5}));
+});
+
+const branch=[['鸿沟',470,356],['郑国渠',286,300],['漕渠',366,336],['龙首渠',420,372]];
+branch.forEach(b=>{
+  const src=main.reduce((a,d)=>Math.abs(d.x-b[1])<Math.abs(a.x-b[1])?d:a,main[0]);
+  svg.appendChild(el('path',{d:'M '+src.x+' '+src.y+' Q '+((src.x+b[1])/2)+' '+(src.y+18)+' '+b[1]+' '+b[2],fill:'none',stroke:'#A8843C','stroke-width':1.2,'stroke-dasharray':'6 4'}));
+});
+
+const ABOVE={'积石':1,'华阴':1,'孟津':1,'大陆':1,'勃海':1,'龙门':0,'砥柱':0,'大邳':0,'九河':0};
+DATA.forEach((d,i)=>{
+  const r=(d.t==='河')?6:4.5;
+  const c=el('circle',{cx:d.x,cy:d.y,r,fill:'#F7F4EE',stroke:'#8C2E23','stroke-width':1.2});
+  c.setAttribute('data-i',i); c.style.cursor='pointer'; svg.appendChild(c);
+  if(d.t==='渠'){
+    svg.appendChild(el('line',{x1:d.x-8,y1:d.y,x2:d.x-14,y2:d.y,stroke:'#A8843C','stroke-width':.8}));
+    const t=el('text',{x:d.x-16,y:d.y+4,'text-anchor':'end','font-size':10,fill:'#8C6A3F'},d.k);
+    t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+  }else{
+    const up=ABOVE[d.k], ly=d.y+(up?-17:23);
+    const t=el('text',{x:d.x,y:ly,'text-anchor':'middle','font-size':10.5,fill:'#1B1A17'},d.k);
+    t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+  }
+});
+
+svg.appendChild(el('text',{x:760-8,y:420,'text-anchor':'end','font-size':9,fill:'#7C6D5C'},'—— 河　── 渠'));
+document.getElementById('map').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){
+  const d=DATA[i];
+  panel.innerHTML='<b>'+d.k+'</b>　'+(d.t==='河'?'黄河干流':'支渠')+'<br><span style="color:#3B3630">《河渠书》：「'+d.say+'」</span>';
+}
+svg.addEventListener('click',e=>{
+  const i=e.target.getAttribute && e.target.getAttribute('data-i');
+  if(i!==null && i!==undefined) show(+i);
+});
+show(0);
+</script></body></html>

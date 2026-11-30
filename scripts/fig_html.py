@@ -645,17 +645,17 @@ def sh028_sici():
             {"k": "密畤", "y": -675, "row": 0, "who": "秦宣公", "god": "青帝",
              "say": "秦宣公作密畤於渭南，祭青帝。"},
             {"k": "吴阳上畤", "y": -422, "row": 0, "who": "秦灵公", "god": "黄帝",
-             "say": "秦灵公作吴阳上畤，祭黄帝。"},
+             "say": "秦靈公作吳陽上畤，祭黃帝。"},
             {"k": "吴阳下畤", "y": -422, "row": 0, "who": "秦灵公", "god": "炎帝",
              "say": "作下畤，祭炎帝。"},
             {"k": "北畤", "y": -205, "row": 0, "who": "汉高祖", "god": "黑帝",
              "say": "乃立黑帝祠，命曰北畤。"},
             {"k": "后土祠", "y": -113, "row": 1, "who": "汉武帝", "god": "后土",
-             "say": "始立后土祠汾阴脽丘，如宽舒等议。"},
+             "say": "始立后土祠汾陰脽丘，如寬舒等議。"},
             {"k": "泰畤", "y": -112, "row": 1, "who": "汉武帝", "god": "太一",
-             "say": "令祠官宽舒等具太一祠坛，祠坛放薄忌太一坛。"},
+             "say": "令祠官寬舒等具太一祠壇，祠壇放薄忌太一罈。"},
             {"k": "封禅", "y": -110, "row": 1, "who": "汉武帝", "god": "天／地",
-             "say": "上念诸儒及方士言封禅人人殊，不经，难施行。天子至梁父…"}]
+             "say": "上念諸儒及方士言封禪人人殊，不經，難施行。天子至梁父…"}]
     body = """
 <div style="max-width:780px;margin:0 auto">
 <div id="tl" style="height:430px"></div>
@@ -818,6 +818,203 @@ show(0);
 """
 
 
+def sh029_hedao():
+    data = [
+        {"k": "积石", "x": 86, "y": 118, "t": "河", "say": "道河自積石歷龍門，南到華陰，東下砥柱，及孟津、雒汭，至於大邳。"},
+        {"k": "龙门", "x": 172, "y": 146, "t": "河", "say": "導河自積石，歷龍門。"},
+        {"k": "华阴", "x": 252, "y": 176, "t": "河", "say": "南到華陰，東折而東。"},
+        {"k": "砥柱", "x": 330, "y": 208, "t": "河", "say": "東下砥柱；其後河東守番系言漕更砥柱之限，敗亡甚多。"},
+        {"k": "孟津", "x": 410, "y": 238, "t": "河", "say": "及孟津、雒汭，至於大邳。"},
+        {"k": "大邳", "x": 492, "y": 268, "t": "河", "say": "至於大邳；禹以爲河所從來者高，水湍悍，難以行平地。"},
+        {"k": "大陆", "x": 566, "y": 298, "t": "河", "say": "北載之高地，過降水，至於大陸。"},
+        {"k": "九河", "x": 646, "y": 326, "t": "河", "say": "播爲九河，同爲逆河，入於勃海。"},
+        {"k": "勃海", "x": 716, "y": 350, "t": "河", "say": "入於勃海；九川既疏，九澤既灑，諸夏艾安，功施於三代。"},
+        {"k": "鸿沟", "x": 470, "y": 356, "t": "渠", "say": "滎陽下引河東南爲鴻溝，以通宋、鄭、陳、蔡、曹、衛，與濟、汝、淮、泗會。"},
+        {"k": "郑国渠", "x": 286, "y": 300, "t": "渠", "say": "鑿涇水自中山西邸瓠口爲渠，並北山，東注洛，三百餘里，欲以溉田。"},
+        {"k": "漕渠", "x": 366, "y": 336, "t": "渠", "say": "引渭穿渠，起長安，並南山下，至河三百餘里，徑，易漕，度可令三月罷。"},
+        {"k": "龙首渠", "x": 420, "y": 372, "t": "渠", "say": "穿洛以溉重泉以東萬餘頃故鹵地；岸善崩，乃鑿井，深者四十餘丈，井下相通行水。"},
+    ]
+    body = """
+<div style="max-width:820px;margin:0 auto">
+<div id="map" style="height:430px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+    script = ("const DATA=" + json.dumps(data, ensure_ascii=False) + ";\n" + HD_JS)
+    return page("九川水道", "书七　河渠书　导河积石　播为九河　鸿沟郑国　漕渠龙首", body, script,
+                extra_css="svg text{font-family:inherit}", height=600,
+                tip="黄河自积石至勃海，一线东行；鸿沟、郑国、漕渠、龙首四支旁出，点各见原文")
+
+
+def sh029_kou():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("瓠子堵口", "书七　河渠书　瓠子决兮　沉玉负薪　宣房塞兮", KOU_HTML, height=580,
+                tip="瓠子决口，塞之辄复；沉白马玉璧，负薪填石，卒塞而筑宣房宫")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + KOU_JS + "</script></body></html>")
+    return html
+
+
+HD_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const W=760,H=430;
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 430');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='470px';svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+
+svg.appendChild(el('text',{x:380,y:34,'text-anchor':'middle','font-size':11,fill:'#3B3630'},'西　→　东'));
+const main=DATA.filter(d=>d.t==='河');
+let dpath='M '+main[0].x+' '+main[0].y;
+main.slice(1).forEach(d=>{ dpath+=' L '+d.x+' '+d.y; });
+svg.appendChild(el('path',{d:dpath,fill:'none',stroke:'#1B1A17','stroke-width':2.2,'stroke-opacity':.85}));
+
+// 九河分汊
+const jiu=main[main.length-2], hai=main[main.length-1];
+[0,-26,26].forEach(off=>{
+  const x1=jiu.x, y1=jiu.y, x2=hai.x, y2=hai.y+off;
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:'#1B1A17','stroke-width':1,'stroke-opacity':.5}));
+});
+
+const branch=[['鸿沟',470,356],['郑国渠',286,300],['漕渠',366,336],['龙首渠',420,372]];
+branch.forEach(b=>{
+  const src=main.reduce((a,d)=>Math.abs(d.x-b[1])<Math.abs(a.x-b[1])?d:a,main[0]);
+  svg.appendChild(el('path',{d:'M '+src.x+' '+src.y+' Q '+((src.x+b[1])/2)+' '+(src.y+18)+' '+b[1]+' '+b[2],fill:'none',stroke:'#A8843C','stroke-width':1.2,'stroke-dasharray':'6 4'}));
+});
+
+const ABOVE={'积石':1,'华阴':1,'孟津':1,'大陆':1,'勃海':1,'龙门':0,'砥柱':0,'大邳':0,'九河':0};
+DATA.forEach((d,i)=>{
+  const r=(d.t==='河')?6:4.5;
+  const c=el('circle',{cx:d.x,cy:d.y,r,fill:'#F7F4EE',stroke:'#8C2E23','stroke-width':1.2});
+  c.setAttribute('data-i',i); c.style.cursor='pointer'; svg.appendChild(c);
+  if(d.t==='渠'){
+    svg.appendChild(el('line',{x1:d.x-8,y1:d.y,x2:d.x-14,y2:d.y,stroke:'#A8843C','stroke-width':.8}));
+    const t=el('text',{x:d.x-16,y:d.y+4,'text-anchor':'end','font-size':10,fill:'#8C6A3F'},d.k);
+    t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+  }else{
+    const up=ABOVE[d.k], ly=d.y+(up?-17:23);
+    const t=el('text',{x:d.x,y:ly,'text-anchor':'middle','font-size':10.5,fill:'#1B1A17'},d.k);
+    t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+  }
+});
+
+svg.appendChild(el('text',{x:760-8,y:420,'text-anchor':'end','font-size':9,fill:'#7C6D5C'},'—— 河　── 渠'));
+document.getElementById('map').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){
+  const d=DATA[i];
+  panel.innerHTML='<b>'+d.k+'</b>　'+(d.t==='河'?'黄河干流':'支渠')+'<br><span style="color:#3B3630">《河渠书》：「'+d.say+'」</span>';
+}
+svg.addEventListener('click',e=>{
+  const i=e.target.getAttribute && e.target.getAttribute('data-i');
+  if(i!==null && i!==undefined) show(+i);
+});
+show(0);
+"""
+
+KOU_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:430px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <button id="btnB" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">俯视</button>
+  <span id="read" style="color:#8C2E23">点堤、埽、宫，各见其名</span>
+</div>
+</div>
+"""
+
+KOU_JS = r"""
+const W=()=>stage.clientWidth,H=()=>430;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(38,W()/H(),0.1,500);
+let renderer=null;
+try{
+  renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setSize(W(),H()); stage.appendChild(renderer.domElement);
+}catch(e){ renderer=null; }
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg');
+  sv.setAttribute('viewBox','0 0 760 430'); sv.style.width='100%'; sv.style.height='430px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  sv.appendChild(el('path',{d:'M 70 360 L 180 360 L 205 250 L 545 250 L 570 360 L 690 360',fill:'none',stroke:'#8C6A3F','stroke-width':1.3}));
+  sv.appendChild(el('path',{d:'M 205 250 L 545 250',fill:'none',stroke:'#1B1A17','stroke-width':1.8}));
+  for(let i=0;i<5;i++){
+    sv.appendChild(el('circle',{cx:262+i*38,cy:300,r:16,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+    sv.appendChild(el('line',{x1:262+i*38-10,y1:300,x2:262+i*38+10,y2:300,stroke:'#8C2E23','stroke-width':1}));
+    sv.appendChild(el('line',{x1:262+i*38,y1:290,x2:262+i*38,y2:310,stroke:'#8C2E23','stroke-width':.8}));
+  }
+  sv.appendChild(el('rect',{x:366,y:284,width:64,height:16,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('path',{d:'M 356 284 L 398 258 L 440 284 Z',fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('text',{x:448,y:274,'text-anchor':'start','font-size':10,fill:'#8C2E23'},'宣房宫'));
+  sv.appendChild(el('rect',{x:250,y:286,width:16,height:9,fill:'#EFE9DE',stroke:'#8C2E23','stroke-width':1}));
+  sv.appendChild(el('circle',{cx:276,cy:290,r:6,fill:'none',stroke:'#A8843C','stroke-width':1.2}));
+  sv.appendChild(el('text',{x:196,y:242,'text-anchor':'end','font-size':9.5,fill:'#3B3630'},'沉白马玉璧'));
+  sv.appendChild(el('text',{x:126,y:332,'text-anchor':'middle','font-size':10,fill:'#1B1A17'},'金堤'));
+  sv.appendChild(el('text',{x:624,y:332,'text-anchor':'middle','font-size':10,fill:'#1B1A17'},'金堤'));
+  sv.appendChild(el('text',{x:380,y:396,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'无 WebGL，退为正视白描：埽五捆，塞成而筑宣房宫'));
+  stage.appendChild(sv);
+  btnA.disabled=btnB.disabled=true; btnA.style.opacity=btnB.style.opacity=.4;
+}
+
+if(renderer){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,1.0));
+  const dl=new THREE.DirectionalLight(0xffffff,0.55); dl.position.set(4,9,8); scene.add(dl);
+  const group=new THREE.Group(); scene.add(group);
+  const add=(m,label)=>{m.userData.label=label;group.add(m);return m;};
+  const earth=new THREE.MeshLambertMaterial({color:0x8C7A5E});
+  const dike=new THREE.MeshLambertMaterial({color:0xB9A98A});
+  const rod=new THREE.MeshLambertMaterial({color:0xA8843C});
+  const jade=new THREE.MeshLambertMaterial({color:0xEFE9DE});
+  const roof=new THREE.MeshLambertMaterial({color:0x6B4A2F});
+
+  const ground=new THREE.Mesh(new THREE.BoxGeometry(14,0.2,6),earth); ground.position.y=-0.1; add(ground,'河滩');
+  // 两岸金堤（梯形用两段 box 叠）
+  [[-4.6,0],[4.6,0]].forEach(p=>{
+    const b1=new THREE.Mesh(new THREE.BoxGeometry(3.2,0.8,3.0),dike); b1.position.set(p[0],0.4,p[1]); add(b1,'金堤');
+    const b2=new THREE.Mesh(new THREE.BoxGeometry(2.4,0.7,2.4),dike); b2.position.set(p[0],1.15,p[1]); add(b2,'金堤（堤身）');
+  });
+  // 缺口（中央）与埽：横放圆柱五捆
+  for(let i=0;i<5;i++){
+    const m=new THREE.Mesh(new THREE.CylinderGeometry(0.34,0.34,1.1,12),rod);
+    m.rotation.z=Math.PI/2; m.position.set(-2.0+i*0.98,0.42,0); add(m,'埽　竹落薪柴土石');
+  }
+  const m2=new THREE.Mesh(new THREE.CylinderGeometry(0.34,0.34,1.1,12),rod);
+  m2.rotation.z=Math.PI/2; m2.position.set(-0.6,0.95,0.25); add(m2,'埽（第二层）');
+  // 白马玉璧
+  const horse=new THREE.Mesh(new THREE.BoxGeometry(0.55,0.35,0.22),jade); horse.position.set(-1.8,1.2,0.5); add(horse,'沉白马');
+  const bi=new THREE.Mesh(new THREE.CylinderGeometry(0.28,0.28,0.06,20),jade); bi.position.set(-1.2,1.06,0.6); add(bi,'沉玉璧');
+  // 宣房宫
+  const hall=new THREE.Mesh(new THREE.BoxGeometry(1.4,0.55,1.1),dike); hall.position.set(0,1.55,0); add(hall,'宣房宫');
+  const rf=new THREE.Mesh(new THREE.ConeGeometry(1.05,0.6,4),roof); rf.rotation.y=Math.PI/4; rf.position.set(0,2.1,0); add(rf,'宣房宫　筑于塞上');
+
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);
+  controls.target.set(0,0.8,0); controls.enableDamping=true; controls.dampingFactor=.08;
+  controls.minDistance=9; controls.maxDistance=28;
+  camera.position.set(9,5,10); controls.update();
+
+  const ray=new THREE.Raycaster(), ndc=new THREE.Vector2();
+  renderer.domElement.addEventListener('pointerdown',e=>{
+    const r=renderer.domElement.getBoundingClientRect();
+    ndc.x=((e.clientX-r.left)/r.width)*2-1; ndc.y=-((e.clientY-r.top)/r.height)*2+1;
+    ray.setFromCamera(ndc,camera);
+    const hit=ray.intersectObjects(group.children,true)[0];
+    if(hit){let o=hit.object;while(o&&!o.userData.label)o=o.parent;
+      if(o&&o.userData.label){read.textContent=o.userData.label;read.style.color='#1B1A17';}}
+  });
+  btnA.onclick=()=>{camera.position.set(9,5,10);controls.target.set(0,0.8,0);controls.update();};
+  btnB.onclick=()=>{camera.position.set(0,12,0.2);controls.target.set(0,0.5,0);controls.update();};
+  function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+  tick();
+  addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -827,6 +1024,8 @@ FIGS = {
     "sh027-b-hunyi": sh027_hunyi,
     "sh028-a-fentan": sh028_fentan,
     "sh028-b-sici": sh028_sici,
+    "sh029-a-hedao": sh029_hedao,
+    "sh029-b-kou": sh029_kou,
 }
 
 
