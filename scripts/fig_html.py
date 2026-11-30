@@ -1458,6 +1458,137 @@ show(5);
 """
 
 
+def sh033_jinteng():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("金縢之匮", "世家三　鲁周公世家　以旦代某之身　纳其策于金縢之匮", JT_HTML, height=520,
+                tip="金縢之匮：匮、册、縢、缄四事；周公祝于三王，愿以身代武王，缄书藏匮，成王后开乃泣")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + JT_JS + "</script></body></html>")
+    return html
+
+
+def sh033_lishen():
+    return page("礼之沉", "世家三　鲁周公世家　公室—三桓—陪臣—外兵　四阶下沉", LS_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "公室", "say": "隐公摄位，公子挥弑之；桓公死于齐；庄公卒而庆父连弑般与湣公——君位已不能自保。"},
+                    {"k": "三桓", "say": "襄公十一年，三桓氏分为三军。季氏与郈氏斗鸡，季平子怒而攻之，昭公出奔，死于乾侯。"},
+                    {"k": "陪臣", "say": "定公五年，季平子卒，阳虎私怒，囚季桓子，与盟，乃舍之。鲁国之政，遂在陪臣。"},
+                    {"k": "外兵", "say": "齐伐鲁取郓、取三邑；吴王夫差伐齐至缯，征百牢于鲁；越灭吴，鲁亦随之。礼之国，终屈于兵。"},
+                ], ensure_ascii=False) + ";\n" + LS_JS,
+                height=500, tip="公室、三桓、陪臣、外兵四阶；阶愈下而愈窄，礼之秩序一层少一层；点一阶见本文")
+
+
+JT_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:400px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <span id="read" style="color:#8C2E23">点匮、册、縢、缄，各见其名</span>
+</div>
+</div>
+"""
+
+JT_JS = r"""
+const W=()=>stage.clientWidth,H=()=>400;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(34,W()/H(),0.1,500);
+let renderer=null;
+try{renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(W(),H());stage.appendChild(renderer.domElement);}catch(e){renderer=null;}
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg'); sv.setAttribute('viewBox','0 0 760 400');
+  sv.style.width='100%'; sv.style.height='400px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  sv.appendChild(el('rect',{x:190,y:150,width:380,height:104,fill:'none',stroke:'#1B1A17','stroke-width':1.4}));
+  sv.appendChild(el('line',{x1:190,y1:172,x2:570,y2:172,stroke:'#1B1A17','stroke-width':1}));
+  [330,380,430].forEach(x=>sv.appendChild(el('line',{x1:x,y1:178,x2:x,y2:248,stroke:'#7C6D5C','stroke-width':.9,'stroke-dasharray':'3 4'})));
+  [272,488].forEach(x=>sv.appendChild(el('line',{x1:x,y1:150,x2:x,y2:254,stroke:'#8C6A3F','stroke-width':3.2})));
+  sv.appendChild(el('rect',{x:352,y:190,width:56,height:44,fill:'#F3EFE7',stroke:'#8C2E23','stroke-width':1.2}));
+  sv.appendChild(el('text',{x:380,y:219,'text-anchor':'middle','font-size':9,fill:'#8C2E23'},'缄'));
+  sv.appendChild(el('text',{x:380,y:132,'text-anchor':'middle','font-size':15,fill:'#1B1A17','letter-spacing':6},'金縢'));
+  sv.appendChild(el('text',{x:202,y:278,'font-size':10,fill:'#8C2E23'},'匮'));
+  sv.appendChild(el('text',{x:272,y:278,'text-anchor':'middle','font-size':10,fill:'#8C6A3F'},'縢'));
+  sv.appendChild(el('text',{x:380,y:278,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'缄'));
+  sv.appendChild(el('text',{x:488,y:278,'text-anchor':'middle','font-size':10,fill:'#8C6A3F'},'縢'));
+  sv.appendChild(el('text',{x:560,y:278,'text-anchor':'end','font-size':10,fill:'#3B3630'},'册'));
+  sv.appendChild(el('text',{x:380,y:322,'text-anchor':'middle','font-size':10.5,fill:'#3B3630'},'「以旦代某之身……纳其策于金縢之匮」'));
+  sv.appendChild(el('text',{x:380,y:356,'text-anchor':'middle','font-size':9.5,fill:'#7C6D5C'},'无 WebGL，退为侧视白描'));
+  stage.appendChild(sv); btnA.style.display='none'; read.textContent='白描：匮、册、縢、缄';
+}
+
+if(renderer){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,1.05));
+  const dl=new THREE.DirectionalLight(0xffffff,0.55); dl.position.set(4,9,8); scene.add(dl);
+  const wood=new THREE.MeshStandardMaterial({color:0x8A6A44,metalness:.15,roughness:.7});
+  const gold=new THREE.MeshStandardMaterial({color:0xB08C3A,metalness:.72,roughness:.32});
+  const g=new THREE.Group();
+  const body=new THREE.Mesh(new THREE.BoxGeometry(3.2,1.0,1.9),wood); body.position.y=0.5; g.add(body);
+  const lid=new THREE.Mesh(new THREE.BoxGeometry(3.32,0.18,2.0),wood); lid.position.y=1.09; g.add(lid);
+  [-0.85,0.85].forEach(x=>{
+    const band=new THREE.Mesh(new THREE.BoxGeometry(0.12,1.34,2.06),gold); band.position.set(x,0.6,0); g.add(band);
+    const band2=new THREE.Mesh(new THREE.BoxGeometry(0.12,0.16,2.12),gold); band2.position.set(x,1.12,0); g.add(band2);
+  });
+  const seal=new THREE.Mesh(new THREE.CylinderGeometry(0.20,0.20,0.10,28),gold);
+  seal.rotation.x=Math.PI/2; seal.position.set(0,0.62,1.00); g.add(seal);
+  const sealIn=new THREE.Mesh(new THREE.BoxGeometry(0.44,0.44,0.06),gold); sealIn.position.set(0,0.62,0.99); g.add(sealIn);
+  g.position.y=-0.55; scene.add(g);
+  const base=new THREE.Mesh(new THREE.BoxGeometry(4.6,0.14,3.0),new THREE.MeshStandardMaterial({color:0xD8CEBD,roughness:.9}));
+  base.position.y=-0.62; scene.add(base);
+
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);
+  controls.enableDamping=true; controls.dampingFactor=.08; controls.minDistance=3.5; controls.maxDistance=13;
+  camera.position.set(2.6,3.2,5.0); controls.target.set(0,-0.1,0); controls.update();
+  btnA.onclick=()=>{camera.position.set(2.6,3.2,5.0);controls.target.set(0,-0.1,0);controls.update();};
+  renderer.domElement.addEventListener('pointerdown',()=>{read.textContent='匮藏册，縢束匮，缄封之：史官所守，人不欲知';read.style.color='#1B1A17';});
+  function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+  tick();
+  addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+LS_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="map" style="height:460px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+
+LS_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 460');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='460px';svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+const COLS=['#2A2721','#4A4238','#6E3A2E','#8C2E23'];
+const ROWS=[{x:100,right:656,y:64,k:'公室',sub:'隐·桓·庄·闵·僖·文'},
+{ x:100,right:566,y:158,k:'三桓',sub:'季孙·孟孙·叔孙'},
+{ x:100,right:468,y:252,k:'陪臣',sub:'阳虎'},
+{ x:100,right:362,y:346,k:'外兵',sub:'齐·吴·越'}];
+
+svg.appendChild(el('text',{x:80,y:34,'font-size':10.5,fill:'#7C6D5C'},'鲁之权力，四阶下沉；阶愈下，所余愈窄'));
+ROWS.forEach((r,i)=>{
+  const h=74, d=(r.right-r.x);
+  const g=el('g',{}); g.setAttribute('data-i',i); g.style.cursor='pointer';
+  g.appendChild(el('rect',{x:r.x,y:r.y,width:d,height:h,fill:COLS[i],'fill-opacity':.06,stroke:COLS[i],'stroke-width':1.2}));
+  g.appendChild(el('rect',{x:r.x,y:r.y,width:d,height:4,fill:COLS[i]}));
+  g.appendChild(el('text',{x:r.x+16,y:r.y+34,'font-size':15,fill:COLS[i],'letter-spacing':3},r.k));
+  g.appendChild(el('text',{x:r.x+16,y:r.y+56,'font-size':10.5,fill:'#3B3630'},r.sub));
+  if(i>0) g.appendChild(el('line',{x1:r.x,y1:r.y,x2:r.x,y2:r.y-20,stroke:COLS[i],'stroke-width':1,'stroke-dasharray':'4 4'}));
+  svg.appendChild(g);
+});
+svg.appendChild(el('text',{x:80,y:440,'font-size':9.5,fill:'#7C6D5C'},'数据依《鲁周公世家》本文；点一阶，见其行事。'));
+document.getElementById('map').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){const d=DATA[i];panel.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+svg.addEventListener('click',e=>{const g=e.target.closest?e.target.closest('g'):null;const i=g&&g.getAttribute('data-i');if(i!==null&&i!==undefined&&i!=='')show(+i);});
+show(0);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1475,6 +1606,8 @@ FIGS = {
     "sh031-b-shixi": sh031_shixi,
     "sh032-a-daobi": sh032_daobi,
     "sh032-b-tianshi": sh032_tianshi,
+    "sh033-a-jinteng": sh033_jinteng,
+    "sh033-b-lishen": sh033_lishen,
 }
 
 
