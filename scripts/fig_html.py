@@ -4538,6 +4538,191 @@ def sh052_yifen():
                 height=620, tip="三格：食七十城、分齐为七、唯二国存；大封同姓，及后分裂")
 
 
+# -*- coding: utf-8 -*-
+GR_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="gr" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23" stroke="none">一　爭功</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 288 L244 288" stroke-width="0.8"/>
+      <path d="M108 210 L108 252 M116 208 L116 252 M124 208 L124 252 M132 208 L132 252" stroke-width="0.7"/>
+      <path d="M108 222 L132 222 M108 240 L132 240" stroke-width="0.45"/>
+      <path d="M100 252 L140 252 L140 258 L100 258 Z" stroke-width="0.9"/>
+      <path d="M104 258 L104 286 M136 258 L136 286" stroke-width="0.7"/>
+      <circle cx="186" cy="212" r="6.5"/>
+      <path d="M178 221 L194 221 L190 282 L182 282 Z" stroke-width="0.9"/>
+      <path d="M194 228 L206 242" stroke-width="0.6"/>
+      <path d="M206 286 L206 226" stroke-width="1"/>
+      <path d="M199 236 L213 236 L213 224 L206 216 L199 224 Z" stroke-width="0.8"/>
+      <circle cx="228" cy="220" r="6.5"/>
+      <path d="M220 229 L236 229 L233 282 L223 282 Z" stroke-width="0.9"/>
+      <path d="M220 236 L212 248" stroke-width="0.6"/>
+    </g>
+    <text x="120" y="198" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">文墨</text>
+    <text x="142" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">未嘗有汗馬之勞</text>
+    <text x="142" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">徒持文墨議論，顧反居上</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23" stroke="none">二　獵喻</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 288 L480 288" stroke-width="0.8"/>
+      <path d="M296 264 Q316 252 340 256 Q352 260 352 270 L348 280 Q326 284 304 282 Z" stroke-width="1"/>
+      <circle cx="356" cy="264" r="7"/>
+      <path d="M352 258 L348 250 L356 252" stroke-width="0.7"/>
+      <path d="M356 271 L360 268" stroke-width="0.5"/>
+      <path d="M298 282 L300 288 M310 283 L312 288 M334 283 L336 288 M346 281 L348 288" stroke-width="0.7"/>
+      <path d="M298 258 Q288 248 284 240" stroke-width="0.8"/>
+      <path d="M388 274 Q394 262 404 264 Q412 268 410 276 Q400 282 390 280 Z" stroke-width="0.9"/>
+      <path d="M404 262 Q406 252 400 250 M408 264 Q412 254 406 252" stroke-width="0.7"/>
+      <path d="M410 272 L416 270" stroke-width="0.5"/>
+      <path d="M372 284 Q378 278 386 278 M380 286 Q386 280 392 282" stroke-width="0.4"/>
+      <circle cx="446" cy="222" r="6.5"/>
+      <path d="M438 231 L454 231 L450 282 L442 282 Z" stroke-width="0.9"/>
+      <path d="M454 236 L462 224" stroke-width="0.6"/>
+      <path d="M462 286 L462 202" stroke-width="1"/>
+      <path d="M462 206 L448 214 L462 226 Z" stroke-width="0.8"/>
+    </g>
+    <text x="330" y="248" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">犬</text>
+    <text x="400" y="250" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">兔</text>
+    <text x="440" y="196" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">發蹤指示</text>
+    <text x="380" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">追殺獸兔者，狗也</text>
+    <text x="380" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">發蹤指示獸處者，人也</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23" stroke="none">三　位次第一</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M516 288 L684 288" stroke-width="0.5"/>
+      <path d="M516 288 L516 276 L540 276 L540 264 L566 264 L566 254 L676 254 L676 288" stroke-width="1"/>
+      <circle cx="618" cy="204" r="7"/>
+      <path d="M610 214 L626 214 L622 254 L614 254 Z" stroke-width="1"/>
+      <path d="M626 220 L638 232" stroke-width="0.6"/>
+      <path d="M608 226 L598 224 M608 232 L598 230" stroke-width="0.9"/>
+      <path d="M650 250 Q654 240 664 242 Q670 248 666 254 Q656 256 650 252 Z" stroke-width="0.9"/>
+      <path d="M672 254 Q676 244 686 246 Q692 252 688 258 Q678 260 672 256 Z" stroke-width="0.9"/>
+    </g>
+    <text x="592" y="228" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">劍</text>
+    <text x="660" y="272" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">履</text>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">賜帶劍履上殿</text>
+    <text x="618" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">入朝不趨　蕭何第一</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+GR_JS = r"""
+const svg=document.getElementById("gr"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+ZQ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="zq" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23" stroke="none">一　遣子孫</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 288 L244 288" stroke-width="0.8"/>
+      <path d="M70 288 L70 214 M118 288 L118 214" stroke-width="1"/>
+      <path d="M64 214 L124 214 L124 206" stroke-width="0.8"/>
+      <path d="M70 236 L118 236" stroke-width="0.4"/>
+      <text x="94" y="204" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">關中</text>
+      <circle cx="150" cy="222" r="6"/>
+      <path d="M143 231 L157 231 L154 284 L147 284 Z" stroke-width="0.9"/>
+      <circle cx="172" cy="228" r="5.5"/>
+      <path d="M167 236 L177 236 L175 284 L169 284 Z" stroke-width="0.9"/>
+      <path d="M157 238 L167 242" stroke-width="0.5"/>
+      <path d="M198 288 L198 200" stroke-width="1"/>
+      <path d="M198 204 L182 214 L198 226 Z" stroke-width="0.8"/>
+    </g>
+    <text x="160" y="212" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">子孫昆弟</text>
+    <text x="142" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">遣子孫昆弟能勝兵者</text>
+    <text x="142" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">悉詣軍所，上必益信君</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23" stroke="none">二　讓封</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 288 L480 288" stroke-width="0.8"/>
+      <rect x="292" y="196" width="46" height="46" stroke-width="1"/>
+      <path d="M292 218 L338 218 M292 242 L338 242" stroke-width="0.4"/>
+      <path d="M304 196 L304 186 L326 186 L326 196" stroke-width="0.9"/>
+      <path d="M304 186 L304 178 L326 178 L326 186" stroke-width="0.7"/>
+      <text x="315" y="228" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">酂</text>
+      <path d="M346 226 Q358 208 374 198" stroke-width="0.8"/>
+      <path d="M374 198 L380 204 M368 202 L372 210" stroke-width="0.5"/>
+      <text x="356" y="192" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">讓</text>
+      <path d="M386 252 L422 252 L422 278 L386 278 Z" stroke-width="0.9"/>
+      <path d="M392 252 L392 278 M416 252 L416 278" stroke-width="0.4"/>
+      <path d="M386 258 Q380 258 380 264 Q380 270 386 270" stroke-width="0.5"/>
+      <circle cx="440" cy="246" r="6"/><circle cx="440" cy="246" r="2"/>
+      <circle cx="452" cy="258" r="6"/><circle cx="452" cy="258" r="2"/>
+      <circle cx="440" cy="270" r="6"/><circle cx="440" cy="270" r="2"/>
+      <path d="M446 248 Q452 250 452 252 M446 266 Q452 262 452 264" stroke-width="0.4"/>
+    </g>
+    <text x="420" y="240" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">家財佐軍</text>
+    <text x="380" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">召平獨弔：「禍自此始」</text>
+    <text x="380" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">讓封勿受，以私財佐軍</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23" stroke="none">三　自污</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M516 288 L724 288" stroke-width="0.8"/>
+      <path d="M532 200 L608 200 L608 268 L532 268 Z" stroke-width="1"/>
+      <path d="M532 216 L608 216 M532 232 L608 232 M548 200 L548 268 M566 200 L566 268 M584 200 L584 268" stroke-width="0.5"/>
+      <text x="570" y="252" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">田 券</text>
+      <circle cx="646" cy="238" r="9"/>
+      <circle cx="646" cy="238" r="2.5"/>
+      <circle cx="666" cy="248" r="9"/>
+      <circle cx="666" cy="248" r="2.5"/>
+      <circle cx="638" cy="264" r="9"/>
+      <circle cx="638" cy="264" r="2.5"/>
+      <path d="M646 228 Q654 226 662 240 M666 238 Q660 244 652 262" stroke-width="0.4"/>
+      <text x="652" y="230" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">錢</text>
+    </g>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">多買田地，賤貰貸以自汙</text>
+    <text x="618" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">上心乃安　而民遮道上書</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+ZQ_JS = r"""
+const svg=document.getElementById("zq"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+def sh053_gongren():
+    return page("功人功狗", "世家二十三　蕭相國世家　文墨　獵喻　位次第一", GR_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　争功","say":"汉五年，既杀项羽，定天下，论功行封。群臣争功，岁余功不决。高祖以萧何功最盛，封为酂侯，所食邑多。功臣皆曰「臣等身被坚执锐，多者百余战，少者数十合，攻城略地，大小各有差。今萧何未尝有汗马之劳，徒持文墨议论，不战，顾反居臣等上，何也」？"},
+                    {"k":"二　猎喻","say":"高帝曰「诸君知猎乎」？曰「知之」。「知猎狗乎」？曰「知之」。高帝曰「夫猎，追杀兽兔者狗也，而发踪指示兽处者人也。今诸君徒能得走兽耳，功狗也。至如萧何，发踪指示，功人也。且诸君独以身随我，多者两三人。今萧何举宗数十人皆随我，功不可忘也」。群臣皆莫敢言。"},
+                    {"k":"三　位次第一","say":"列侯毕已受封，及奏位次，皆曰「平阳侯曹参身被七十创，攻城略地，功最多，宜第一」。上心欲何第一。关内侯鄂君进曰「……陛下虽数亡山东，萧何常全关中以待陛下，此万世之功也……柰何欲以一旦之功而加万世之功哉！萧何第一，曹参次之」。高祖曰「善」。于是乃令萧何，赐带剑履上殿，入朝不趋。"},
+                ], ensure_ascii=False) + ";\n" + GR_JS,
+                height=620, tip="三格：争功、猎喻、位次第一；功人非功狗")
+
+def sh053_ziqu():
+    return page("三计一狱", "世家二十三　蕭相國世家　遣子孫　讓封佐軍　買田自汙", ZQ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　遣子孙","say":"汉三年，汉王与项羽相距京索之间，上数使使劳苦丞相。鲍生谓丞相曰「王暴衣露盖，数使使劳苦君者，有疑君心也。为君计，莫若遣君子孙昆弟能胜兵者悉诣军所，上必益信君」。于是何从其计，汉王大说。"},
+                    {"k":"二　让封","say":"汉十一年，陈豨反，高祖自将。淮阴侯谋反关中，吕后用萧何计诛之。上使使拜丞相何为相国，益封五千户，令卒五百人一都尉为相国卫。诸君皆贺，召平独吊，曰「祸自此始矣……愿君让封勿受，悉以家私财佐军，则上心说」。相国从其计，高帝乃大喜。"},
+                    {"k":"三　自污","say":"汉十二年秋，黥布反，上自将击之，数使使问相国何为。客有说相国曰「君灭族不久矣……今君胡不多买田地，贱贳贷以自污？上心乃安」。于是相国从其计，上乃大说。上罢布军归，民道遮行上书，言相国贱强买民田宅数千万。"},
+                ], ensure_ascii=False) + ";\n" + ZQ_JS,
+                height=620, tip="三格：遣子孙、让封佐军、买田自污；三计皆自污，一狱因真言")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -4594,6 +4779,8 @@ FIGS = {
     "sh051-a-liujia": sh051_liujia,
     "sh052-a-gengtian": sh052_gengtian,
     "sh052-b-yifen": sh052_yifen,
+    "sh053-a-gongren": sh053_gongren,
+    "sh053-b-ziqu": sh053_ziqu,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
