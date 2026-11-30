@@ -269,6 +269,38 @@ def hou_di():
 
 FIGS["sh018-a-hou-di"] = hou_di
 
+def wu_yuan():
+    s = head("侯者五源", "表七　惠景间侯者年表　孝惠讫孝景五十载　封者九十有余", "十九")
+    src = [("追修高祖遗功臣", "旧勋未封"), ("从代来", "文帝自代入"), ("吴楚之劳", "景帝平七国"),
+           ("诸侯子弟若肺腑", "支庶分封"), ("外国归义", "降王来附")]
+    bx, bw, bh, gap = 96, 176, 36, 10
+    y0 = 166
+    for i, (a, b) in enumerate(src):
+        y = y0 + i * (bh + gap)
+        s.append('<rect x="%d" y="%d" width="%d" height="%d" fill="none" stroke="%s" stroke-width="0.8"/>' % (bx, y, bw, bh, INK))
+        s.append(t(bx + bw / 2, y + 16, a, 8.4, INK, "middle", "bold"))
+        s.append(t(bx + bw / 2, y + 30, b, 7.2, DARK, "middle"))
+        s.append(line(bx + bw, y + bh / 2, 352, y + bh / 2, 0.4, LIGHT))
+        s.append(line(352, y + bh / 2, 372, 300, 0.4, LIGHT))
+    s.append('<rect x="372" y="252" width="150" height="96" fill="none" stroke="%s" stroke-width="1.0"/>' % RED)
+    s.append(t(447, 286, "惠景五十载", 9.2, INK, "middle", "bold"))
+    s.append(t(447, 306, "封者九十有余", 9.2, RED, "middle", "bold"))
+    s.append(t(447, 326, "咸表始终", 7.6, DARK, "middle"))
+    s.append(line(522, 300, 556, 300, 0.5, GOLD))
+    s.append(t(566, 292, "吕氏诸吕", 8.2, DARK, "left"))
+    s.append(t(566, 308, "亦在其中，后皆诛", 7.6, DARK, "left"))
+    s.append(t(566, 326, "便侯之封，长沙之余", 7.6, DARK, "left"))
+    s.append(line(60, 414, 700, 414, 0.3, GOLD))
+    s.append(t(380, 438, "高祖八异姓王　→　独长沙全　→　禅五世无嗣绝　→　泽流枝庶", 8.6, DARK, "middle"))
+    s.append(t(380, 462, "著令甲，称其忠；毋功而侯者数人", 7.8, DARK, "middle"))
+    s.append(t(380, 486, "五源同流，皆当世仁义成功之著者", 9.0, RED, "middle", "bold", 0.4))
+    s.append(t(380, 514, "图 · 五源", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh019-a-wu-yuan"] = wu_yuan
+
+
 
 
 
