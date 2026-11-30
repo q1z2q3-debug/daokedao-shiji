@@ -5053,6 +5053,185 @@ def sh055_santui():
                 height=620, tip="三格：辞三万户而取留、未尝特将、辟谷从赤松")
 
 
+# -*- coding: utf-8 -*-
+C56A_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="cp" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　反間</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M56 250 L232 250 L232 258 L56 258 Z" stroke-width="1"/>
+      <path d="M64 258 L64 286 M112 258 L112 286 M160 258 L160 286 M216 258 L216 286" stroke-width="0.6"/>
+      <path d="M72 214 L108 214 L104 240 L76 240 Z" stroke-width="1.2"/>
+      <path d="M66 214 L114 214" stroke-width="0.8"/>
+      <path d="M72 214 L72 202 L86 202 L86 214 M94 214 L94 202 L108 202 L108 214" stroke-width="0.8"/>
+      <path d="M76 240 L76 250 M96 240 L96 250 M86 240 L86 252" stroke-width="0.8"/>
+      <path d="M78 226 L102 226" stroke-width="0.4"/>
+      <path d="M156 236 L196 236 L192 248 L160 248 Z" stroke-width="1"/>
+      <path d="M152 236 L200 236" stroke-width="0.7"/>
+      <path d="M162 248 L162 254 L186 254 L186 248 Z" stroke-width="0.7"/>
+      <path d="M168 242 L184 242" stroke-width="0.3"/>
+    </g>
+    <text x="89" y="192" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">太牢</text>
+    <text x="176" y="226" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">草具</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">詳驚曰「吾以為亞父使，乃項王使」</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">更以惡草具進楚使</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　雲夢</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M292 274 Q306 266 320 274 M296 284 Q312 276 328 284" stroke-width="0.5"/>
+      <path d="M436 274 Q450 266 464 274 M432 284 Q448 276 464 284" stroke-width="0.5"/>
+      <path d="M352 262 L418 262 L418 274 L352 274 Z" stroke-width="1.1"/>
+      <path d="M344 240 L426 240 L420 250 L350 250 Z" stroke-width="1"/>
+      <path d="M396 250 L396 262 M352 262 L338 250 M418 262 L432 250" stroke-width="0.7"/>
+      <path d="M384 262 L384 214" stroke-width="0.9"/>
+      <path d="M354 214 Q384 198 414 214" stroke-width="1"/>
+      <path d="M384 200 L384 214 M368 206 L384 214 M400 206 L384 214" stroke-width="0.4"/>
+      <circle cx="384" cy="198" r="2.5"/>
+      <circle cx="360" cy="282" r="9"/><circle cx="410" cy="282" r="9"/>
+      <circle cx="360" cy="282" r="2"/><circle cx="410" cy="282" r="2"/>
+      <path d="M432 240 L440 190" stroke-width="0.8"/>
+      <path d="M440 192 L468 200 L440 208 Z" stroke-width="0.8"/>
+    </g>
+    <text x="424" y="204" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">華蓋</text>
+    <text x="454" y="182" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">漢</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">弟出偽遊雲夢，會諸侯於陳</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">此特一力士之事耳</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　平城</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M576 286 L576 232 L648 232 L648 286" stroke-width="1.2"/>
+      <path d="M576 232 L576 220 L592 220 L592 232 M602 232 L602 220 L618 220 L618 232 M628 232 L628 220 L644 220 L644 232" stroke-width="0.8"/>
+      <path d="M576 244 L648 244" stroke-width="0.4"/>
+      <path d="M596 286 L596 262 Q603 254 610 262 L610 286" stroke-width="0.8"/>
+      <path d="M540 286 L540 250 Q540 232 556 232 Q572 232 572 250 L572 286" stroke-width="1"/>
+      <path d="M548 286 Q550 272 560 272 Q566 272 566 286" stroke-width="0.7"/>
+      <path d="M652 286 L652 250 Q652 232 668 232 Q684 232 684 250 L684 286" stroke-width="1"/>
+      <path d="M660 286 Q662 272 672 272 Q678 272 678 286" stroke-width="0.7"/>
+      <path d="M694 286 L694 258 Q694 242 706 242 Q718 242 718 258 L718 286" stroke-width="0.9"/>
+      <path d="M700 286 Q701 274 709 274 Q713 274 713 286" stroke-width="0.6"/>
+      <path d="M520 214 L546 226 M518 240 L544 248" stroke-width="0.5"/>
+      <path d="M700 200 L676 216 M714 208 L690 222" stroke-width="0.5"/>
+    </g>
+    <text x="612" y="212" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">白登</text>
+    <text x="518" y="228" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">穹廬</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">卒至平城，為匈奴所圍，七日不得食</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">其計祕，世莫得聞</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+C56B_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="cz" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　醇酒</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M104 286 Q94 258 102 232 L138 232 Q146 258 136 286" stroke-width="1.2"/>
+      <path d="M98 232 L142 232 L142 224 L98 224 Z" stroke-width="0.9"/>
+      <path d="M102 244 L94 236 M138 244 L146 236" stroke-width="0.6"/>
+      <path d="M98 224 L98 216 L110 216" stroke-width="0.6"/>
+      <path d="M164 258 L176 258 L173 244 L167 244 Z" stroke-width="0.9"/>
+      <path d="M176 250 Q182 250 182 254" stroke-width="0.5"/>
+      <path d="M196 264 L208 264 L205 250 L199 250 Z" stroke-width="0.9"/>
+      <path d="M208 256 Q214 256 214 260" stroke-width="0.5"/>
+      <path d="M56 198 L232 198" stroke-width="0.8"/>
+      <path d="M64 204 L64 286 M80 204 L80 286 M96 204 L96 286 M196 204 L196 286 M212 204 L212 286 M228 204 L228 286" stroke-width="0.4" stroke-dasharray="7 6"/>
+    </g>
+    <text x="120" y="272" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">醇酒</text>
+    <text x="144" y="184" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">帷</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">日飲醇酒，戲婦女</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">平聞，日益甚</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　讓相</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M292 232 L344 232 L344 282 L292 282 Z" stroke-width="1.2"/>
+      <path d="M300 232 L300 220 L336 220 L336 232" stroke-width="1"/>
+      <path d="M314 220 L314 232" stroke-width="0.5"/>
+      <path d="M412 244 L452 244 L452 282 L412 282 Z" stroke-width="1.1"/>
+      <path d="M420 244 L420 234 L444 234 L444 244" stroke-width="0.8"/>
+      <path d="M348 256 L370 256" stroke-width="0.9"/>
+      <path d="M364 250 L372 256 L364 262" stroke-width="0.9"/>
+    </g>
+    <text x="318" y="264" font-size="10" fill="#8C2E23" text-anchor="middle" stroke="none">右</text>
+    <text x="432" y="270" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">左</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">願以右丞相讓勃</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">乃謝病</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　分職</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M526 246 L556 246 L556 282 L526 282 Z" stroke-width="0.9"/>
+      <path d="M532 246 L532 238 L550 238 L550 246" stroke-width="0.6"/>
+      <path d="M596 240 L634 240 L634 282 L596 282 Z" stroke-width="1.2"/>
+      <path d="M604 240 L604 230 L626 230 L626 240" stroke-width="0.8"/>
+      <path d="M668 246 L698 246 L698 282 L668 282 Z" stroke-width="0.9"/>
+      <path d="M674 246 L674 238 L692 238 L692 246" stroke-width="0.6"/>
+    </g>
+    <text x="541" y="272" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">廷尉</text>
+    <text x="615" y="268" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">宰相</text>
+    <text x="683" y="272" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">治粟</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">苟各有主者，而君所主者何事也</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">上佐天子理陰陽，下育萬物之宜</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+C56A_JS = r"""
+const svg=document.getElementById("cp"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+C56B_JS = r"""
+const svg=document.getElementById("cz"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh056_sanji():
+    return page("三計", "世家二十六　陳丞相世家　反間　雲夢　平城", C56A_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　反间","say":"项王使使至汉。汉王为太牢具，举进。见楚使，即详惊曰「吾以为亚父使，乃项王使」！复持去，更以恶草具进楚使。楚使归，具以报项王，项王果大疑亚父。亚父疽发背而死。"},
+                    {"k":"二　云梦","say":"平曰「古者天子巡狩，会诸侯。南方有云梦，陛下弟出伪游云梦，会诸侯于陈。陈，楚之西界，信闻天子以好出游，其势必无事而郊迎谒。谒，而陛下因禽之，此特一力士之事耳」。"},
+                    {"k":"三　平城","say":"其明年，以护军中尉从攻反者韩王信于代。卒至平城，为匈奴所围，七日不得食。高帝用陈平奇计，使单于阏氏，围以得开。高帝既出，其计秘，世莫得闻。"},
+                ], ensure_ascii=False) + ";\n" + C56A_JS,
+                height=620, tip="三格：反间·伪游云梦·平城解围")
+
+def sh056_sanzi():
+    return page("三自處", "世家二十六　陳丞相世家　醇酒　讓相　分職", C56B_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　醇酒","say":"吕媭常以前陈平为高帝谋执樊哙，数谗曰「陈平为相非治事，日饮醇酒，戏妇女」。陈平闻，日益甚。吕太后闻之，私独喜，面质吕媭于陈平曰「儿妇人口不可用，顾君与我何如耳」。"},
+                    {"k":"二　让相","say":"孝文帝立，以为太尉勃亲以兵诛吕氏，功多；陈平欲让勃尊位，乃谢病。平曰「高祖时，勃功不如臣平；及诛诸吕，臣功亦不如勃。愿以右丞相让勃」。于是以绛侯勃为右丞相，位次第一；平徙为左丞相，位次第二。"},
+                    {"k":"三　分职","say":"上问左丞相平。平曰「有主者」。上曰「主者谓谁？」平曰「陛下即问决狱，责廷尉；问钱谷，责治粟内史」。上曰「苟各有主者，而君所主者何事也？」平曰「宰相者，上佐天子理阴阳，顺四时，下育万物之宜，外镇抚四夷诸侯，内亲附百姓，使卿大夫各得任其职焉」。"},
+                ], ensure_ascii=False) + ";\n" + C56B_JS,
+                height=620, tip="三格：醇酒自污·让右丞相·宰相分职")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -5115,6 +5294,8 @@ FIGS = {
     "sh054-b-qingjing": sh054_qingjing,
     "sh055-a-sanwu": sh055_sanwu,
     "sh055-b-santui": sh055_santui,
+    "sh056-a-sanji": sh056_sanji,
+    "sh056-b-sanzi": sh056_sanzi,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
