@@ -1859,6 +1859,136 @@ show(2);
 """
 
 
+def sh036_gua():
+    return page("卦得观之否", "世家六　陈杞世家　周太史过陈　以周易筮之　此其代陈有国乎", GUA_HTML,
+                GUA_JS, height=430,
+                tip="观之否：观卦六四变而为否；断辞「非此其身，在其子孙」，陈完之后为田齐")
+
+
+def sh036_erwang():
+    return page("二王之后", "世家六　陈杞世家　陈奉舜祀　杞奉禹祀　陈亡前478　杞亡前445", EW_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "胡公封陈", "y": "前1046", "lane": "chen", "side": 1,
+                     "say": "周武王克殷纣，乃复求舜后，得妫满，封之于陈，以奉帝舜祀，是为胡公。"},
+                    {"k": "筮得观之否", "y": "前672", "lane": "chen", "side": 1,
+                     "say": "厉公二年，生子敬仲完。周太史过陈，使以《周易》筮之，卦得观之否：此其代陈有国乎？不在此，其在异国；非此其身，在其子孙。"},
+                    {"k": "夏姬之乱·楚庄复陈", "y": "前599", "lane": "chen", "side": -1,
+                     "say": "灵公与孔宁、仪行父皆通于夏姬，衷其衣以戏于朝。征舒伏弩厩门射杀灵公。楚庄王伐陈，诛征舒而县陈，申叔时不贺，乃迎灵公太子午于晋而立之，复君陈如故。"},
+                    {"k": "楚灵灭陈·平王复陈", "y": "前534", "lane": "chen", "side": 1,
+                     "say": "哀公病，司徒招杀悼太子，发兵围守哀公，哀公自经杀。楚灵王闻陈乱，伐陈灭之，使弃疾为陈公。五岁而平王立，求悼太子师之子吴，立为陈侯，是为惠公。"},
+                    {"k": "楚惠灭陈", "y": "前478", "lane": "chen", "side": -1,
+                     "say": "二十四年，楚惠王复国，以兵北伐，杀陈湣公，遂灭陈而有之。是岁，孔子卒。"},
+                    {"k": "东楼公封杞", "y": "前1046", "lane": "qi", "side": 1,
+                     "say": "杞东楼公者，夏后禹之后苗裔也。周武王克殷纣，求禹之后，得东楼公，封之于杞，以奉夏后氏祀。"},
+                    {"k": "湣公十五年·陈亡", "y": "前478", "lane": "qi", "side": -1,
+                     "say": "湣公十五年，楚惠王灭陈。杞小微，其事不足称述。"},
+                    {"k": "楚惠灭杞", "y": "前445", "lane": "qi", "side": 1,
+                     "say": "简公春立一年，楚惠王之四十四年，灭杞。杞后陈亡三十四年。"},
+                ], ensure_ascii=False) + ";\n" + EW_JS,
+                height=440, tip="上陈下杞：陈五事、杞三事；点一节点见本文；二王之后，皆亡于楚惠王之手")
+
+
+GUA_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="gua" viewBox="0 0 760 380" style="width:100%;height:380px;display:block">
+  <text x="150" y="60" text-anchor="middle" font-size="13" fill="#1B1A17" letter-spacing="4">观</text>
+  <text x="470" y="60" text-anchor="middle" font-size="13" fill="#1B1A17" letter-spacing="4">否</text>
+  <g data-i="1" cursor="pointer" stroke="#1B1A17" stroke-width="3">
+    <line x1="100" y1="92" x2="200" y2="92"/><line x1="100" y1="128" x2="200" y2="128"/>
+    <line x1="100" y1="164" x2="140" y2="164"/><line x1="160" y1="164" x2="200" y2="164"/>
+    <line x1="100" y1="200" x2="140" y2="200"/><line x1="160" y1="200" x2="200" y2="200"/>
+    <line x1="100" y1="236" x2="140" y2="236"/><line x1="160" y1="236" x2="200" y2="236"/>
+    <line x1="100" y1="272" x2="140" y2="272"/><line x1="160" y1="272" x2="200" y2="272"/>
+  </g>
+  <g data-i="3" cursor="pointer" stroke="#1B1A17" stroke-width="3">
+    <line x1="420" y1="92" x2="520" y2="92"/><line x1="420" y1="128" x2="520" y2="128"/>
+    <line x1="420" y1="164" x2="520" y2="164"/>
+    <line x1="420" y1="200" x2="460" y2="200"/><line x1="480" y1="200" x2="520" y2="200"/>
+    <line x1="420" y1="236" x2="460" y2="236"/><line x1="480" y1="236" x2="520" y2="236"/>
+    <line x1="420" y1="272" x2="460" y2="272"/><line x1="480" y1="272" x2="520" y2="272"/>
+  </g>
+  <rect x="92" y="152" width="112" height="18" fill="none" stroke="#8C2E23" stroke-width="1" stroke-dasharray="4 3"/>
+  <g data-i="2" cursor="pointer">
+    <path d="M248 161 L392 161" fill="none" stroke="#8C2E23" stroke-width="1.2"/>
+    <path d="M392 161 L380 155 M392 161 L380 167" fill="none" stroke="#8C2E23" stroke-width="1.2"/>
+    <text x="320" y="149" text-anchor="middle" font-size="10" fill="#8C2E23">六四变</text>
+  </g>
+  <g font-size="9" fill="#7C6D5C" text-anchor="end">
+    <text x="88" y="96">上九</text><text x="88" y="132">九五</text>
+    <text x="88" y="168">六四</text><text x="88" y="204">六三</text><text x="88" y="240">六二</text><text x="88" y="276">初六</text>
+  </g>
+  <g font-size="9" fill="#7C6D5C">
+    <text x="536" y="96">上九</text><text x="536" y="132">九五</text><text x="536" y="168">九四</text>
+    <text x="536" y="204">六三</text><text x="536" y="240">六二</text><text x="536" y="276">初六</text>
+  </g>
+  <text x="150" y="316" text-anchor="middle" font-size="10" fill="#3B3630">巽上坤下</text>
+  <text x="470" y="316" text-anchor="middle" font-size="10" fill="#3B3630">乾上坤下</text>
+  <line x1="60" y1="336" x2="700" y2="336" stroke="#D8D1C3"/>
+  <text data-i="4" x="60" y="358" font-size="10.5" fill="#3B3630" cursor="pointer">「是為觀國之光，利用賓于王。此其代陳有國乎？不在此，其在異國；非此其身，在其子孫。」</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+GUA_JS = r"""
+const DATA={
+ 1:{k:'观卦',v:'巽上坤下：初六、六二、六三、六四为阴，九五、上九为阳。「观」者，上观下也——风行地上，遍抚万物，故曰「观国之光」。'},
+ 2:{k:'六四一变',v:'「卦得观之否」，即观卦六四由阴变阳，一爻之变而成「否」：乾上坤下，天地不交，故名「否」。'},
+ 3:{k:'否卦',v:'乾上坤下。太史断曰「不在此，其在异国；非此其身，在其子孙」——事不归陈厉公之身，而归其子孙与异国。'},
+ 4:{k:'断辞',v:'「利用宾于王」：陈完后奔齐为工正，田氏自此始；至田和列为诸侯，田齐代姜齐，正应「若在异国，必姜姓」一句。'}
+};
+const svg=document.getElementById('gua'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.v+'</span>';}
+svg.addEventListener('click',e=>{
+  let n=e.target; while(n&&n!==svg){ if(n.getAttribute&&n.getAttribute('data-i')){ show(+n.getAttribute('data-i')); return;} n=n.parentNode; }
+});
+show(1);
+"""
+
+EW_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="tl" viewBox="0 0 760 360" style="width:100%;height:356px;display:block">
+  <text x="60" y="30" font-size="10.5" fill="#7C6D5C">前1050 — 前430　上陈（舜后）　下杞（禹后）</text>
+  <text x="56" y="146" font-size="12" fill="#1B1A17">陈</text>
+  <line x1="80" y1="150" x2="712" y2="150" stroke="#1B1A17" stroke-width="1"/>
+  <text x="56" y="296" font-size="12" fill="#2A2721">杞</text>
+  <line x1="80" y1="300" x2="712" y2="300" stroke="#2A2721" stroke-width="1" stroke-dasharray="6 5"/>
+  <g id="dots"></g>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+EW_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const dots=document.getElementById('dots');
+const X=y=>80+((1050-y)/(1050-430))*632;
+DATA.forEach((d,i)=>{
+  const x=X(parseInt(d.y.replace('前',''),10));
+  const y=d.lane==='chen'?150:300;
+  const col=d.lane==='chen'?'#8C2E23':'#2A2721';
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const c=document.createElementNS(NS,'circle');
+  c.setAttribute('cx',x); c.setAttribute('cy',y); c.setAttribute('r',4.5);
+  c.setAttribute('fill',col); g.appendChild(c);
+  const up=d.side>0;
+  const l1=document.createElementNS(NS,'text');
+  l1.setAttribute('x',x); l1.setAttribute('y',up?y-14:y+20); l1.setAttribute('text-anchor','middle');
+  l1.setAttribute('font-size',9.5); l1.setAttribute('fill',col); l1.textContent=d.y;
+  g.appendChild(l1);
+  const l2=document.createElementNS(NS,'text');
+  l2.setAttribute('x',x); l2.setAttribute('y',up?y-28:y+34); l2.setAttribute('text-anchor','middle');
+  l2.setAttribute('font-size',9.5); l2.setAttribute('fill','#3B3630'); l2.textContent=d.k;
+  g.appendChild(l2);
+  g.addEventListener('click',()=>show(i));
+  dots.appendChild(g);
+});
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b>　<span style="color:#8C2E23">'+d.y+'</span><br><span style="color:#3B3630">'+d.say+'</span>';}
+show(4);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1882,6 +2012,8 @@ FIGS = {
     "sh034-b-sie": sh034_sie,
     "sh035-a-sanjian": sh035_sanjian,
     "sh035-b-shizi": sh035_shizi,
+    "sh036-a-gua": sh036_gua,
+    "sh036-b-erwang": sh036_erwang,
 }
 
 
