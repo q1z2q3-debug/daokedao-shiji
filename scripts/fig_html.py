@@ -3604,6 +3604,171 @@ def sh046_qiwang():
                 height=620, tip="三格：济西、爱粟、松柏；得齐以德，失齐以吝")
 
 
+DZ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="dz" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　壟上</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 286 L240 286"/>
+      <path d="M40 248 L240 248 M40 256 L240 256" stroke-width="0.8"/>
+      <circle cx="76" cy="212" r="7"/><path d="M76 205 L76 200"/>
+      <path d="M66 222 L86 222 L82 258 L70 258 Z"/>
+      <path d="M66 230 L54 246 M86 230 L96 250"/>
+      <path d="M96 250 L108 286 M102 280 L114 282"/>
+      <circle cx="166" cy="212" r="7"/><path d="M166 205 L166 200"/>
+      <path d="M156 222 L176 222 L172 258 L160 258 Z"/>
+      <path d="M156 230 L146 246 M176 230 L186 246"/>
+      <path d="M186 246 L198 286 M192 280 L204 282"/>
+      <path d="M196 146 Q204 138 212 146 M204 138 L204 143"/>
+      <path d="M214 160 Q222 154 230 160"/>
+    </g>
+    <text x="76" y="278" text-anchor="middle" font-size="8" fill="#7C6D5C">陳涉</text>
+    <text x="166" y="278" text-anchor="middle" font-size="8" fill="#7C6D5C">傭者</text>
+    <text x="204" y="132" text-anchor="middle" font-size="8" fill="#7C6D5C">鴻鵠</text>
+    <text x="130" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">輟耕之壟上，悵恨久之</text>
+    <text x="130" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">燕雀安知鴻鵠之志哉</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　大澤鄉</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M294 100 L290 116 M314 96 L310 112 M334 100 L330 116 M354 96 L350 112 M374 100 L370 116 M394 96 L390 112 M414 100 L410 116 M434 96 L430 112 M454 100 L450 116 M474 96 L470 112"
+            stroke-width="0.8"/>
+      <path d="M280 286 L480 286"/>
+      <circle cx="308" cy="212" r="6"/><path d="M308 206 L308 202"/>
+      <path d="M300 220 L316 220 L313 250 L303 250 Z"/>
+      <circle cx="346" cy="212" r="6"/><path d="M346 206 L346 202"/>
+      <path d="M338 220 L354 220 L351 250 L341 250 Z"/>
+      <circle cx="384" cy="212" r="6"/><path d="M384 206 L384 202"/>
+      <path d="M376 220 L392 220 L389 250 L379 250 Z"/>
+      <circle cx="436" cy="206" r="7"/><path d="M436 199 L436 194"/>
+      <path d="M426 216 L446 216 L442 258 L430 258 Z"/>
+      <path d="M446 222 L466 200" stroke-width="1.3"/>
+      <path d="M466 200 L474 208 M466 200 L458 192"/>
+      <path d="M300 258 L470 258"/>
+      <rect x="410" y="248" width="12" height="10"/>
+    </g>
+    <text x="346" y="268" text-anchor="middle" font-size="8" fill="#7C6D5C">戍卒九百</text>
+    <text x="436" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">將尉</text>
+    <text x="370" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">失期，法皆斬</text>
+    <text x="370" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">王侯將相寧有種乎</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　為壇</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M520 286 L520 262 L540 262 L540 250 L560 250 L560 262 L580 262 L580 286"/>
+      <circle cx="550" cy="222" r="6"/><path d="M550 216 L550 212"/>
+      <path d="M542 230 L558 230 L555 258 L545 258 Z"/>
+      <path d="M558 236 L570 250"/>
+      <path d="M604 286 L604 178 M604 178 L636 190 L604 202"/>
+      <path d="M604 190 L624 196" stroke-width="0.8"/>
+      <circle cx="668" cy="230" r="6"/><path d="M668 224 L668 220"/>
+      <path d="M660 238 L676 238 L673 268 L663 268 Z"/>
+      <path d="M660 246 L648 218 M676 246 L688 218"/>
+      <circle cx="706" cy="234" r="6"/><path d="M706 228 L706 224"/>
+      <path d="M698 242 L714 242 L711 270 L701 270 Z"/>
+      <path d="M698 250 L690 222 M714 250 L722 222"/>
+      <path d="M520 286 L724 286"/>
+    </g>
+    <text x="550" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">壇</text>
+    <text x="620" y="216" text-anchor="middle" font-size="8.5" fill="#7C6D5C">大楚</text>
+    <text x="600" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">斬木為兵，揭竿為旗</text>
+    <text x="600" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">袒右，稱大楚</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《陈涉世家》本文；戍卒九百，六月而王</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+DZ_JS = r"""
+const svg=document.getElementById("dz"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(1);
+"""
+
+ZW_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="zw" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　王陳</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M44 190 L96 158 L148 190"/>
+      <path d="M38 190 L154 190"/>
+      <path d="M56 190 L56 286 M136 190 L136 286"/>
+      <path d="M96 194 Q104 206 96 218 Q88 230 96 242 Q104 254 96 266" stroke-width="0.8"/>
+      <path d="M60 194 L60 280 M76 194 L76 280 M116 194 L116 280 M132 194 L132 280" stroke-width="0.8"/>
+      <path d="M170 286 L170 212 M216 286 L216 212 M164 212 L222 212"/>
+      <circle cx="192" cy="244" r="7"/><path d="M192 237 L192 232"/>
+      <path d="M182 254 L202 254 L198 286 L186 286 Z"/>
+      <path d="M202 262 L216 256"/>
+      <path d="M52 286 L232 286"/>
+    </g>
+    <text x="96" y="300" text-anchor="middle" font-size="8" fill="#7C6D5C">殿屋帷帳</text>
+    <text x="192" y="302" text-anchor="middle" font-size="8" fill="#7C6D5C">故人扣門</text>
+    <text x="140" y="320" text-anchor="middle" font-size="9" fill="#8C2E23">夥頤！涉之為王沈沈者</text>
+    <text x="140" y="338" text-anchor="middle" font-size="8.5" fill="#7C6D5C">夥涉為王，由陳涉始</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　周文</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M290 286 L290 200 M290 200 L312 208 L290 216"/>
+      <path d="M320 286 L320 206 M320 206 L342 214 L320 222"/>
+      <path d="M290 286 L440 286"/>
+      <path d="M356 262 L368 246 M368 246 L380 262"/>
+      <circle cx="404" cy="228" r="6"/><path d="M404 222 L404 218"/>
+      <path d="M396 236 L412 236 L409 262 L399 262 Z"/>
+      <path d="M412 244 L426 258"/>
+      <path d="M436 264 L452 264" stroke-width="1.3"/>
+      <path d="M452 264 L460 258"/>
+      <path d="M424 262 L440 250 M424 262 L440 274"/>
+      <path d="M440 262 L462 286"/>
+    </g>
+    <text x="316" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">章邯</text>
+    <text x="404" y="284" text-anchor="middle" font-size="8" fill="#7C6D5C">周文</text>
+    <text x="466" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">敗旗</text>
+    <text x="386" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">免酈山徒以擊楚</text>
+    <text x="386" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">周文自剄，軍遂不戰</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　莊賈</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M540 246 L540 226 L580 214 L620 226 L620 246"/>
+      <path d="M546 246 L576 236 L606 246 L606 286"/>
+      <circle cx="536" cy="266" r="13"/><circle cx="536" cy="266" r="3"/>
+      <circle cx="616" cy="266" r="13"/><circle cx="616" cy="266" r="3"/>
+      <path d="M548 258 L596 258" stroke-width="0.8"/>
+      <circle cx="660" cy="230" r="7"/><path d="M660 223 L660 218"/>
+      <path d="M650 240 L670 240 L666 286 L654 286 Z"/>
+      <path d="M670 246 L692 226" stroke-width="1.3"/>
+      <path d="M692 226 L700 234 M692 226 L684 218"/>
+      <path d="M510 286 L724 286"/>
+      <path d="M700 286 Q716 262 732 286"/>
+    </g>
+    <text x="578" y="272" text-anchor="middle" font-size="8" fill="#7C6D5C">車</text>
+    <text x="660" y="298" text-anchor="middle" font-size="8" fill="#7C6D5C">莊賈</text>
+    <text x="716" y="300" text-anchor="middle" font-size="8" fill="#7C6D5C">葬碭</text>
+    <text x="600" y="320" text-anchor="middle" font-size="9" fill="#8C2E23">其御莊賈殺以降秦</text>
+    <text x="600" y="338" text-anchor="middle" font-size="8.5" fill="#7C6D5C">謚曰隱王</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《陈涉世家》本文；王凡六月，死于其御</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+ZW_JS = DZ_JS.replace('"dz"', '"zw"').replace("show(1);", "show(0);")
+
+
 def sh047_jiagu():
     return page("夹谷之会", "世家十七　孔子世家　黎鉏進言　歷階而登　歸田謝過", JG_HTML,
                 "const DATA=" + json.dumps([
@@ -3621,6 +3786,25 @@ def sh047_chencai():
                     {"k":"三　不容","say":"孔子召子路、子贡、颜回三问「吾道非邪，吾何为于此」。颜回曰「夫子之道至大，故天下莫能容。虽然，夫子推而行之，不容何病，不容然后见君子」；孔子欣然而笑曰「有是哉颜氏之子！使尔多财，吾为尔宰」。"},
                 ], ensure_ascii=False) + ";\n" + CC_JS,
                 height=620, tip="三格：围、弦歌、不容；道之不行，已知之矣")
+
+
+def sh048_dazexiang():
+    return page("大泽乡", "世家十八　陳涉世家　輟耕壟上　失期當斬　為壇而盟", DZ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　垄上","say":"陈胜者，阳城人也，字涉。陈涉少时，尝与人佣耕，辍耕之垄上，怅恨久之，曰「苟富贵，无相忘」。佣者笑而应曰「若为佣耕，何富贵也」，陈涉太息曰「嗟乎，燕雀安知鸿鹄之志哉」。"},
+                    {"k":"二　大泽乡","say":"二世元年七月，发闾左适戍渔阳九百人，屯大泽乡。会天大雨，道不通，度已失期，失期法皆斩。陈胜吴广谋曰「今亡亦死，举大计亦死，等死，死国可乎」。乃丹书帛曰「陈胜王」，置鱼腹中；夜篝火狐鸣「大楚兴，陈胜王」。"},
+                    {"k":"三　为坛","say":"吴广夺尉剑，并杀两尉，召令徒属曰「公等遇雨，皆已失期，失期当斩……且壮士不死即已，死即举大名耳，王侯将相宁有种乎」。徒属皆曰「敬受命」，乃诈称公子扶苏、项燕，袒右，称大楚，为坛而盟，祭以尉首。"},
+                ], ensure_ascii=False) + ";\n" + DZ_JS,
+                height=620, tip="三格：垄上、大泽乡、为坛；九百戍卒，六月而王")
+
+def sh048_zhangchu():
+    return page("张楚之亡", "世家十八　陳涉世家　夥涉為王　周文自剄　莊賈殺王", ZW_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　王陈","say":"陈胜王凡六月，已为王，王陈。其故人尝与佣耕者闻之，之陈，扣宫门曰「吾欲见涉」；入宫见殿屋帷帐，客曰「夥颐！涉之为王沈沈者」。楚人谓多为夥，故天下传之，夥涉为王，由陈涉始。"},
+                    {"k":"二　周文","say":"周文自言习兵，陈王与之将军印，西击秦，行收兵至关，车千乘，卒数十万，至戏军焉。秦令少府章邯免骊山徒、人奴产子，悉发以击楚大军，尽败之；周文败走，章邯追破之，周文自刭，军遂不战。"},
+                    {"k":"三　庄贾","say":"章邯破伍徐，击陈，柱国房君死；又击陈西张贺军，陈王出监战，军破，张贺死。腊月，陈王之汝阴，还至下城父，其御庄贾杀以降秦。陈胜葬砀，谥曰隐王。"},
+                ], ensure_ascii=False) + ";\n" + ZW_JS,
+                height=620, tip="三格：王陈、周文、庄贾；其兴也勃，其亡也忽")
 
 
 FIGS = {
@@ -3670,6 +3854,8 @@ FIGS = {
     "sh046-b-qiwang": sh046_qiwang,
     "sh047-a-jiagu": sh047_jiagu,
     "sh047-b-chencai": sh047_chencai,
+    "sh048-a-dazexiang": sh048_dazexiang,
+    "sh048-b-zhangchu": sh048_zhangchu,
 }
 
 
