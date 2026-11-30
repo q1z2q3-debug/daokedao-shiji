@@ -332,12 +332,14 @@ show(0);
 
 # ── 四　圭表测影（3D 可旋转） ─────────────────────────────
 GB_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
 <div id="stage" style="width:100%;height:430px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
 <div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
   <span>拖动旋转 · 滚轮缩放</span>
   <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">侧视</button>
   <button id="btnB" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">俯视</button>
   <span id="read" style="color:#8C2E23">点表、圭、影，各见其名</span>
+</div>
 </div>
 """
 
@@ -436,11 +438,204 @@ def sh026_guibiao():
     return html
 
 
+
+
+# ── 五　二十八宿分野盘（2D 交互） ─────────────────────────
+SU = [("角","苍龙","兖州"),("亢","苍龙","兖州"),("氐","苍龙","兖州"),("房","苍龙","豫州"),
+      ("心","苍龙","豫州"),("尾","苍龙","幽州"),("箕","苍龙","幽州"),
+      ("斗","玄武","江湖"),("牛","玄武","扬州"),("女","玄武","扬州"),("虚","玄武","青州"),
+      ("危","玄武","青州"),("室","玄武","并州"),("壁","玄武","并州"),
+      ("奎","咸池","徐州"),("娄","咸池","徐州"),("胃","咸池","徐州"),("昴","咸池","冀州"),
+      ("毕","咸池","冀州"),("觜","咸池","益州"),("参","咸池","益州"),
+      ("井","朱鸟","雍州"),("鬼","朱鸟","雍州"),("柳","朱鸟","三河"),("星","朱鸟","三河"),
+      ("张","朱鸟","三河"),("翼","朱鸟","荆州"),("轸","朱鸟","荆州")]
+
+
+def sh027_fenye():
+    data = [{"s": a, "g": b, "z": c} for a, b, c in SU]
+    body = """
+<div style="max-width:820px;margin:0 auto">
+<div id="disc" style="height:505px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+    script = ("const DATA=" + json.dumps(data, ensure_ascii=False) + ";\n" + r"""
+const NS='http://www.w3.org/2000/svg';
+const W=540,H=400,CX=270,CY=200,R=150;
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='505px';svg.style.display='block';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;}
+const rad=d=>(Math.PI/2+d*Math.PI/180);
+const pos=(i,r)=>{const a=rad(i*(360/28));return [CX+r*Math.cos(a),CY-r*Math.sin(a)];};
+
+// 四宫底色
+const GCOL={'苍龙':'#EFE9DE','玄武':'#F7F4EE','咸池':'#EFE9DE','朱鸟':'#F7F4EE'};
+for(let c=0;c<4;c++){
+  const a0=rad(c*7*360/28),a1=rad((c+1)*7*360/28);
+  const x0=CX+R*Math.cos(a0),y0=CY-R*Math.sin(a0),x1=CX+R*Math.cos(a1),y1=CY-R*Math.sin(a1);
+  svg.appendChild(el('path',{d:`M ${CX} ${CY} L ${x0} ${y0} A ${R} ${R} 0 0 0 ${x1} ${y1} Z`,
+    fill:GCOL[DATA[c*7].g],stroke:'#D8D1C3','stroke-width':.8}));
+}
+// 二十八宿
+DATA.forEach((d,i)=>{
+  const [x1,y1]=pos(i,R-9),[x2,y2]=pos(i,R);
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:'#1B1A17','stroke-width':1.2}));
+  const [tx,ty]=pos(i,R-24);
+  svg.appendChild(el('text',{x:tx,y:ty+4,'text-anchor':'middle','font-size':13.5,fill:'#1B1A17'},d.s));
+  const [zx,zy]=pos(i,R+17);
+  svg.appendChild(el('text',{x:zx,y:zy+3,'text-anchor':'middle','font-size':8.8,fill:'#8C2E23'},d.z));
+});
+// 四宫名
+['东宫苍龙','北宫玄武','西宫咸池','南宫朱鸟'].forEach((n,c)=>{
+  const [x,y]=pos(c*7+3.5,R-58);
+  svg.appendChild(el('text',{x,y:y+4,'text-anchor':'middle','font-size':10,fill:'#A8843C'},n));
+});
+svg.appendChild(el('text',{x:CX,y:CY-18,'text-anchor':'middle','font-size':12,fill:'#1B1A17'},'二十八宿'));
+svg.appendChild(el('text',{x:CX,y:CY+2,'text-anchor':'middle','font-size':9.5,fill:'#3B3630'},'十二州分野'));
+svg.appendChild(el('text',{x:CX,y:CY+22,'text-anchor':'middle','font-size':9,'fill':'#8C2E23'},'中宫北斗居中'));
+document.getElementById('disc').appendChild(svg);
+
+for(let i=0;i<28;i++){
+  const a0=rad(i*360/28),a1=rad((i+1)*360/28);
+  const x0=CX+R*Math.cos(a0),y0=CY-R*Math.sin(a0),x1=CX+R*Math.cos(a1),y1=CY-R*Math.sin(a1);
+  const hit=el('path',{d:`M ${CX} ${CY} L ${x0} ${y0} A ${R} ${R} 0 0 0 ${x1} ${y1} Z`,
+    fill:'#000','fill-opacity':0,cursor:'pointer'});
+  hit.dataset.i=i; svg.appendChild(hit);
+}
+const mark=el('circle',{r:4.5,fill:'#8C2E23',stroke:'#F7F4EE','stroke-width':1.4});
+mark.style.display='none';svg.appendChild(mark);
+const panel=document.getElementById('panel');
+function show(i){
+  const [mx,my]=pos(i,R);mark.setAttribute('cx',mx);mark.setAttribute('cy',my);mark.style.display='';
+  const d=DATA[i];
+  panel.innerHTML=`<b>${d.s}宿</b>　${d.g}七宿之一　分野在 <b>${d.z}</b><br>`+
+    `<span style="color:#3B3630">二十八宿环列周天，四宫各七；星宿之下，即地上之州。天有分域，地有封疆，占星者以此定吉凶所加。</span>`;
+}
+svg.addEventListener('click',e=>{ if(e.target.dataset && e.target.dataset.i!==undefined) show(+e.target.dataset.i); });
+show(0);
+""")
+    return page("二十八宿分野", "书五　天官书　四宫各七　分野十二州", body, script,
+                extra_css="svg text{font-family:inherit}", height=610,
+                tip="四宫各七宿，环列周天；点一宿，见其宫与分野所在")
+
+
+# ── 六　浑仪（3D 可旋转） ─────────────────────────────
+HY_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:430px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <button id="btnB" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">俯视</button>
+  <span id="read" style="color:#8C2E23">点环与窥管，各见其名</span>
+</div>
+</div>
+"""
+
+HY_JS = r"""
+const W=()=>stage.clientWidth, H=()=>430;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(38, W()/H(), 0.1, 500);
+let renderer=null;
+try{
+  renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setSize(W(),H());
+  stage.appendChild(renderer.domElement);
+}catch(e){ renderer=null; }
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg');
+  sv.setAttribute('viewBox','0 0 760 430'); sv.style.width='100%'; sv.style.height='430px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  const cx=380,cy=205;
+  sv.appendChild(el('ellipse',{cx,cy,rx:150,ry:150,fill:'none',stroke:'#8C6A3F','stroke-width':1.3}));
+  sv.appendChild(el('ellipse',{cx,cy,rx:150,ry:52,fill:'none',stroke:'#A8843C','stroke-width':1.1}));
+  sv.appendChild(el('ellipse',{cx,cy,rx:58,ry:150,fill:'none',stroke:'#A8843C','stroke-width':1.1,'stroke-dasharray':'5 4'}));
+  sv.appendChild(el('ellipse',{cx,cy,rx:142,ry:92,fill:'none',stroke:'#8C2E23','stroke-width':1,'stroke-dasharray':'7 5'}));
+  sv.appendChild(el('line',{x1:cx-46,y1:cy-60,x2:cx+46,y2:cy+60,stroke:'#1B1A17','stroke-width':4}));
+  sv.appendChild(el('text',{x:cx,y:36,'text-anchor':'middle','font-size':11,fill:'#3B3630'},'赤道环'));
+  sv.appendChild(el('text',{x:cx,y:396,'text-anchor':'middle','font-size':11,fill:'#3B3630'},'子午环　黄道环　窥管'));
+  sv.appendChild(el('text',{x:cx,y:418,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},'此环境无 WebGL，退为正视白描；三环相交，窥管居中'));
+  stage.appendChild(sv);
+  btnA.disabled=btnB.disabled=true; btnA.style.opacity=btnB.style.opacity=.4;
+}
+
+if(renderer){
+const group=new THREE.Group(); scene.add(group);
+const brass=new THREE.MeshLambertMaterial({color:0xA8843C});
+const dark=new THREE.MeshLambertMaterial({color:0x1B1A17});
+const wood=new THREE.MeshLambertMaterial({color:0x6B4A2F});
+const add=(m,label)=>{m.userData.label=label;group.add(m);return m;};
+
+// 赤道环（水平）
+const eq=new THREE.Mesh(new THREE.TorusGeometry(3.2,0.075,10,80),brass);
+eq.rotation.x=Math.PI/2; add(eq,'赤道环');
+// 子午环（竖直，南北向）
+const mer=new THREE.Mesh(new THREE.TorusGeometry(3.35,0.075,10,80),brass);
+add(mer,'子午环');
+// 黄道环（倾斜二十三度半）
+const ec=new THREE.Mesh(new THREE.TorusGeometry(3.05,0.062,10,80),brass);
+ec.rotation.x=Math.PI/2-0.41; add(ec,'黄道环');
+// 窥管
+const tube=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.16,7.2,18,1,true),dark);
+tube.rotation.z=Math.PI/2-0.41; add(tube,'窥管 · 望筒');
+// 极轴
+const axis=new THREE.Mesh(new THREE.CylinderGeometry(0.09,0.09,7.6,12),dark);
+axis.rotation.z=0.41; add(axis,'极轴');
+// 支架
+[-1,1].forEach(s=>{
+  const leg=new THREE.Mesh(new THREE.BoxGeometry(0.28,2.4,0.28),wood);
+  leg.position.set(0,-3.6,s*1.9); leg.rotation.x=s*0.35; group.add(leg);
+});
+const ringBase=new THREE.Mesh(new THREE.TorusGeometry(2.0,0.1,8,48),wood);
+ringBase.rotation.x=Math.PI/2; ringBase.position.y=-4.4; group.add(ringBase);
+
+scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,0.95));
+const dl=new THREE.DirectionalLight(0xffffff,0.5); dl.position.set(5,9,7); scene.add(dl);
+
+const controls=new THREE.OrbitControls(camera,renderer.domElement);
+controls.target.set(0,0,0); controls.enableDamping=true; controls.dampingFactor=.08;
+controls.minDistance=8; controls.maxDistance=30;
+camera.position.set(7,5,11); controls.update();
+
+const ray=new THREE.Raycaster(), ndc=new THREE.Vector2();
+renderer.domElement.addEventListener('pointerdown',e=>{
+  const r=renderer.domElement.getBoundingClientRect();
+  ndc.x=((e.clientX-r.left)/r.width)*2-1; ndc.y=-((e.clientY-r.top)/r.height)*2+1;
+  ray.setFromCamera(ndc,camera);
+  const hit=ray.intersectObjects(group.children,true)[0];
+  if(hit){ let o=hit.object; while(o && !o.userData.label) o=o.parent;
+    if(o && o.userData.label){read.textContent=o.userData.label;read.style.color='#1B1A17';} }
+});
+btnA.onclick=()=>{camera.position.set(7,5,11);controls.target.set(0,0,0);controls.update();};
+btnB.onclick=()=>{camera.position.set(0,13,0.1);controls.target.set(0,0,0);controls.update();};
+function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+tick();
+addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+
+def sh027_hunyi():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("浑仪", "书五　天官书　三环相交　窥管居中　以望星辰", HY_HTML, height=580,
+                tip="赤道、子午、黄道三环相交，窥管穿其中；转仪以望，星之去极、入宿皆可量")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + HY_JS + "</script></body></html>")
+    return html
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
     "sh026-a-bu": sh026_bu,
     "sh026-b-guibiao": sh026_guibiao,
+    "sh027-a-fenye": sh027_fenye,
+    "sh027-b-hunyi": sh027_hunyi,
 }
 
 
