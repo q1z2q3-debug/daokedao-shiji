@@ -1,0 +1,74 @@
+<!--h:480--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>祠畤谱系</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+svg text{font-family:inherit}</style></head>
+<body><div class="wrap"><h1>祠畤谱系</h1><div class="subline">书六　封禅书　秦四畤　汉五畤　泰畤后土　终于封禅</div><hr>
+
+<div style="max-width:780px;margin:0 auto">
+<div id="tl" style="height:430px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+
+<hr><div class="tip">秦之畤、汉之祠，一线相承；点任一祠，见其立者、所祭与原文</div></div>
+<script>const DATA=[{"k": "鄜畤", "y": -762, "row": 0, "who": "秦文公", "god": "白帝", "say": "作鄜畤，用三牲郊祭白帝焉。"}, {"k": "密畤", "y": -675, "row": 0, "who": "秦宣公", "god": "青帝", "say": "秦宣公作密畤於渭南，祭青帝。"}, {"k": "吴阳上畤", "y": -422, "row": 0, "who": "秦灵公", "god": "黄帝", "say": "秦灵公作吴阳上畤，祭黄帝。"}, {"k": "吴阳下畤", "y": -422, "row": 0, "who": "秦灵公", "god": "炎帝", "say": "作下畤，祭炎帝。"}, {"k": "北畤", "y": -205, "row": 0, "who": "汉高祖", "god": "黑帝", "say": "乃立黑帝祠，命曰北畤。"}, {"k": "后土祠", "y": -113, "row": 1, "who": "汉武帝", "god": "后土", "say": "始立后土祠汾阴脽丘，如宽舒等议。"}, {"k": "泰畤", "y": -112, "row": 1, "who": "汉武帝", "god": "太一", "say": "令祠官宽舒等具太一祠坛，祠坛放薄忌太一坛。"}, {"k": "封禅", "y": -110, "row": 1, "who": "汉武帝", "god": "天／地", "say": "上念诸儒及方士言封禅人人殊，不经，难施行。天子至梁父…"}];
+
+const NS='http://www.w3.org/2000/svg';
+const W=760,H=380;
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 380');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%'; svg.style.height='380px'; svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+
+function axis(y,intro,lo,hi,ticks,unit){
+  svg.appendChild(el('line',{x1:80,y1:y,x2:700,y2:y,stroke:'#1B1A17','stroke-width':1}));
+  svg.appendChild(el('text',{x:70,y:y-16,'text-anchor':'end','font-size':11,fill:'#8C2E23'},intro));
+  const X=v=>80+(v-lo)/(hi-lo)*620;
+  ticks.forEach(t=>{
+    svg.appendChild(el('line',{x1:X(t),y1:y-4,x2:X(t),y2:y+4,stroke:'#B9B1A3','stroke-width':1}));
+    svg.appendChild(el('text',{x:X(t),y:y+18,'text-anchor':'middle','font-size':8.5,fill:'#7C6D5C'},unit+Math.abs(t)));
+  });
+  return X;
+}
+
+const XQ=axis(120,'秦之畤',-800,-180,[-800,-700,-600,-500,-400,-300,-200],'前');
+const XH=axis(280,'汉之祠',-150,-100,[-150,-140,-130,-120,-110,-100],'前');
+
+const LAY={'鄜畤':[-1,44],'密畤':[1,44],'吴阳上畤':[-1,54],'吴阳下畤':[1,40],'北畤':[-1,44],
+           '后土祠':[1,52],'泰畤':[-1,52],'封禅':[-1,92]};
+const DX={'后土祠':-14,'泰畤':0,'封禅':16};
+const nodes=[];
+DATA.forEach(d=>{
+  const X=(d.row===0)?XQ:XH, y=(d.row===0)?120:280;
+  const x=X(d.y)+(DX[d.k]||0);
+  const cy=y+((d.k==='吴阳下畤')?24:0);
+  nodes.push({x,cy,d});
+});
+nodes.forEach((n,i)=>{
+  const lay=LAY[n.d.k]||[-1,44], dir=lay[0], off=lay[1];
+  const ly=n.cy+dir*off;
+  svg.appendChild(el('line',{x1:n.x,y1:n.cy,x2:n.x,y2:ly-dir*9,stroke:'#B9B1A3','stroke-width':.8}));
+  const c=el('circle',{cx:n.x,cy:n.cy,r:5.5,fill:'#F7F4EE',stroke:'#8C2E23','stroke-width':1.4});
+  c.setAttribute('data-i',i); c.style.cursor='pointer'; svg.appendChild(c);
+  const t=el('text',{x:n.x,y:ly,'text-anchor':'middle','font-size':11,fill:'#1B1A17'},n.d.k);
+  t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+  svg.appendChild(el('text',{x:n.x,y:ly+13,'text-anchor':'middle','font-size':8,fill:'#7C6D5C'},'前'+String(-n.d.y)));
+});
+document.getElementById('tl').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){
+  const d=DATA[i];
+  panel.innerHTML='<b>'+d.k+'</b>　立者：'+d.who+'　所祭：'+d.god+'<br><span style="color:#3B3630">《封禅书》：「'+d.say+'」</span>';
+}
+const hits=svg.querySelectorAll('[data-i]');
+hits.forEach(t=>{t.addEventListener('click',()=>show(+t.getAttribute('data-i')));});
+show(0);
+</script></body></html>

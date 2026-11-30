@@ -326,7 +326,7 @@ svg.addEventListener('click',e=>{ if(e.target.dataset && e.target.dataset.i!==un
 show(0);
 """
     return page("七十六年一蔀", "书四　历书　历术甲子篇　十九年一章　四章一蔀", body, script,
-                extra_css="svg text{font-family:inherit}", height=560,
+                extra_css="svg text{font-family:inherit}", height=480,
                 tip="一蔀七十六年，四章，一章十九年而七闰；点任一年，见其章次与冬至方位")
 
 
@@ -629,6 +629,195 @@ def sh027_hunyi():
     return html
 
 
+def sh028_fentan():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("封禅坛", "书六　封禅书　封土为坛　禅地梁父　玉牒金泥", FT_HTML, height=580,
+                tip="封土为坛以报天，禅于梁父以报地；三级之坛、玉牒金泥，皆封禅之器")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + FT_JS + "</script></body></html>")
+    return html
+
+
+def sh028_sici():
+    data = [{"k": "鄜畤", "y": -762, "row": 0, "who": "秦文公", "god": "白帝",
+             "say": "作鄜畤，用三牲郊祭白帝焉。"},
+            {"k": "密畤", "y": -675, "row": 0, "who": "秦宣公", "god": "青帝",
+             "say": "秦宣公作密畤於渭南，祭青帝。"},
+            {"k": "吴阳上畤", "y": -422, "row": 0, "who": "秦灵公", "god": "黄帝",
+             "say": "秦灵公作吴阳上畤，祭黄帝。"},
+            {"k": "吴阳下畤", "y": -422, "row": 0, "who": "秦灵公", "god": "炎帝",
+             "say": "作下畤，祭炎帝。"},
+            {"k": "北畤", "y": -205, "row": 0, "who": "汉高祖", "god": "黑帝",
+             "say": "乃立黑帝祠，命曰北畤。"},
+            {"k": "后土祠", "y": -113, "row": 1, "who": "汉武帝", "god": "后土",
+             "say": "始立后土祠汾阴脽丘，如宽舒等议。"},
+            {"k": "泰畤", "y": -112, "row": 1, "who": "汉武帝", "god": "太一",
+             "say": "令祠官宽舒等具太一祠坛，祠坛放薄忌太一坛。"},
+            {"k": "封禅", "y": -110, "row": 1, "who": "汉武帝", "god": "天／地",
+             "say": "上念诸儒及方士言封禅人人殊，不经，难施行。天子至梁父…"}]
+    body = """
+<div style="max-width:780px;margin:0 auto">
+<div id="tl" style="height:430px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+    script = ("const DATA=" + json.dumps(data, ensure_ascii=False) + ";\n" + SI_JS)
+    return page("祠畤谱系", "书六　封禅书　秦四畤　汉五畤　泰畤后土　终于封禅", body, script,
+                extra_css="svg text{font-family:inherit}", height=480,
+                tip="秦之畤、汉之祠，一线相承；点任一祠，见其立者、所祭与原文")
+
+
+FT_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:430px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <button id="btnB" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">俯视</button>
+  <span id="read" style="color:#8C2E23">点坛、牒、山，各见其名</span>
+</div>
+</div>
+"""
+
+FT_JS = r"""
+const W=()=>stage.clientWidth,H=()=>430;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(38,W()/H(),0.1,500);
+let renderer=null;
+try{
+  renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setSize(W(),H()); stage.appendChild(renderer.domElement);
+}catch(e){ renderer=null; }
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg');
+  sv.setAttribute('viewBox','0 0 760 430'); sv.style.width='100%'; sv.style.height='430px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  sv.appendChild(el('line',{x1:60,y1:404,x2:720,y2:404,stroke:'#B9B1A3','stroke-width':.8}));
+  sv.appendChild(el('path',{d:'M 70 404 C 180 372 245 220 350 162 C 455 220 515 350 566 404',fill:'none',stroke:'#8C6A3F','stroke-width':1.4}));
+  sv.appendChild(el('rect',{x:292,y:150,width:120,height:13,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('rect',{x:306,y:137,width:92,height:13,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('rect',{x:320,y:124,width:64,height:13,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('rect',{x:343,y:114,width:18,height:10,fill:'#EFE9DE',stroke:'#8C2E23','stroke-width':1}));
+  sv.appendChild(el('text',{x:352,y:106,'text-anchor':'middle','font-size':9,fill:'#8C2E23'},'玉牒金泥'));
+  sv.appendChild(el('text',{x:352,y:184,'text-anchor':'middle','font-size':10.5,fill:'#1B1A17','paint-order':'stroke','stroke':'#F3EFE7','stroke-width':3},'封土为坛　三级'));
+  sv.appendChild(el('text',{x:352,y:200,'text-anchor':'middle','font-size':9,fill:'#3B3630','paint-order':'stroke','stroke':'#F3EFE7','stroke-width':3},'泰山之巅　报天'));
+  sv.appendChild(el('rect',{x:590,y:392,width:86,height:11,fill:'none',stroke:'#1B1A17','stroke-width':1.1}));
+  sv.appendChild(el('rect',{x:606,y:381,width:54,height:11,fill:'none',stroke:'#1B1A17','stroke-width':1.1}));
+  sv.appendChild(el('text',{x:686,y:392,'text-anchor':'start','font-size':10,fill:'#1B1A17'},'梁父禅坛'));
+  sv.appendChild(el('text',{x:686,y:406,'text-anchor':'start','font-size':9,fill:'#3B3630'},'泰山下阯　报地'));
+  sv.appendChild(el('text',{x:120,y:262,'text-anchor':'middle','font-size':10,fill:'#8C6A3F'},'泰山'));
+  sv.appendChild(el('text',{x:380,y:420,'text-anchor':'middle','font-size':10.5,fill:'#8C2E23'},'此环境无 WebGL，退为侧视白描；坛三级，梁父别坛'));
+  stage.appendChild(sv);
+  btnA.disabled=btnB.disabled=true; btnA.style.opacity=btnB.style.opacity=.4;
+}
+
+if(renderer){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,1.0));
+  const dl=new THREE.DirectionalLight(0xffffff,0.55); dl.position.set(5,10,7); scene.add(dl);
+  const group=new THREE.Group(); scene.add(group);
+  const add=(m,label)=>{m.userData.label=label;group.add(m);return m;};
+  const earth=new THREE.MeshLambertMaterial({color:0x8C7A5E});
+  const tier1=new THREE.MeshLambertMaterial({color:0xD9CBAA});
+  const tier2=new THREE.MeshLambertMaterial({color:0xCFC098});
+  const tier3=new THREE.MeshLambertMaterial({color:0xC4B487});
+  const jade=new THREE.MeshLambertMaterial({color:0xEFE9DE});
+  const gold=new THREE.MeshLambertMaterial({color:0xA8843C});
+
+  const mount=new THREE.Mesh(new THREE.ConeGeometry(6.2,1.7,48),earth);
+  mount.position.y=-0.85; add(mount,'泰山：封土为坛');
+  const t1=new THREE.Mesh(new THREE.CylinderGeometry(3.0,3.2,0.45,40),tier1); t1.position.y=0.22; add(t1,'坛一级　广三丈');
+  const t2=new THREE.Mesh(new THREE.CylinderGeometry(2.35,2.55,0.45,40),tier2); t2.position.y=0.67; add(t2,'坛二级');
+  const t3=new THREE.Mesh(new THREE.CylinderGeometry(1.75,1.95,0.45,40),tier3); t3.position.y=1.12; add(t3,'坛三级　上为封');
+  const tablet=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.1,0.5),jade); tablet.position.y=1.4; add(tablet,'玉牒　书秘祝之辞');
+  const seal=new THREE.Mesh(new THREE.BoxGeometry(0.22,0.06,0.22),gold); seal.position.set(0.36,1.43,0.18); add(seal,'金泥　封检之');
+  // 石检四枚
+  [[0.3,0.3],[0.3,-0.3],[-0.3,0.3],[-0.3,-0.3]].forEach(p=>{
+    const s=new THREE.Mesh(new THREE.BoxGeometry(0.08,0.16,0.08),jade); s.position.set(p[0],1.32,p[1]); add(s,'石检');
+  });
+  // 梁父别坛
+  const lf1=new THREE.Mesh(new THREE.BoxGeometry(1.6,0.24,1.6),tier1); lf1.position.set(4.6,-0.35,1.4); add(lf1,'梁父禅坛　报地');
+  const lf2=new THREE.Mesh(new THREE.BoxGeometry(1.1,0.22,1.1),tier2); lf2.position.set(4.6,-0.13,1.4); add(lf2,'禅坛二级　方');
+
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);
+  controls.target.set(0,0.6,0); controls.enableDamping=true; controls.dampingFactor=.08;
+  controls.minDistance=8; controls.maxDistance=30;
+  camera.position.set(8,5.5,11); controls.update();
+
+  const ray=new THREE.Raycaster(), ndc=new THREE.Vector2();
+  renderer.domElement.addEventListener('pointerdown',e=>{
+    const r=renderer.domElement.getBoundingClientRect();
+    ndc.x=((e.clientX-r.left)/r.width)*2-1; ndc.y=-((e.clientY-r.top)/r.height)*2+1;
+    ray.setFromCamera(ndc,camera);
+    const hit=ray.intersectObjects(group.children,true)[0];
+    if(hit){let o=hit.object;while(o&&!o.userData.label)o=o.parent;
+      if(o&&o.userData.label){read.textContent=o.userData.label;read.style.color='#1B1A17';}}
+  });
+  btnA.onclick=()=>{camera.position.set(8,5.5,11);controls.target.set(0,0.6,0);controls.update();};
+  btnB.onclick=()=>{camera.position.set(0,13,0.2);controls.target.set(0,0.4,0);controls.update();};
+  function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+  tick();
+  addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+SI_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const W=760,H=380;
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 380');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%'; svg.style.height='380px'; svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+
+function axis(y,intro,lo,hi,ticks,unit){
+  svg.appendChild(el('line',{x1:80,y1:y,x2:700,y2:y,stroke:'#1B1A17','stroke-width':1}));
+  svg.appendChild(el('text',{x:70,y:y-16,'text-anchor':'end','font-size':11,fill:'#8C2E23'},intro));
+  const X=v=>80+(v-lo)/(hi-lo)*620;
+  ticks.forEach(t=>{
+    svg.appendChild(el('line',{x1:X(t),y1:y-4,x2:X(t),y2:y+4,stroke:'#B9B1A3','stroke-width':1}));
+    svg.appendChild(el('text',{x:X(t),y:y+18,'text-anchor':'middle','font-size':8.5,fill:'#7C6D5C'},unit+Math.abs(t)));
+  });
+  return X;
+}
+
+const XQ=axis(120,'秦之畤',-800,-180,[-800,-700,-600,-500,-400,-300,-200],'前');
+const XH=axis(280,'汉之祠',-150,-100,[-150,-140,-130,-120,-110,-100],'前');
+
+const LAY={'鄜畤':[-1,44],'密畤':[1,44],'吴阳上畤':[-1,54],'吴阳下畤':[1,40],'北畤':[-1,44],
+           '后土祠':[1,52],'泰畤':[-1,52],'封禅':[-1,92]};
+const DX={'后土祠':-14,'泰畤':0,'封禅':16};
+const nodes=[];
+DATA.forEach(d=>{
+  const X=(d.row===0)?XQ:XH, y=(d.row===0)?120:280;
+  const x=X(d.y)+(DX[d.k]||0);
+  const cy=y+((d.k==='吴阳下畤')?24:0);
+  nodes.push({x,cy,d});
+});
+nodes.forEach((n,i)=>{
+  const lay=LAY[n.d.k]||[-1,44], dir=lay[0], off=lay[1];
+  const ly=n.cy+dir*off;
+  svg.appendChild(el('line',{x1:n.x,y1:n.cy,x2:n.x,y2:ly-dir*9,stroke:'#B9B1A3','stroke-width':.8}));
+  const c=el('circle',{cx:n.x,cy:n.cy,r:5.5,fill:'#F7F4EE',stroke:'#8C2E23','stroke-width':1.4});
+  c.setAttribute('data-i',i); c.style.cursor='pointer'; svg.appendChild(c);
+  const t=el('text',{x:n.x,y:ly,'text-anchor':'middle','font-size':11,fill:'#1B1A17'},n.d.k);
+  t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+  svg.appendChild(el('text',{x:n.x,y:ly+13,'text-anchor':'middle','font-size':8,fill:'#7C6D5C'},'前'+String(-n.d.y)));
+});
+document.getElementById('tl').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){
+  const d=DATA[i];
+  panel.innerHTML='<b>'+d.k+'</b>　立者：'+d.who+'　所祭：'+d.god+'<br><span style="color:#3B3630">《封禅书》：「'+d.say+'」</span>';
+}
+const hits=svg.querySelectorAll('[data-i]');
+hits.forEach(t=>{t.addEventListener('click',()=>show(+t.getAttribute('data-i')));});
+show(0);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -636,6 +825,8 @@ FIGS = {
     "sh026-b-guibiao": sh026_guibiao,
     "sh027-a-fenye": sh027_fenye,
     "sh027-b-hunyi": sh027_hunyi,
+    "sh028-a-fentan": sh028_fentan,
+    "sh028-b-sici": sh028_sici,
 }
 
 
