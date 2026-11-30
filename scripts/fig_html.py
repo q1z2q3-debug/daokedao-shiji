@@ -1326,6 +1326,138 @@ show(1);
 """
 
 
+def sh032_daobi():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("齐刀币", "世家二　齐太公世家　通商工之业　便鱼盐之利　齐法化", DB_HTML, height=560,
+                tip="齐刀币：首、身、柄、环四事，铭「齐法化」；太公至国，通商工、便鱼盐，齐以富彊")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + DB_JS + "</script></body></html>")
+    return html
+
+
+def sh032_tianshi():
+    return page("政归田氏", "世家二　齐太公世家　陈完奔齐　田乞专权　田常弑简公　田和列诸侯", TS_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "陈完奔齐", "x": 120, "y": 300, "lane": "tian", "say": "十四年，陈厉公子完，号敬仲，来奔齐……田成子常之祖也。"},
+                    {"k": "晏婴预言", "x": 262, "y": 300, "lane": "tian", "say": "景公使晏婴之晋，与叔向私语曰：齐政卒归田氏。田氏虽无大德，以公权私，有德于民，民爱之。"},
+                    {"k": "田乞", "x": 386, "y": 300, "lane": "tian", "say": "田乞欲为乱，树党于逆臣，说景公曰：范、中行数有德于齐，不可不救。及使乞救而输之粟。"},
+                    {"k": "田常弑简公", "x": 508, "y": 300, "lane": "tian", "say": "甲午，田常弑简公于俆州。田常乃立简公弟骜，是为平公。平公即位，田常相之，专齐之政。"},
+                    {"k": "田和列诸侯", "x": 646, "y": 300, "lane": "tian", "say": "十九年，田常曾孙田和始为诸侯，迁康公海滨。二十六年，康公卒，吕氏遂绝其祀。"},
+                    {"k": "太公封齐", "x": 100, "y": 150, "lane": "jiang", "say": "封师尚父于齐营丘……太公至国，修政，因其俗，简其礼，通商工之业，便鱼盐之利。"},
+                    {"k": "桓公称伯", "x": 250, "y": 150, "lane": "jiang", "say": "三十五年夏，会诸侯于葵丘。周襄王使宰孔赐桓公文武胙……桓公之盛，修善政，以为诸侯会盟，称伯。"},
+                    {"k": "五公子争立", "x": 372, "y": 150, "lane": "jiang", "say": "桓公病，五公子各树党争立。及桓公卒，遂相攻，以故宫中空，莫敢棺。"},
+                    {"k": "崔庆之乱", "x": 486, "y": 150, "lane": "jiang", "say": "崔杼立庄公异母弟杵臼，是为景公……二相恐乱起，乃与国人盟曰：不与崔庆者死。"},
+                    {"k": "康公绝祀", "x": 646, "y": 150, "lane": "jiang", "say": "二十六年，康公卒，吕氏遂绝其祀。田氏卒有齐国，为齐威王，彊于天下。"},
+                ], ensure_ascii=False) + ";\n" + TS_JS,
+                height=470, tip="上为姜齐，下为田氏；一线自太公至康公，一线自陈完至田和；点一节点，见本篇原文")
+
+
+DB_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:400px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <span id="read" style="color:#8C2E23">点首、身、柄、环，各见其名</span>
+</div>
+</div>
+"""
+
+DB_JS = r"""
+const W=()=>stage.clientWidth,H=()=>400;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(34,W()/H(),0.1,500);
+let renderer=null;
+try{renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(W(),H());stage.appendChild(renderer.domElement);}catch(e){renderer=null;}
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg'); sv.setAttribute('viewBox','0 0 760 400');
+  sv.style.width='100%'; sv.style.height='400px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  sv.appendChild(el('path',{d:'M 148 244 L 166 206 L 190 202 L 520 202 L 542 210 L 640 210 L 640 246 L 542 246 L 520 254 L 190 254 L 166 250 Z',fill:'none',stroke:'#1B1A17','stroke-width':1.3}));
+  sv.appendChild(el('circle',{cx:654,cy:228,r:14,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('text',{x:366,y:234,'text-anchor':'middle','font-size':13,fill:'#8C6A3F','letter-spacing':4},'齊法化'));
+  sv.appendChild(el('text',{x:150,y:290,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'首'));
+  sv.appendChild(el('text',{x:372,y:290,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'身'));
+  sv.appendChild(el('text',{x:590,y:290,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'柄'));
+  sv.appendChild(el('text',{x:654,y:290,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'环'));
+  sv.appendChild(el('text',{x:380,y:120,'text-anchor':'middle','font-size':10.5,fill:'#3B3630'},'「太公至國，通商工之業，便魚鹽之利」'));
+  sv.appendChild(el('text',{x:380,y:350,'text-anchor':'middle','font-size':10,fill:'#7C6D5C'},'无 WebGL，退为侧视白描'));
+  stage.appendChild(sv); btnA.style.display='none'; read.textContent='白描：首、身、柄、环，铭曰齐法化';
+}
+
+if(renderer){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,1.05));
+  const dl=new THREE.DirectionalLight(0xffffff,0.6); dl.position.set(3,8,9); scene.add(dl);
+  const bronze=new THREE.MeshStandardMaterial({color:0xA8843C,metalness:.55,roughness:.4});
+
+  const s=new THREE.Shape();
+  s.moveTo(-1.85,0.30); s.lineTo(-1.6,0.28); s.lineTo(-1.52,0.22);
+  s.lineTo(0.9,0.22); s.lineTo(1.05,0.16); s.lineTo(1.55,0.16);
+  s.lineTo(1.55,-0.16); s.lineTo(1.05,-0.16); s.lineTo(0.9,-0.22);
+  s.lineTo(-1.52,-0.22); s.lineTo(-1.62,-0.28); s.lineTo(-1.85,-0.30);
+  s.closePath();
+  const hole=new THREE.Path(); hole.absarc(1.66,0,0.15,0,Math.PI*2,true); s.holes.push(hole);
+
+  const geo=new THREE.ExtrudeGeometry(s,{depth:0.07,bevelEnabled:true,bevelThickness:0.02,bevelSize:0.02,bevelSegments:2,curveSegments:24});
+  const coin=new THREE.Mesh(geo,bronze); coin.rotation.x=-Math.PI/2.4; coin.position.set(0,0.15,0);
+  scene.add(coin);
+
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);
+  controls.enableDamping=true; controls.dampingFactor=.08; controls.minDistance=3; controls.maxDistance=12;
+  camera.position.set(1.2,3.6,4.6); controls.target.set(0,0.15,0); controls.update();
+  btnA.onclick=()=>{camera.position.set(1.2,3.6,4.6);controls.target.set(0,0.15,0);controls.update();};
+  renderer.domElement.addEventListener('pointerdown',()=>{read.textContent='刀币：首、身、柄、环；铭「齊法化」';read.style.color='#1B1A17';});
+  function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+  tick();
+  addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+TS_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="map" style="height:470px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+
+TS_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 430');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='430px';svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+const Y={jiang:92,tian:250}, LY=70;
+
+svg.appendChild(el('text',{x:84,y:40,'font-size':10.5,fill:'#1B1A17'},'姜齊　太公—桓公—景公—簡公—康公'));
+svg.appendChild(el('line',{x1:80,y1:Y.jiang,x2:700,y2:Y.jiang,stroke:'#1B1A17','stroke-width':1.2}));
+svg.appendChild(el('line',{x1:80,y1:Y.tian,x2:700,y2:Y.tian,stroke:'#8C2E23','stroke-width':1.2}));
+svg.appendChild(el('text',{x:84,y:208,'font-size':10.5,fill:'#8C2E23'},'田氏　陳完—田乞—田常—田和'));
+
+DATA.forEach((d,i)=>{
+  const base=Y[d.lane], col=(d.lane==='tian')?'#8C2E23':'#1B1A17';
+  svg.appendChild(el('line',{x1:d.x,y1:base,x2:d.x,y2:base-14,stroke:col,'stroke-width':1,'stroke-opacity':.7}));
+  const c=el('circle',{cx:d.x,cy:base,r:5,fill:col,'fill-opacity':.85});
+  c.setAttribute('data-i',i); c.style.cursor='pointer'; svg.appendChild(c);
+  const t=el('text',{x:d.x,y:LY+(d.lane==='tian'?180:0),'text-anchor':'middle','font-size':10,fill:col},d.k);
+  t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+});
+
+svg.appendChild(el('text',{x:100,y:274,'font-size':9.5,fill:'#7C6D5C'},'前11世纪封齐'));
+svg.appendChild(el('text',{x:648,y:274,'text-anchor':'middle','font-size':9.5,fill:'#7C6D5C'},'前379吕氏绝祀'));
+svg.appendChild(el('text',{x:380,y:322,'text-anchor':'middle','font-size':10,fill:'#3B3630'},'「齊政卒歸田氏」——自陳完奔齊至田和列諸侯，凡二百餘年'));
+svg.appendChild(el('text',{x:80,y:410,'font-size':9.5,fill:'#7C6D5C'},'上为姜齐世系节点，下为田氏崛起节点；点任一节点，见《齐太公世家》本文。'));
+document.getElementById('map').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){const d=DATA[i];panel.innerHTML='<b>'+d.k+'</b>　'+(d.lane==='tian'?'田氏':'姜齐')+'<br><span style="color:#3B3630">《齐太公世家》：「'+d.say+'」</span>';}
+svg.addEventListener('click',e=>{const i=e.target.getAttribute && e.target.getAttribute('data-i');if(i!==null&&i!==undefined)show(+i);});
+show(5);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1341,6 +1473,8 @@ FIGS = {
     "sh030-b-pingzhun": sh030_pingzhun,
     "sh031-a-jian": sh031_jian,
     "sh031-b-shixi": sh031_shixi,
+    "sh032-a-daobi": sh032_daobi,
+    "sh032-b-tianshi": sh032_tianshi,
 }
 
 
