@@ -108,7 +108,7 @@ def audio_block(key):
 
 
 def shaonian_of(md):
-    m = re.search(r"## (?:十二　)?少年读\s*(.+?)\s*$", md, re.S)
+    m = re.search(r"## (?:[一二三四五六七八九十]+　)?少年读\s*(.+?)\s*$", md, re.S)
     return m.group(1).strip() if m else ""
 
 
