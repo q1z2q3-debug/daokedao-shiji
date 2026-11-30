@@ -3120,6 +3120,137 @@ def sh043_hufu():
                 height=620, tip="三格：议服、辩服、饿死；一变服而强，一变礼而乱")
 
 
+HJ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="hj" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　鞍</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="96" cy="248" r="15"/><circle cx="96" cy="248" r="4"/>
+      <path d="M74 212 L118 212 L118 234 L74 234 Z"/>
+      <path d="M118 224 L134 220"/>
+      <circle cx="196" cy="248" r="15"/><circle cx="196" cy="248" r="4"/>
+      <path d="M174 212 L218 212 L218 234 L174 234 Z"/>
+      <path d="M174 224 L158 220"/>
+      <path d="M228 214 L228 160 M228 160 L244 168 L228 176"/>
+      <circle cx="156" cy="264" r="6"/>
+      <path d="M148 274 L164 274 L160 292 L152 292 Z"/>
+    </g>
+    <text x="96" y="278" text-anchor="middle" font-size="8.5" fill="#7C6D5C">齊師</text>
+    <text x="196" y="278" text-anchor="middle" font-size="8.5" fill="#7C6D5C">晉師</text>
+    <text x="156" y="308" text-anchor="middle" font-size="8.5" fill="#8C2E23">逢丑父</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">八百乘敗齊于鞍，獲逢丑父</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　稱功</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 154 L380 124 L484 154"/>
+      <path d="M288 154 L288 284 M472 154 L472 284"/>
+      <path d="M272 284 L488 284"/>
+      <circle cx="320" cy="202" r="7"/><path d="M320 194 L320 188"/>
+      <path d="M310 212 L330 212 L326 268 L314 268 Z"/>
+      <path d="M330 220 L342 216"/>
+      <circle cx="440" cy="202" r="7"/><path d="M440 194 L440 188"/>
+      <path d="M430 212 L450 212 L446 268 L434 268 Z"/>
+      <path d="M430 220 L418 232"/>
+      <rect x="356" y="240" width="60" height="6"/>
+      <path d="M362 246 L362 272 M410 246 L410 272"/>
+      <path d="M370 238 Q380 224 390 238 Q398 246 390 252 Q380 258 370 252 Q364 246 370 238 Z"/>
+    </g>
+    <text x="320" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">景公</text>
+    <text x="440" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">韓厥</text>
+    <text x="386" y="272" text-anchor="middle" font-size="8" fill="#7C6D5C">龜</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">稱趙成季之功，今後無祀</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　復祀</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <rect x="540" y="238" width="96" height="42"/>
+      <path d="M552 238 L552 280 M564 238 L564 280 M576 238 L576 280 M588 238 L588 280 M600 238 L600 280 M612 238 L612 280 M624 238 L624 280"/>
+      <path d="M540 250 L636 250 M540 268 L636 268"/>
+      <rect x="664" y="244" width="52" height="38"/>
+      <path d="M690 244 L690 282 M664 263 L716 263"/>
+      <path d="M672 250 L672 276 M682 250 L682 276 M698 250 L698 276 M708 250 L708 276" stroke-width="0.8"/>
+      <path d="M526 286 L724 286"/>
+    </g>
+    <text x="588" y="300" text-anchor="middle" font-size="8.5" fill="#7C6D5C">冊</text>
+    <text x="690" y="300" text-anchor="middle" font-size="8.5" fill="#7C6D5C">阡陌</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">復與故趙氏田邑，續趙氏祀</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《韩世家》本文；韩氏之兴，起于一次称功</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+HJ_JS = r"""
+const svg=document.getElementById("hj"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(1);
+"""
+
+SD_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="sd" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　太行</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 286 Q70 196 96 226 Q118 240 128 252 Q140 232 156 226 Q186 210 216 286"/>
+      <path d="M106 286 L106 224 L116 224 L116 212 L126 212 L126 224 L136 224 L136 212 L146 212 L146 224 L156 224 L156 286"/>
+      <path d="M116 286 L116 254 Q131 242 146 254 L146 286"/>
+      <path d="M172 286 L172 216 M172 216 L188 224 L172 232"/>
+      <path d="M208 286 L208 216 M208 216 L224 224 L208 232"/>
+      <path d="M162 286 L236 286"/>
+    </g>
+    <text x="128" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">太行</text>
+    <text x="196" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">秦軍</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">秦擊我於太行，上黨道絕</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　降趙</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M286 286 L286 200 L298 200 L298 188 L310 188 L310 200 L322 200 L322 188 L334 188 L334 200 L346 200 L346 286"/>
+      <path d="M302 286 L302 244 Q316 232 330 244 L330 286"/>
+      <circle cx="396" cy="208" r="7"/><path d="M396 200 L396 194"/>
+      <path d="M386 218 L406 218 L402 268 L390 268 Z"/>
+      <path d="M386 226 L376 246 M406 226 L416 246"/>
+      <rect x="424" y="216" width="46" height="52"/>
+      <path d="M430 224 L430 260 M438 224 L438 260 M446 224 L446 260 M454 224 L454 260 M462 224 L462 260"/>
+    </g>
+    <text x="318" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">上黨</text>
+    <text x="396" y="290" text-anchor="middle" font-size="8.5" fill="#7C6D5C">郡守</text>
+    <text x="446" y="290" text-anchor="middle" font-size="8.5" fill="#7C6D5C">降書</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">以上黨郡降趙，十七城嫁禍</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　長平</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M512 286 Q548 214 584 246 Q620 200 656 246 Q692 218 724 286"/>
+      <path d="M512 286 L724 286"/>
+      <path d="M540 276 L550 276 M562 280 L572 280 M584 274 L594 274 M606 280 L616 280 M628 274 L638 274 M650 280 L660 280 M672 276 L682 276 M694 278 L704 278"
+            stroke-width="0.9"/>
+    </g>
+    <text x="618" y="302" text-anchor="middle" font-size="9" fill="#8C2E23">四十餘萬</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">秦拔趙上黨，殺馬服子卒</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《韩世家》本文；上党一献，祸嫁于赵，韩亦不免</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SD_JS = HJ_JS.replace('"hj"','"sd"').replace('show(1);','show(0);')
+
+
 def sh044_wanwenhou():
     return page("文侯礼贤", "世家十三　魏世家　過段干木之閭而軾　李克五視　田子方驕人", WX_HTML,
                 "const DATA=" + json.dumps([
@@ -3137,6 +3268,25 @@ def sh044_qiefu():
                     {"k":"三　河外","say":"安釐王三十年，无忌归魏，率五国兵攻秦，败之河外，走蒙骜。魏太子增质于秦，秦怒欲囚之；或为增说秦王，乃止。三十四年，安釐王卒，信陵君无忌卒。"},
                 ], ensure_ascii=False) + ";\n" + QF_JS,
                 height=620, tip="三格：围邯郸、矫符夺军、河外破秦；符可矫，义不可矫")
+
+
+def sh045_hanjue():
+    return page("韩厥存孤", "世家十五　韓世家　鞍之戰　稱趙成季之功　復趙氏田邑", HJ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　鞍","say":"韩厥，晋景公之三年。景公十一年，厥与郤克将兵八百乘伐齐，败齐顷公于鞍，获逢丑父。于是晋作六卿，而韩厥在一卿之位。"},
+                    {"k":"二　称功","say":"晋景公十七年，病，卜大业之不遂者为祟。韩厥称赵成季之功，今后无祀，以感景公。景公问曰：尚有世乎？厥于是言赵武，而复与故赵氏田邑，续赵氏祀。"},
+                    {"k":"三　复祀","say":"屠岸贾诛赵氏时，韩厥止贾不听，告赵朔令亡；朔曰：子必能不绝赵祀，死不恨矣。及贾诛赵氏，厥称疾不出。程婴、公孙杵臼之藏赵孤，厥知之。"},
+                ], ensure_ascii=False) + ";\n" + HJ_JS,
+                height=620, tip="三格：鞍战、称功、复祀；韩氏之兴，起于一次称功")
+
+def sh045_shangdang():
+    return page("上党嫁祸", "世家十五　韓世家　秦擊太行　上黨降趙　長平四十萬", SD_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　太行","say":"桓惠王九年，秦拔我陉，城汾旁。十年，秦击我于太行。上党郡守以上党郡降赵——韩不能守，乃以地嫁祸于赵。"},
+                    {"k":"二　降赵","say":"上党十七城降赵，赵受之，发兵取上党，廉颇军长平。韩之谋：秦服其劳而赵受其利，祸嫁于邻，己可以少纾。"},
+                    {"k":"三　长平","say":"桓惠王十四年，秦拔赵上党，杀马服子卒四十余万于长平。韩嫁祸于赵，赵以四十万人受之；而韩亦不免，二十九年秦拔我十三城，王安九年秦虏王安，韩亡。"},
+                ], ensure_ascii=False) + ";\n" + SD_JS,
+                height=620, tip="三格：道绝、献地、长平；嫁祸者亦不免于祸")
 
 
 FIGS = {
@@ -3180,6 +3330,8 @@ FIGS = {
     "sh043-b-hufu": sh043_hufu,
     "sh044-a-wanwenhou": sh044_wanwenhou,
     "sh044-b-qiefu": sh044_qiefu,
+    "sh045-a-hanjue": sh045_hanjue,
+    "sh045-b-shangdang": sh045_shangdang,
 }
 
 
