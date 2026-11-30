@@ -1,0 +1,62 @@
+<!--h:400--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文王十子·存亡谱</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+</style></head>
+<body><div class="wrap"><h1>文王十子·存亡谱</h1><div class="subline">世家五　管蔡世家　同母十人　一诛一放一存　德与不德分途</div><hr>
+
+<div style="max-width:820px;margin:0 auto">
+<svg id="tree" viewBox="0 0 760 300" style="width:100%;height:300px;display:block">
+  <g cursor="pointer">
+    <rect x="330" y="26" width="100" height="38" fill="none" stroke="#1B1A17" stroke-width="1.3"/>
+    <text x="380" y="51" text-anchor="middle" font-size="13" fill="#1B1A17" letter-spacing="3">文王</text>
+  </g>
+  <line x1="380" y1="64" x2="380" y2="86" stroke="#1B1A17" stroke-width="1"/>
+  <line x1="68" y1="86" x2="725" y2="86" stroke="#B9B1A3" stroke-width="1"/>
+  <g id="nodes"></g>
+  <text x="30" y="272" font-size="9.5" fill="#7C6D5C">十人同母而生：朱框为「诛·放」，墨框为「得国」，灰框为「后无见／为他国所灭」</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+
+<hr><div class="tip">文王十子，同母而生；十人之中，一诛、一放、二无后见、一为晋所灭；点一人见本文</div></div>
+<script>const DATA=[{"k": "伯邑考", "f": "早卒", "say": "伯邑考，其后不知所封。"}, {"k": "武王发", "f": "周", "say": "武王发，其后为周，有本纪言。"}, {"k": "管叔鲜", "f": "诛", "say": "管叔鲜作乱诛死，无后。"}, {"k": "周公旦", "f": "鲁", "say": "周公旦，其后为鲁，有世家言。"}, {"k": "蔡叔度", "f": "放·复封", "say": "蔡叔度，其后为蔡，有世家言。其子胡改行率德，复封于蔡，是为蔡仲。"}, {"k": "曹叔振铎", "f": "曹", "say": "曹叔振铎，有后为曹，有世家言。"}, {"k": "成叔武", "f": "后无见", "say": "成叔武，其后世无所见。"}, {"k": "霍叔处", "f": "晋灭霍", "say": "霍叔处，其后晋献公时灭霍。"}, {"k": "康叔封", "f": "卫", "say": "康叔封，其后为卫，有世家言。周公举为周司寇，有令名于天下。"}, {"k": "冉季载", "f": "后无见", "say": "冉季载，其后世无所见。周公举为周司空，皆有令名于天下。"}];
+
+const NS='http://www.w3.org/2000/svg';
+const POS=[[68],[141],[214],[287],[360],[433],[506],[579],[652],[725]].map(p=>[p[0],150]);
+const COL=f=>(f==='诛'||f==='放·复封')?'#8C2E23':((f==='周'||f==='鲁'||f==='曹'||f==='卫')?'#1B1A17':'#8A8378');
+const nodes=document.getElementById('nodes');
+DATA.forEach((d,i)=>{
+  const x=POS[i][0], y=POS[i][1], c=COL(d.f);
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const ln=document.createElementNS(NS,'line');
+  ln.setAttribute('x1',x); ln.setAttribute('y1',86); ln.setAttribute('x2',x); ln.setAttribute('y2',y-26);
+  ln.setAttribute('stroke',c); ln.setAttribute('stroke-width',1); ln.setAttribute('stroke-opacity',.5);
+  g.appendChild(ln);
+  const r=document.createElementNS(NS,'rect');
+  r.setAttribute('x',x-33); r.setAttribute('y',y-26); r.setAttribute('width',66); r.setAttribute('height',52);
+  r.setAttribute('fill','none'); r.setAttribute('stroke',c); r.setAttribute('stroke-width',1.1);
+  g.appendChild(r);
+  const t1=document.createElementNS(NS,'text');
+  t1.setAttribute('x',x); t1.setAttribute('y',y-3); t1.setAttribute('text-anchor','middle');
+  t1.setAttribute('font-size',9.5); t1.setAttribute('fill',c); t1.textContent=d.k;
+  g.appendChild(t1);
+  const t2=document.createElementNS(NS,'text');
+  t2.setAttribute('x',x); t2.setAttribute('y',y+15); t2.setAttribute('text-anchor','middle');
+  t2.setAttribute('font-size',9); t2.setAttribute('fill',c); t2.textContent=d.f;
+  g.appendChild(t2);
+  g.addEventListener('click',()=>{show(i);});
+  nodes.appendChild(g);
+});
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b>　<span style="color:#8C2E23">'+d.f+'</span><br><span style="color:#3B3630">'+d.say+'</span>';}
+show(2);
+</script></body></html>

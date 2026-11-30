@@ -1726,6 +1726,139 @@ show(0);
 """
 
 
+def sh035_sanjian():
+    return page("三监之乱", "世家五　管蔡世家　封叔鲜于管　封叔度于蔡　挟武庚以作乱　周公东征", SJ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "三监之分", "say": "封叔鲜于管，封叔度于蔡：二人相纣子武庚禄父，治殷遗民。封叔处于霍，是为三监。"},
+                    {"k": "流言与作乱", "say": "武王既崩，成王少，周公旦专王室。管叔、蔡叔疑周公之为不利于成王，乃挟武庚以作乱。"},
+                    {"k": "东征分殷", "say": "周公旦承成王命伐诛武庚，杀管叔，而放蔡叔，迁之，与车十乘、徒七十人从。分殷余民为二：一封微子启于宋，一封康叔为卫君。"},
+                ], ensure_ascii=False) + ";\n" + SJ_JS,
+                height=430, tip="三格：三监之分、流言作乱、东征分殷；点一格见本文")
+
+
+def sh035_shizi():
+    return page("文王十子·存亡谱", "世家五　管蔡世家　同母十人　一诛一放一存　德与不德分途", SZ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "伯邑考", "f": "早卒", "say": "伯邑考，其后不知所封。"},
+                    {"k": "武王发", "f": "周", "say": "武王发，其后为周，有本纪言。"},
+                    {"k": "管叔鲜", "f": "诛", "say": "管叔鲜作乱诛死，无后。"},
+                    {"k": "周公旦", "f": "鲁", "say": "周公旦，其后为鲁，有世家言。"},
+                    {"k": "蔡叔度", "f": "放·复封", "say": "蔡叔度，其后为蔡，有世家言。其子胡改行率德，复封于蔡，是为蔡仲。"},
+                    {"k": "曹叔振铎", "f": "曹", "say": "曹叔振铎，有后为曹，有世家言。"},
+                    {"k": "成叔武", "f": "后无见", "say": "成叔武，其后世无所见。"},
+                    {"k": "霍叔处", "f": "晋灭霍", "say": "霍叔处，其后晋献公时灭霍。"},
+                    {"k": "康叔封", "f": "卫", "say": "康叔封，其后为卫，有世家言。周公举为周司寇，有令名于天下。"},
+                    {"k": "冉季载", "f": "后无见", "say": "冉季载，其后世无所见。周公举为周司空，皆有令名于天下。"},
+                ], ensure_ascii=False) + ";\n" + SZ_JS,
+                height=400, tip="文王十子，同母而生；十人之中，一诛、一放、二无后见、一为晋所灭；点一人见本文")
+
+
+SJ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="panels" viewBox="0 34 760 350" style="width:100%;height:350px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="30" y="70" width="212" height="252" fill="none" stroke="#B9B1A3"/>
+    <text x="44" y="92" font-size="10" fill="#8C2E23">一　三监之分</text>
+    <g stroke="#1B1A17" stroke-width="1.1" fill="none">
+      <path d="M54 248 L54 214 L86 214 L86 248"/><path d="M48 214 L70 198 L92 214"/>
+      <path d="M100 248 L100 214 L132 214 L132 248"/><path d="M94 214 L116 198 L138 214"/>
+      <path d="M146 248 L146 214 L178 214 L178 248"/><path d="M140 214 L162 198 L184 214"/>
+    </g>
+    <text x="70" y="266" text-anchor="middle" font-size="9" fill="#8C2E23">管</text>
+    <text x="116" y="266" text-anchor="middle" font-size="9" fill="#8C2E23">蔡</text>
+    <text x="162" y="266" text-anchor="middle" font-size="9" fill="#1B1A17">霍</text>
+    <text x="136" y="300" text-anchor="middle" font-size="9" fill="#7C6D5C">三人相武庚，治殷遗民</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="262" y="70" width="212" height="252" fill="none" stroke="#B9B1A3"/>
+    <text x="276" y="92" font-size="10" fill="#8C2E23">二　流言与作乱</text>
+    <g stroke="#1B1A17" stroke-width="1.1" fill="none">
+      <rect x="292" y="150" width="46" height="62"/><line x1="292" y1="150" x2="338" y2="212"/><line x1="338" y1="150" x2="292" y2="212"/>
+    </g>
+    <text x="315" y="186" text-anchor="middle" font-size="9" fill="#1B1A17">疑</text>
+    <path d="M350 178 q28 -14 48 2" fill="none" stroke="#8C2E23" stroke-width="1" stroke-dasharray="5 4"/>
+    <g stroke="#3B3630" stroke-width="1" fill="none">
+      <path d="M404 248 L404 206 L452 206 L452 248"/><path d="M396 206 L428 186 L460 206"/>
+    </g>
+    <text x="428" y="268" text-anchor="middle" font-size="9" fill="#3B3630">武庚</text>
+    <text x="366" y="300" text-anchor="middle" font-size="9" fill="#7C6D5C">挟武庚以作乱</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="494" y="70" width="212" height="252" fill="none" stroke="#B9B1A3"/>
+    <text x="508" y="92" font-size="10" fill="#8C2E23">三　东征分殷</text>
+    <path d="M516 262 L556 226" fill="none" stroke="#8C2E23" stroke-width="1.4"/>
+    <path d="M556 226 L545 231 M556 226 L548 235" fill="none" stroke="#8C2E23" stroke-width="1.4"/>
+    <g stroke="#1B1A17" stroke-width="1" fill="none">
+      <path d="M562 262 L562 234 L598 234 L598 262"/><path d="M556 234 L580 218 L604 234"/>
+      <path d="M622 262 L622 234 L658 234 L658 262"/><path d="M616 234 L640 218 L664 234"/>
+    </g>
+    <text x="580" y="280" text-anchor="middle" font-size="9" fill="#1B1A17">宋</text>
+    <text x="640" y="280" text-anchor="middle" font-size="9" fill="#1B1A17">卫</text>
+    <text x="586" y="306" text-anchor="middle" font-size="9" fill="#7C6D5C">杀管叔，放蔡叔，分殷民为二</text>
+  </g>
+  <line x1="30" y1="348" x2="734" y2="348" stroke="#D8D1C3"/>
+  <text x="30" y="370" font-size="9.5" fill="#7C6D5C">点任一格，见《管蔡世家》本文</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SJ_JS = r"""
+const svg=document.getElementById('panels'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+svg.addEventListener('click',e=>{const g=e.target.closest?e.target.closest('g[data-i]'):null;if(g)show(+g.getAttribute('data-i'));});
+show(0);
+"""
+
+SZ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="tree" viewBox="0 0 760 300" style="width:100%;height:300px;display:block">
+  <g cursor="pointer">
+    <rect x="330" y="26" width="100" height="38" fill="none" stroke="#1B1A17" stroke-width="1.3"/>
+    <text x="380" y="51" text-anchor="middle" font-size="13" fill="#1B1A17" letter-spacing="3">文王</text>
+  </g>
+  <line x1="380" y1="64" x2="380" y2="86" stroke="#1B1A17" stroke-width="1"/>
+  <line x1="68" y1="86" x2="725" y2="86" stroke="#B9B1A3" stroke-width="1"/>
+  <g id="nodes"></g>
+  <text x="30" y="272" font-size="9.5" fill="#7C6D5C">十人同母而生：朱框为「诛·放」，墨框为「得国」，灰框为「后无见／为他国所灭」</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SZ_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const POS=[[68],[141],[214],[287],[360],[433],[506],[579],[652],[725]].map(p=>[p[0],150]);
+const COL=f=>(f==='诛'||f==='放·复封')?'#8C2E23':((f==='周'||f==='鲁'||f==='曹'||f==='卫')?'#1B1A17':'#8A8378');
+const nodes=document.getElementById('nodes');
+DATA.forEach((d,i)=>{
+  const x=POS[i][0], y=POS[i][1], c=COL(d.f);
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const ln=document.createElementNS(NS,'line');
+  ln.setAttribute('x1',x); ln.setAttribute('y1',86); ln.setAttribute('x2',x); ln.setAttribute('y2',y-26);
+  ln.setAttribute('stroke',c); ln.setAttribute('stroke-width',1); ln.setAttribute('stroke-opacity',.5);
+  g.appendChild(ln);
+  const r=document.createElementNS(NS,'rect');
+  r.setAttribute('x',x-33); r.setAttribute('y',y-26); r.setAttribute('width',66); r.setAttribute('height',52);
+  r.setAttribute('fill','none'); r.setAttribute('stroke',c); r.setAttribute('stroke-width',1.1);
+  g.appendChild(r);
+  const t1=document.createElementNS(NS,'text');
+  t1.setAttribute('x',x); t1.setAttribute('y',y-3); t1.setAttribute('text-anchor','middle');
+  t1.setAttribute('font-size',9.5); t1.setAttribute('fill',c); t1.textContent=d.k;
+  g.appendChild(t1);
+  const t2=document.createElementNS(NS,'text');
+  t2.setAttribute('x',x); t2.setAttribute('y',y+15); t2.setAttribute('text-anchor','middle');
+  t2.setAttribute('font-size',9); t2.setAttribute('fill',c); t2.textContent=d.f;
+  g.appendChild(t2);
+  g.addEventListener('click',()=>{show(i);});
+  nodes.appendChild(g);
+});
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b>　<span style="color:#8C2E23">'+d.f+'</span><br><span style="color:#3B3630">'+d.say+'</span>';}
+show(2);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1747,6 +1880,8 @@ FIGS = {
     "sh033-b-lishen": sh033_lishen,
     "sh034-a-gantang": sh034_gantang,
     "sh034-b-sie": sh034_sie,
+    "sh035-a-sanjian": sh035_sanjian,
+    "sh035-b-shizi": sh035_shizi,
 }
 
 
