@@ -5571,6 +5571,174 @@ def sh058_sanyan():
                 height=620, tip="三格：燕饮传位之言·罍樽先王之命·桐叶戏言")
 
 
+W59A_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="wza" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　儒服</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M64 244 L64 286 M212 244 L212 286" stroke-width="0.9"/>
+      <path d="M56 244 L220 244" stroke-width="1.2"/>
+      <path d="M92 244 L84 250 L92 258 L92 286 L118 286 L118 258 L126 250 L118 244" stroke-width="1.1"/>
+      <path d="M92 258 L86 274 L78 286 M118 258 L124 274 L132 286" stroke-width="0.7"/>
+      <path d="M100 244 L110 258 M110 244 L100 258" stroke-width="0.5"/>
+      <path d="M124 250 Q136 262 148 258" stroke-width="0.6"/>
+      <path d="M100 262 L118 262" stroke-width="0.3"/>
+      <path d="M162 208 L182 208 L182 200 L186 194 L190 200 L190 208 L210 208" stroke-width="0.9"/>
+      <path d="M162 208 Q186 216 210 208" stroke-width="0.7"/>
+      <path d="M186 194 L186 188" stroke-width="0.5"/>
+    </g>
+    <text x="186" y="180" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">冠</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">被服造次必於儒者</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">山東諸儒多從之游</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　折軸</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M300 262 L420 250 L424 264 L304 276 Z" stroke-width="1"/>
+      <circle cx="318" cy="280" r="9"/><circle cx="318" cy="280" r="2.4"/>
+      <circle cx="402" cy="292" r="9"/><circle cx="402" cy="292" r="2.4"/>
+      <path d="M318 271 L318 250" stroke-width="0.6"/>
+      <path d="M300 258 L366 252" stroke-width="1"/>
+      <path d="M370 251 L376 251 L381 245 L386 252 L392 251 L398 251" stroke-width="1"/>
+      <path d="M402 250 L424 248" stroke-width="0.9"/>
+      <path d="M424 258 L444 276 L438 282" stroke-width="0.8"/>
+      <path d="M452 268 L472 262" stroke-width="0.4" stroke-dasharray="5 5"/>
+    </g>
+    <text x="380" y="232" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">軸折車廢</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">既已上車，軸折車廢</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">江陵父老流涕曰「吾王不反矣」</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　牛車</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M556 240 Q552 230 560 228 L600 228 Q612 232 612 246 L612 264 Q612 272 604 272 L566 272 Q556 268 556 258 Z" stroke-width="1.1"/>
+      <path d="M556 252 L540 244 L536 250" stroke-width="0.9"/>
+      <path d="M540 244 L534 236 M544 246 L540 238" stroke-width="0.6"/>
+      <path d="M556 268 L556 286 M566 272 L566 286 M602 272 L602 286 M612 266 L612 286" stroke-width="0.6"/>
+      <path d="M612 248 L646 252" stroke-width="0.7"/>
+      <circle cx="660" cy="278" r="9"/><circle cx="660" cy="278" r="2.4"/>
+      <path d="M646 256 L700 256 L700 268 L646 268 Z" stroke-width="1"/>
+      <path d="M652 256 L652 286 M694 256 L694 286" stroke-width="0.4"/>
+      <path d="M700 250 L714 244" stroke-width="0.6"/>
+    </g>
+    <text x="584" y="216" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">牛</text>
+    <text x="672" y="240" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">車</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">其後諸侯貧者或乘牛車也</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">諸侯獨得食租稅，奪之權</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+W59B_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="wzb" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　藥</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M70 250 L226 250 L226 256 L70 256 Z" stroke-width="1"/>
+      <path d="M78 256 L78 286 M218 256 L218 286" stroke-width="0.6"/>
+      <path d="M92 226 Q78 226 78 244 L78 250 L132 250 L132 244 Q132 226 118 226" stroke-width="1.1"/>
+      <path d="M92 226 L118 226" stroke-width="0.6"/>
+      <path d="M132 240 L142 236 L146 250" stroke-width="0.8"/>
+      <path d="M158 250 L172 250 L169 218 L161 218 Z" stroke-width="1"/>
+      <path d="M161 218 L169 218" stroke-width="0.7"/>
+      <path d="M180 250 L188 250 L188 214" stroke-width="0.8"/>
+      <circle cx="188" cy="212" r="2.5"/>
+    </g>
+    <text x="132" y="208" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">藥</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">醫進藥，太子勃不自嘗藥</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">又不宿留侍病</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　榷會</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M330 286 L330 226 L446 226 L446 286" stroke-width="1.1"/>
+      <path d="M322 226 L454 226 L446 212 L330 212 Z" stroke-width="0.9"/>
+      <path d="M356 286 L356 226 M420 286 L420 226" stroke-width="0.5"/>
+      <path d="M348 286 L348 262 L366 262 L366 286" stroke-width="0.8"/>
+      <path d="M410 286 L410 262 L428 262 L428 286" stroke-width="0.8"/>
+      <path d="M370 250 L398 250" stroke-width="0.6"/>
+      <circle cx="384" cy="244" r="5"/><circle cx="378" cy="252" r="4"/>
+    </g>
+    <text x="384" y="204" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">市</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">使使即縣為賈人榷會</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">入多於國經租稅</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　樓車</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <circle cx="570" cy="278" r="9"/><circle cx="570" cy="278" r="2.4"/>
+      <circle cx="628" cy="278" r="9"/><circle cx="628" cy="278" r="2.4"/>
+      <path d="M560 258 L638 258 L638 270 L560 270 Z" stroke-width="1"/>
+      <path d="M562 258 L562 226 L636 226 L636 258" stroke-width="1"/>
+      <path d="M566 226 L566 210 L574 210 L574 226 M626 226 L626 210 L634 210 L634 226" stroke-width="0.6"/>
+      <path d="M574 236 L626 236 M574 246 L626 246" stroke-width="0.4"/>
+      <path d="M644 250 L690 250" stroke-width="0.8"/>
+      <path d="M690 250 L682 245 M690 250 L682 255" stroke-width="0.7"/>
+      <path d="M652 240 L684 240" stroke-width="0.7"/>
+      <path d="M684 240 L676 236 M684 240 L676 244" stroke-width="0.6"/>
+    </g>
+    <text x="600" y="200" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">樓車</text>
+    <text x="672" y="232" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">鏃矢</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">私作樓車鏃矢戰守備</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">候淮南之起</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+W59A_JS = r"""
+const svg=document.getElementById("wza"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+W59B_JS = r"""
+const svg=document.getElementById("wzb"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh059_sanwu():
+    return page("三物", "世家二十九　五宗世家　儒服　折軸　牛車", W59A_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　儒服","say":"河间献王德，以孝景帝前二年用皇子为河间王。好儒学，被服造次必于儒者。山东诸儒多从之游。"},
+                    {"k":"二　折轴","say":"四年，坐侵庙壖垣为宫，上征荣。荣行，祖于江陵北门。既已上车，轴折车废。江陵父老流涕窃言曰「吾王不反矣！」荣至，诣中尉府簿。中尉郅都责讯王，王恐，自杀。葬蓝田。燕数万衔土置冢上，百姓怜之。"},
+                    {"k":"三　牛车","say":"太史公曰：高祖时诸侯皆赋，得自除内史以下，汉独为置丞相，黄金印……自吴楚反后，五宗王世，汉为置二千石，去「丞相」曰「相」，银印。诸侯独得食租税，夺之权。其后诸侯贫者或乘牛车也。"},
+                ], ensure_ascii=False) + ";\n" + W59A_JS,
+                height=620, tip="三格：儒服·折轴之车·牛车")
+
+def sh059_sansi():
+    return page("三私", "世家二十九　五宗世家　藥　榷會　樓車", W59B_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　药","say":"及宪王病甚，诸幸姬常侍病，故王后亦以妒媢不常侍病，辄归舍。医进药，太子勃不自尝药，又不宿留侍病。及王薨，王后、太子乃至。"},
+                    {"k":"二　榷会","say":"而赵王擅权，使使即县为贾人榷会，入多于国经租税。以是赵王家多金钱，然所赐姬诸子，亦尽之矣。"},
+                    {"k":"三　楼车","say":"胶东康王寄，以孝景中二年用皇子为胶东王。二十八年卒。淮南王谋反时，寄微闻其事，私作楼车鏃矢战守备，候淮南之起。及吏治淮南之事，辞出之。寄于上最亲，意伤之，发病而死，不敢置后。"},
+                ], ensure_ascii=False) + ";\n" + W59B_JS,
+                height=620, tip="三格：药不尝·县为榷会·私作楼车")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -5639,6 +5807,8 @@ FIGS = {
     "sh057-b-sanjie": sh057_sanjie,
     "sh058-a-sanzan": sh058_sanzan,
     "sh058-b-sanyan": sh058_sanyan,
+    "sh059-a-sanwu": sh059_sanwu,
+    "sh059-b-sansi": sh059_sansi,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
