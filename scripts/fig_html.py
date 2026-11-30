@@ -5405,6 +5405,172 @@ def sh057_sanjie():
                 height=620, tip="三格：细柳军门·昌邑绝粮·赐食无箸")
 
 
+L58A_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="lxa" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　東苑</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M52 286 L52 252 L232 252 L232 286" stroke-width="1"/>
+      <path d="M60 252 L60 246 L76 246 L76 252 M92 252 L92 246 L108 246 L108 252 M124 252 L124 246 L140 246 L140 252 M156 252 L156 246 L172 246 L172 252 M188 252 L188 246 L204 246 L204 252 M220 252 L220 246 L232 246" stroke-width="0.5"/>
+      <path d="M118 286 L118 270 L164 270 L164 286" stroke-width="0.8"/>
+      <path d="M66 196 L214 196 L214 206 L66 206 Z" stroke-width="1"/>
+      <path d="M66 196 L74 188 L206 188 L214 196" stroke-width="0.7"/>
+      <path d="M80 206 L80 252 M110 206 L110 252 M140 206 L140 252 M170 206 L170 252 M200 206 L200 252" stroke-width="0.6"/>
+      <path d="M74 188 L86 176 L194 176 L206 188" stroke-width="0.5"/>
+    </g>
+    <text x="140" y="172" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">複道</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">筑東苑方三百餘里，廣睢陽城七十里</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">自宮連屬於平臺三十餘里</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　旌旗</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M316 286 L316 190" stroke-width="0.9"/>
+      <path d="M316 194 L372 198 L372 216 L316 212 Z" stroke-width="0.9"/>
+      <path d="M322 200 L366 204 M322 206 L366 210" stroke-width="0.3"/>
+      <path d="M400 286 L400 204" stroke-width="0.8"/>
+      <path d="M400 206 L442 212 L442 226 L400 220 Z" stroke-width="0.8"/>
+      <path d="M406 212 L436 216" stroke-width="0.3"/>
+      <circle cx="404" cy="280" r="8"/><circle cx="404" cy="280" r="2"/>
+      <path d="M396 262 L440 262 L440 274 L396 274 Z" stroke-width="0.9"/>
+      <path d="M440 268 L452 264" stroke-width="0.6"/>
+      <circle cx="456" cy="280" r="8"/><circle cx="456" cy="280" r="2"/>
+    </g>
+    <text x="344" y="182" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">天子旌旗</text>
+    <text x="424" y="238" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">千乘萬騎</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">得賜天子旌旗，出從千乘萬騎</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">出言蹕，入言警</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　府庫</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M534 262 L590 262" stroke-width="0.9"/>
+      <path d="M540 262 L540 286 M584 262 L584 286" stroke-width="0.6"/>
+      <path d="M548 262 L544 218 M556 262 L560 214 M568 262 L572 218" stroke-width="0.9"/>
+      <path d="M544 218 L540 214 L548 214 M560 214 L556 210 L564 210 M572 218 L568 214 L576 214" stroke-width="0.5"/>
+      <path d="M604 262 L648 262 L648 282 L604 282 Z" stroke-width="1"/>
+      <path d="M610 262 L610 250 L642 250 L642 262" stroke-width="0.7"/>
+      <circle cx="664" cy="252" r="4"/><circle cx="674" cy="246" r="4"/><circle cx="684" cy="252" r="4"/>
+      <path d="M664 256 Q674 262 684 256" stroke-width="0.5"/>
+    </g>
+    <text x="562" y="204" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">弩弓矛</text>
+    <text x="626" y="244" font-size="7.5" fill="#8C2E23" text-anchor="middle" stroke="none">金錢</text>
+    <text x="676" y="228" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">珠玉</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">兵器弩弓矛數十萬</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">珠玉寶器多於京師</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+L58B_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="lxb" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　燕飲</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M56 262 L230 262 L230 268 L56 268 Z" stroke-width="1"/>
+      <path d="M64 268 L64 286 M222 268 L222 286" stroke-width="0.6"/>
+      <path d="M84 232 L100 232 L98 256 L86 256 Z" stroke-width="1"/>
+      <path d="M80 232 L104 232" stroke-width="0.6"/>
+      <path d="M88 256 L88 262 M96 256 L96 262" stroke-width="0.5"/>
+      <path d="M132 240 L148 240 L146 258 L134 258 Z" stroke-width="1"/>
+      <path d="M126 236 L154 236 L150 244 L130 244 Z" stroke-width="0.9"/>
+      <path d="M134 258 L134 262 M146 258 L146 262" stroke-width="0.5"/>
+      <path d="M180 250 L212 250 L212 262 L180 262 Z" stroke-width="0.9"/>
+      <path d="M186 244 L206 244" stroke-width="0.5"/>
+    </g>
+    <text x="140" y="222" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">燕飲</text>
+    <text x="142" y="304" text-anchor="middle" font-size="9.5" fill="#8C2E23" stroke="none">千秋萬歲後傳於王</text>
+    <text x="142" y="324" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">王辭謝，雖知非至言，然心內喜</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　罍樽</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M352 286 Q340 250 348 228 L390 228 Q398 250 386 286" stroke-width="1.2"/>
+      <path d="M344 228 L394 228 L394 216 L344 216 Z" stroke-width="0.9"/>
+      <path d="M350 216 L350 208 L362 204 L374 204" stroke-width="0.6"/>
+      <path d="M348 244 L338 240 M390 244 L400 240" stroke-width="0.7"/>
+      <path d="M352 250 L386 250" stroke-width="0.3"/>
+      <path d="M300 286 L300 236 L316 236 L316 286" stroke-width="0.9"/>
+      <path d="M318 286 L430 286" stroke-width="0.5"/>
+      <path d="M318 262 L430 262" stroke-width="0.4" stroke-dasharray="6 5"/>
+      <path d="M418 246 L446 246 L446 258 L418 258 Z" stroke-width="0.8"/>
+    </g>
+    <text x="380" y="196" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">罍樽　直千金</text>
+    <text x="300" y="230" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">府</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">先王有命，無得以罍樽與人</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">平王直使人開府取罍樽，賜任王后</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　桐葉</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M574 244 L596 214 L618 232 L640 208 L662 236 L646 262 L614 268 L590 258 Z" stroke-width="1"/>
+      <path d="M596 214 L612 268 M618 232 L617 268 M640 208 L633 262 M574 244 L588 258" stroke-width="0.3"/>
+      <path d="M614 268 L620 286" stroke-width="0.7"/>
+      <path d="M672 274 L692 274 L692 268 L682 256 L672 268 Z" stroke-width="0.9"/>
+      <path d="M672 268 L692 268" stroke-width="0.4"/>
+    </g>
+    <text x="618" y="200" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">桐葉</text>
+    <text x="680" y="280" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">圭</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">取一桐葉以與之，曰「吾用封汝」</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">人主無過舉，不當有戲言</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+L58A_JS = r"""
+const svg=document.getElementById("lxa"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+L58B_JS = r"""
+const svg=document.getElementById("lxb"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh058_sanzan():
+    return page("三僭", "世家二十八　梁孝王世家　東苑　旌旗　府庫", L58A_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　东苑","say":"孝王，窦太后少子也，爱之，赏赐不可胜道。于是孝王筑东苑，方三百余里。广睢阳城七十里。大治宫室，为复道，自宫连属于平台三十余里。"},
+                    {"k":"二　旌旗","say":"得赐天子旌旗，出从千乘万骑。东西驰猎，拟于天子。出言跸，入言警。招延四方豪桀，自山以东游说之士莫不毕至。"},
+                    {"k":"三　府库","say":"公孙诡多奇邪计，初见王，赐千金，官至中尉，梁号之曰公孙将军。梁多作兵器弩弓矛数十万，而府库金钱且百巨万，珠玉宝器多于京师。"},
+                ], ensure_ascii=False) + ";\n" + L58A_JS,
+                height=620, tip="三格：东苑复道·天子旌旗·府库兵器")
+
+def sh058_sanyan():
+    return page("三言", "世家二十八　梁孝王世家　燕飲　罍樽　桐葉", L58B_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　燕饮","say":"二十五年，复入朝。是时上未置太子也。上与梁王燕饮，尝从容言曰「千秋万岁后传于王」。王辞谢。虽知非至言，然心内喜。太后亦然。"},
+                    {"k":"二　罍樽","say":"初，孝王在时，有罍樽，直千金。孝王诫后世，善保罍樽，无得以与人。任王后闻而欲得罍樽。平王大母李太后曰「先王有命，无得以罍樽与人。他物虽百巨万，犹自恣也」。任王后绝欲得之。"},
+                    {"k":"三　桐叶","say":"故成王与小弱弟立树下，取一桐叶以与之，曰「吾用封汝」。周公闻之，进见曰「天王封弟，甚善」。成王曰「吾直与戏耳」。周公曰「人主无过举，不当有戏言，言之必行之」。于是乃封小弟以应县。"},
+                ], ensure_ascii=False) + ";\n" + L58B_JS,
+                height=620, tip="三格：燕饮传位之言·罍樽先王之命·桐叶戏言")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -5471,6 +5637,8 @@ FIGS = {
     "sh056-b-sanzi": sh056_sanzi,
     "sh057-a-sanben": sh057_sanben,
     "sh057-b-sanjie": sh057_sanjie,
+    "sh058-a-sanzan": sh058_sanzan,
+    "sh058-b-sanyan": sh058_sanyan,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
