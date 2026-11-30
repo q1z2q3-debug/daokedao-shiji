@@ -1,0 +1,72 @@
+<!--h:620--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四人之终</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+</style></head>
+<body><div class="wrap"><h1>四人之终</h1><div class="subline">世家十一　越王句踐世家　夫差自裁　子胥屬鏤　文種賜劍　范蠡浮海</div><hr>
+
+<div style="max-width:830px;margin:0 auto">
+<svg id="sr" viewBox="0 0 760 420" style="width:100%;height:420px;display:block">
+  <text x="24" y="28" font-size="10.5" fill="#7C6D5C">越既平吳，四人之終：一自裁、一賜劍、一賜劍、一浮海</text>
+  <g id="cards"></g>
+  <g id="glyphs" stroke="#1B1A17" stroke-width="1.1" fill="none">
+    <path d="M284 96 L318 92 L316 146 L282 150 Z M290 102 L288 144 M302 99 L300 145"/>
+    <g transform="translate(676,118) rotate(22)">
+      <path d="M-1.5 -26 L1.5 -26 L2 0 L-2 0 Z"/>
+      <path d="M-8 0 L8 0"/>
+      <path d="M-1.5 0 L-1.5 12 L1.5 12 L1.5 0"/>
+      <circle cx="0" cy="15" r="2.6"/>
+    </g>
+    <ellipse cx="700" cy="104" rx="8" ry="4.5"/><circle cx="700" cy="104" r="1.4"/>
+    <g transform="translate(302,264) rotate(-22)">
+      <path d="M-1.5 -26 L1.5 -26 L2 0 L-2 0 Z"/>
+      <path d="M-8 0 L8 0"/>
+      <path d="M-1.5 0 L-1.5 12 L1.5 12 L1.5 0"/>
+      <circle cx="0" cy="15" r="2.6"/>
+    </g>
+    <rect x="322" y="238" width="18" height="50"/>
+    <path d="M322 252 L340 252 M322 266 L340 266 M322 280 L340 280"/>
+    <path d="M650 282 Q676 300 702 282 M662 282 L690 282 M668 275 L668 282 M684 275 L684 282"/>
+  </g>
+  <text x="24" y="372" font-size="10" fill="#8C2E23">范蠡曰：蜚鳥盡，良弓藏；狡兔死，走狗烹。越王為人長頸鳥喙，可與共患難，不可與共樂。</text>
+  <text x="24" y="398" font-size="9.5" fill="#7C6D5C">點一卡，見《越王句踐世家》本文；四人同功不同終</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+
+<hr><div class="tip">四卡并置：自裁、賜劍、賜劍、浮海；同功而不同終</div></div>
+<script>const DATA=[{"k": "吳王夫差", "end": "自裁", "line": "吾無面以見子胥也", "say": "越復棲吳王於姑蘇之山，吳王使公孫雄肉袒膝行請成；句踐不忍，范蠡鼓進兵。吳王謝曰：吾老矣，不能事君王。遂自殺。乃蔽其面，曰：吾無面以見子胥也！"}, {"k": "伍子胥", "end": "賜屬鏤劍", "line": "必取吾眼置吳東門", "say": "子胥諫釋齊先越，吳王弗聽；太宰嚭讒之，王使子胥於齊，聞其託子於鮑氏，乃大怒，使人賜子胥屬鏤劍以自殺。子胥曰：必取吾眼置吳東門，以觀越兵入也！"}, {"k": "大夫種", "end": "賜劍", "line": "七術用三，其四在子", "say": "范蠡遺種書曰：蜚鳥盡，良弓藏；狡兔死，走狗烹。種見書稱病不朝。越王乃賜種劍曰：子教寡人伐吳七術，寡人用其三而敗吳，其四在子，子為我從先王試之。種遂自殺。"}, {"k": "范蠡", "end": "浮海三徙", "line": "所止必成名", "say": "范蠡辭句踐曰：君行令，臣行意。乃裝輕寶珠玉，乘舟浮海以行，終不反。止于陶，自謂陶朱公，致貲累巨萬，卒老死于陶。"}];
+
+const NS="http://www.w3.org/2000/svg";
+const POS=[{x:24,y:58},{x:400,y:58},{x:24,y:204},{x:400,y:204}];
+const cards=document.getElementById("cards");
+DATA.forEach((d,i)=>{
+  const c=POS[i], w=336, h=126;
+  const g=document.createElementNS(NS,"g"); g.setAttribute("cursor","pointer");
+  const r=document.createElementNS(NS,"rect");
+  r.setAttribute("x",c.x); r.setAttribute("y",c.y); r.setAttribute("width",w); r.setAttribute("height",h);
+  r.setAttribute("fill","#8C2E23"); r.setAttribute("fill-opacity",.05);
+  r.setAttribute("stroke","#8C2E23"); r.setAttribute("stroke-width",1.1); g.appendChild(r);
+  const t1=document.createElementNS(NS,"text");
+  t1.setAttribute("x",c.x+16); t1.setAttribute("y",c.y+30); t1.setAttribute("font-size",14); t1.setAttribute("fill","#8C2E23");
+  t1.textContent=d.k; g.appendChild(t1);
+  const t2=document.createElementNS(NS,"text");
+  t2.setAttribute("x",c.x+16); t2.setAttribute("y",c.y+54); t2.setAttribute("font-size",10); t2.setAttribute("fill","#1B1A17");
+  t2.textContent=d.end; g.appendChild(t2);
+  const t3=document.createElementNS(NS,"text");
+  t3.setAttribute("x",c.x+16); t3.setAttribute("y",c.y+78); t3.setAttribute("font-size",10); t3.setAttribute("fill","#3B3630");
+  t3.textContent=d.line; g.appendChild(t3);
+  g.addEventListener("click",()=>show(i)); cards.appendChild(g);
+});
+function show(i){const d=DATA[i];document.getElementById("note").innerHTML=
+ "<b>"+d.k+"</b>　<span style=\'color:#8C2E23\'>"+d.end+"</span><br><span style=\'color:#3B3630\'>"+d.say+"</span>";}
+show(3);
+</script></body></html>

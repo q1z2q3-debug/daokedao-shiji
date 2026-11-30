@@ -2511,6 +2511,121 @@ def sh039_quwo():
 
 
 
+XD_HTML = r"""
+<div style="max-width:800px;margin:0 auto">
+<svg viewBox="0 0 760 390" style="width:100%;height:390px;display:block">
+  <g stroke="#1B1A17" stroke-width="1.2" fill="none">
+    <path d="M104 74 L656 74 M118 74 L118 334 M642 74 L642 334"/>
+    <path d="M380 74 L380 112"/>
+    <path d="M364 112 Q380 100 396 112 Q402 150 380 184 Q358 150 364 112 Z"/>
+    <path d="M370 122 Q380 116 390 122"/>
+  </g>
+  <g stroke="#1B1A17" stroke-width="1.1" fill="none">
+    <circle cx="380" cy="244" r="9"/>
+    <path d="M380 253 L380 258"/>
+    <path d="M366 258 L394 258 L402 304 L358 304 Z"/>
+    <path d="M366 268 Q356 290 360 304 M394 268 Q404 290 400 304"/>
+    <path d="M358 304 L402 304 M368 314 L392 314"/>
+  </g>
+  <g stroke="#B9B1A3" stroke-width=".9" stroke-dasharray="3 4" fill="none">
+    <path d="M380 234 L380 188"/>
+    <path d="M296 140 L344 142"/>
+    <path d="M472 212 L414 226"/>
+    <path d="M256 302 L352 302"/>
+    <rect x="344" y="306" width="76" height="16"/>
+  </g>
+  <g stroke="#1B1A17" stroke-width="1.1" fill="none">
+    <rect x="150" y="268" width="104" height="7"/>
+    <path d="M158 275 L158 308 M246 275 L246 308"/>
+    <path d="M170 268 Q170 254 180 254 Q190 254 190 268"/>
+    <path d="M178 268 L182 268"/>
+    <path d="M214 268 Q214 254 224 254 Q234 254 234 268"/>
+    <path d="M222 268 L226 268"/>
+  </g>
+  <text x="232" y="140" font-size="10" fill="#8C2E23">置膽於坐</text>
+  <text x="474" y="210" font-size="10" fill="#8C2E23">坐臥即仰膽</text>
+  <text x="196" y="328" font-size="10" fill="#8C2E23">飲食亦嘗膽</text>
+  <text x="380" y="356" text-anchor="middle" font-size="12" fill="#1B1A17">「女忘會稽之恥邪？」</text>
+  <text x="380" y="380" text-anchor="middle" font-size="9.5" fill="#7C6D5C">苦身焦思，置膽於坐；身自耕作，夫人自織，食不加肉，衣不重采</text>
+</svg>
+</div>
+"""
+
+SR_HTML = r"""
+<div style="max-width:830px;margin:0 auto">
+<svg id="sr" viewBox="0 0 760 420" style="width:100%;height:420px;display:block">
+  <text x="24" y="28" font-size="10.5" fill="#7C6D5C">越既平吳，四人之終：一自裁、一賜劍、一賜劍、一浮海</text>
+  <g id="cards"></g>
+  <g id="glyphs" stroke="#1B1A17" stroke-width="1.1" fill="none">
+    <path d="M284 96 L318 92 L316 146 L282 150 Z M290 102 L288 144 M302 99 L300 145"/>
+    <g transform="translate(676,118) rotate(22)">
+      <path d="M-1.5 -26 L1.5 -26 L2 0 L-2 0 Z"/>
+      <path d="M-8 0 L8 0"/>
+      <path d="M-1.5 0 L-1.5 12 L1.5 12 L1.5 0"/>
+      <circle cx="0" cy="15" r="2.6"/>
+    </g>
+    <ellipse cx="700" cy="104" rx="8" ry="4.5"/><circle cx="700" cy="104" r="1.4"/>
+    <g transform="translate(302,264) rotate(-22)">
+      <path d="M-1.5 -26 L1.5 -26 L2 0 L-2 0 Z"/>
+      <path d="M-8 0 L8 0"/>
+      <path d="M-1.5 0 L-1.5 12 L1.5 12 L1.5 0"/>
+      <circle cx="0" cy="15" r="2.6"/>
+    </g>
+    <rect x="322" y="238" width="18" height="50"/>
+    <path d="M322 252 L340 252 M322 266 L340 266 M322 280 L340 280"/>
+    <path d="M650 282 Q676 300 702 282 M662 282 L690 282 M668 275 L668 282 M684 275 L684 282"/>
+  </g>
+  <text x="24" y="372" font-size="10" fill="#8C2E23">范蠡曰：蜚鳥盡，良弓藏；狡兔死，走狗烹。越王為人長頸鳥喙，可與共患難，不可與共樂。</text>
+  <text x="24" y="398" font-size="9.5" fill="#7C6D5C">點一卡，見《越王句踐世家》本文；四人同功不同終</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SR_JS = r"""
+const NS="http://www.w3.org/2000/svg";
+const POS=[{x:24,y:58},{x:400,y:58},{x:24,y:204},{x:400,y:204}];
+const cards=document.getElementById("cards");
+DATA.forEach((d,i)=>{
+  const c=POS[i], w=336, h=126;
+  const g=document.createElementNS(NS,"g"); g.setAttribute("cursor","pointer");
+  const r=document.createElementNS(NS,"rect");
+  r.setAttribute("x",c.x); r.setAttribute("y",c.y); r.setAttribute("width",w); r.setAttribute("height",h);
+  r.setAttribute("fill","#8C2E23"); r.setAttribute("fill-opacity",.05);
+  r.setAttribute("stroke","#8C2E23"); r.setAttribute("stroke-width",1.1); g.appendChild(r);
+  const t1=document.createElementNS(NS,"text");
+  t1.setAttribute("x",c.x+16); t1.setAttribute("y",c.y+30); t1.setAttribute("font-size",14); t1.setAttribute("fill","#8C2E23");
+  t1.textContent=d.k; g.appendChild(t1);
+  const t2=document.createElementNS(NS,"text");
+  t2.setAttribute("x",c.x+16); t2.setAttribute("y",c.y+54); t2.setAttribute("font-size",10); t2.setAttribute("fill","#1B1A17");
+  t2.textContent=d.end; g.appendChild(t2);
+  const t3=document.createElementNS(NS,"text");
+  t3.setAttribute("x",c.x+16); t3.setAttribute("y",c.y+78); t3.setAttribute("font-size",10); t3.setAttribute("fill","#3B3630");
+  t3.textContent=d.line; g.appendChild(t3);
+  g.addEventListener("click",()=>show(i)); cards.appendChild(g);
+});
+function show(i){const d=DATA[i];document.getElementById("note").innerHTML=
+ "<b>"+d.k+"</b>　<span style=\'color:#8C2E23\'>"+d.end+"</span><br><span style=\'color:#3B3630\'>"+d.say+"</span>";}
+show(3);
+"""
+
+
+def sh041_xuandan():
+    return page("悬胆", "世家十一　越王句踐世家　置膽於坐　坐臥仰膽　飲食嘗膽", XD_HTML,
+                height=580, tip="一梁一胆一人：胆悬于坐，仰而尝之")
+
+
+def sh041_sizhiren():
+    return page("四人之终", "世家十一　越王句踐世家　夫差自裁　子胥屬鏤　文種賜劍　范蠡浮海", SR_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"吳王夫差","end":"自裁","line":"吾無面以見子胥也","say":"越復棲吳王於姑蘇之山，吳王使公孫雄肉袒膝行請成；句踐不忍，范蠡鼓進兵。吳王謝曰：吾老矣，不能事君王。遂自殺。乃蔽其面，曰：吾無面以見子胥也！"},
+                    {"k":"伍子胥","end":"賜屬鏤劍","line":"必取吾眼置吳東門","say":"子胥諫釋齊先越，吳王弗聽；太宰嚭讒之，王使子胥於齊，聞其託子於鮑氏，乃大怒，使人賜子胥屬鏤劍以自殺。子胥曰：必取吾眼置吳東門，以觀越兵入也！"},
+                    {"k":"大夫種","end":"賜劍","line":"七術用三，其四在子","say":"范蠡遺種書曰：蜚鳥盡，良弓藏；狡兔死，走狗烹。種見書稱病不朝。越王乃賜種劍曰：子教寡人伐吳七術，寡人用其三而敗吳，其四在子，子為我從先王試之。種遂自殺。"},
+                    {"k":"范蠡","end":"浮海三徙","line":"所止必成名","say":"范蠡辭句踐曰：君行令，臣行意。乃裝輕寶珠玉，乘舟浮海以行，終不反。止于陶，自謂陶朱公，致貲累巨萬，卒老死于陶。"},
+                ], ensure_ascii=False) + ";\n" + SR_JS,
+                height=620, tip="四卡并置：自裁、賜劍、賜劍、浮海；同功而不同終")
+
+
 def sh040_zhangyi():
     return page("张仪欺楚", "世家十　楚世家　商於六百里　详醉坠车　实为六里", ZY_HTML,
                 "const DATA=" + json.dumps([
@@ -2518,7 +2633,7 @@ def sh040_zhangyi():
                     {"k": "二　详醉", "say": "张仪至秦，详醉坠车，称病不出三月，地不可得。楚王曰：仪以吾绝齐为尚薄邪？乃使勇士宋遗北辱齐王。齐王大怒，折楚符而合于秦。"},
                     {"k": "三　六里", "say": "张仪乃起朝，谓楚将军曰：子何不受地？从某至某，广袤六里。楚将军曰：臣之所以见命者六百里，不闻六里。怀王大怒，兴师伐秦。"},
                 ], ensure_ascii=False) + ";\n" + ZY_JS,
-                height=420, tip="三格：许六百里、详醉不出、实予六里")
+                height=545, tip="三格：许六百里、详醉不出、实予六里")
 
 
 def sh040_sanding():
@@ -2528,7 +2643,7 @@ def sh040_sanding():
                     {"k":"灵王求鼎","y":"前530","say":"灵王曰：齐、晋、鲁、卫，其封皆受宝器，我独不。今吾使使周求鼎以为分，其予我乎？"},
                     {"k":"顷襄图周","y":"前281","say":"楚欲与齐、韩连和伐秦，因欲图周。周王赧使武公谓楚相昭子曰：三国以兵割周郊地以便输，而南器以尊楚，臣以为不然。"},
                 ], ensure_ascii=False) + ";\n" + SD_JS,
-                height=470, tip="一鼎当中，三面伸手：问、求、图；三问而鼎不落楚")
+                height=640, tip="一鼎当中，三面伸手：问、求、图；三问而鼎不落楚")
 
 
 
@@ -2565,6 +2680,8 @@ FIGS = {
     "sh039-b-quwo": sh039_quwo,
     "sh040-a-zhangyi": sh040_zhangyi,
     "sh040-b-sanding": sh040_sanding,
+    "sh041-a-xuandan": sh041_xuandan,
+    "sh041-b-sizhiren": sh041_sizhiren,
 }
 
 
