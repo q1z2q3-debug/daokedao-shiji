@@ -4723,6 +4723,184 @@ def sh053_ziqu():
                 height=620, tip="三格：遣子孙、让封佐军、买田自污；三计皆自污，一狱因真言")
 
 
+# -*- coding: utf-8 -*-
+S54SJ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="sj" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　先登</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M66 286 L66 196 L198 196 L198 286" stroke-width="1.1"/>
+      <path d="M66 196 L66 182 L78 182 L78 196 M88 196 L88 182 L100 182 L100 196 M110 196 L110 182 L122 182 L122 196 M132 196 L132 182 L144 182 L144 196 M154 196 L154 182 L166 182 L166 196 M176 196 L176 182 L188 182 L188 196" stroke-width="0.8"/>
+      <path d="M74 208 L74 286 M90 208 L90 286 M106 208 L106 286 M122 208 L122 286 M138 208 L138 286 M154 208 L154 286 M170 208 L170 286 M186 208 L186 286" stroke-width="0.35"/>
+      <path d="M74 208 L190 208" stroke-width="0.5"/>
+      <path d="M218 286 L200 196 M236 286 L208 196" stroke-width="1"/>
+      <path d="M203 240 L226 240 M206 224 L229 224 M209 208 L232 208 M222 262 L242 262" stroke-width="0.5"/>
+    </g>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="114" cy="164" r="6.5"/>
+      <path d="M108 172 L120 172 L118 194 L110 194 Z" stroke-width="0.9"/>
+      <path d="M120 172 L120 128" stroke-width="0.7"/>
+      <path d="M120 128 L146 136 L120 148 Z" stroke-width="0.8"/>
+    </g>
+    <text x="158" y="118" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">先登</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">攻爰戚及亢父，先登</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">遷為五大夫</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　虜魏豹</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M326 206 L326 268 L426 268 L426 206 Z" stroke-width="1.1"/>
+      <path d="M340 206 L340 268 M354 206 L354 268 M368 206 L368 268 M382 206 L382 268 M396 206 L396 268 M410 206 L410 268" stroke-width="0.45"/>
+      <path d="M322 206 L322 198 M430 206 L430 198 M322 198 L430 198" stroke-width="0.8"/>
+      <path d="M316 268 L436 268 L436 276 L316 276 Z" stroke-width="0.9"/>
+      <circle cx="344" cy="283" r="11"/><circle cx="344" cy="283" r="2.5"/>
+      <circle cx="408" cy="283" r="11"/><circle cx="408" cy="283" r="2.5"/>
+      <path d="M316 272 L292 268" stroke-width="0.8"/>
+      <path d="M448 210 L448 286" stroke-width="1"/>
+      <path d="M448 212 L470 204 L468 218 Z" stroke-width="0.9"/>
+    </g>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="376" cy="228" r="6.5"/>
+      <path d="M370 236 L382 236 L380 262 L372 262 Z" stroke-width="0.9"/>
+    </g>
+    <text x="376" y="192" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">檻車</text>
+    <text x="376" y="252" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">豹</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">追至武垣，生得魏王豹</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">盡定魏地，凡五十二城</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　定齊</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M530 286 L530 218 L664 218 L664 286" stroke-width="1.1"/>
+      <path d="M530 218 L530 204 L544 204 L544 218 M556 218 L556 204 L570 204 L570 218 M582 218 L582 204 L596 204 L596 218 M608 218 L608 204 L622 204 L622 218 M634 218 L634 204 L648 204 L648 218 M650 218 L650 204 L664 204 L664 218" stroke-width="0.8"/>
+      <path d="M588 286 L588 252 Q597 240 606 252 L606 286" stroke-width="1"/>
+      <path d="M538 232 L656 232 M538 262 L656 262" stroke-width="0.35"/>
+      <path d="M678 286 L678 160" stroke-width="1"/>
+      <path d="M678 168 L712 168 L712 196 L678 196 Z" stroke-width="0.9"/>
+    </g>
+    <text x="695" y="187" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">齊</text>
+    <text x="597" y="198" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">臨菑</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">遂取臨菑，定齊七十餘縣</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">斬龍且，虜周蘭</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+S54QJ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="qj" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　不擾</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M56 200 L56 286 M110 200 L110 286" stroke-width="1.1"/>
+      <path d="M52 200 L114 200 L114 194 L52 194 Z" stroke-width="0.9"/>
+      <path d="M70 200 L70 250 L96 250 L96 200" stroke-width="0.8"/>
+      <path d="M66 200 L66 212 M100 200 L100 212" stroke-width="0.5"/>
+      <path d="M150 218 L150 286 M214 218 L214 286 M150 218 L214 218" stroke-width="1.1"/>
+      <path d="M160 218 L160 286 M172 218 L172 286 M184 218 L184 286 M196 218 L196 286 M206 218 L206 286" stroke-width="0.45"/>
+      <path d="M146 218 L146 210 M218 218 L218 210 M146 210 L218 210" stroke-width="0.8"/>
+    </g>
+    <text x="83" y="234" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">市</text>
+    <text x="182" y="240" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">獄</text>
+    <text x="131" y="186" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">并容</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">以齊獄市為寄，慎勿擾也</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">擾之，姦人安所容</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　不變</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M316 200 L316 268 M338 200 L338 268 M360 200 L360 268 M382 200 L382 268 M404 200 L404 268" stroke-width="0.9"/>
+      <path d="M312 200 L408 200 M312 268 L408 268" stroke-width="0.9"/>
+      <path d="M312 216 L408 216 M312 252 L408 252" stroke-width="0.5"/>
+      <path d="M404 236 L452 236 M404 246 L444 246" stroke-width="0.5" stroke-dasharray="4 3"/>
+      <path d="M412 244 L412 274 M446 244 L446 274 M412 274 L446 274 M412 244 L446 244" stroke-width="1"/>
+      <path d="M412 258 L446 258" stroke-width="0.4"/>
+    </g>
+    <text x="356" y="178" font-size="8.5" fill="#8C2E23" text-anchor="middle" stroke="none">約束</text>
+    <text x="429" y="266" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">封</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">舉事無所變更</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">一遵蕭何約束</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　不言</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M562 286 Q552 258 560 232 L596 232 Q604 258 594 286" stroke-width="1.1"/>
+      <path d="M556 232 L600 232 L600 224 L556 224 Z" stroke-width="0.9"/>
+      <path d="M560 244 L552 236 M596 244 L604 236" stroke-width="0.6"/>
+      <path d="M556 224 L556 216 L568 216" stroke-width="0.6"/>
+    </g>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="630" cy="212" r="6.5"/>
+      <path d="M624 220 L636 220 L634 252 L626 252 Z" stroke-width="0.9"/>
+      <path d="M636 228 L650 236" stroke-width="0.7"/>
+      <path d="M644 214 L658 214 L656 226 L646 226 Z" stroke-width="0.9"/>
+      <path d="M658 218 Q665 218 665 223" stroke-width="0.5"/>
+      <circle cx="700" cy="216" r="6.5"/>
+      <path d="M694 224 L706 224 L704 254 L696 254 Z" stroke-width="0.9"/>
+      <path d="M694 232 L682 240" stroke-width="0.7"/>
+      <path d="M672 218 L686 218 L684 230 L674 230 Z" stroke-width="0.9"/>
+      <path d="M672 222 Q666 222 666 227" stroke-width="0.5"/>
+    </g>
+    <text x="578" y="270" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">醇酒</text>
+    <text x="618" y="300" font-size="0" fill="none">.</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">至者輒飲以醇酒</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">醉而後去，終莫得開說</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+
+def sh054_sanjie():
+    return page("三捷", "世家二十四　曹相國世家　先登　虜魏豹　定齊", S54SJ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　先登","say":"高祖为沛公而初起也，参以中涓从。……攻爰戚及亢父，先登。迁为五大夫。北救阿，击章邯军，陷陈，追至濮阳。攻定陶，取临济。南救雍丘。击李由军，破之，杀李由，虏秦候一人。"},
+                    {"k":"二　虏魏豹","say":"高祖二年，拜为假左丞相，入屯兵关中。月余，魏王豹反，以假左丞相别与韩信东攻魏将军孙遬军东张，大破之。因攻安邑，得魏将王襄。击魏王于曲阳，追至武垣，生得魏王豹。取平阳，得魏王母妻子，尽定魏地，凡五十二城。赐食邑平阳。"},
+                    {"k":"三　定齐","say":"参以右丞相属韩信，攻破齐历下军，遂取临菑。还定济北郡……已而从韩信击龙且军于上假密，大破之，斩龙且，虏其将军周兰。定齐，凡得七十余县。得故齐王田广相田光，其守相许章，及故齐胶东将军田既。"},
+                ], ensure_ascii=False) + ";\n" + S54SJ_JS,
+                height=620, tip="三格：先登、虏魏豹、定齐；参功一百二十二县")
+
+def sh054_qingjing():
+    return page("三不", "世家二十四　曹相國世家　不擾　不變　不言", S54QJ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　不扰","say":"参去，属其后相曰「以齐狱市为寄，慎勿扰也」。后相曰「治无大于此者乎」？参曰「不然。夫狱市者，所以并容也，今君扰之，奸人安所容也？吾是以先之」。"},
+                    {"k":"二　不变","say":"参始微时，与萧何善；及为将相，有却。至何且死，所推贤唯参。参代何为汉相国，举事无所变更，一遵萧何约束。"},
+                    {"k":"三　不言","say":"择郡国吏木诎于文辞、重厚长者，即召除为丞相史。吏之言文刻深、欲务声名者，辄斥去之。日夜饮醇酒。卿大夫已下吏及宾客见参不事事，来者皆欲有言。至者，参辄饮以醇酒，间之，欲有所言，复饮之，醉而后去，终莫得开说，以为常。"},
+                ], ensure_ascii=False) + ";\n" + S54QJ_JS,
+                height=620, tip="三格：不扰狱市、一遵约束、饮醇酒不言")
+
+S54SJ_JS = r"""
+const svg=document.getElementById("sj"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+S54QJ_JS = r"""
+const svg=document.getElementById("qj"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -4781,6 +4959,8 @@ FIGS = {
     "sh052-b-yifen": sh052_yifen,
     "sh053-a-gongren": sh053_gongren,
     "sh053-b-ziqu": sh053_ziqu,
+    "sh054-a-sanjie": sh054_sanjie,
+    "sh054-b-qingjing": sh054_qingjing,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
