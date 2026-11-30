@@ -1999,6 +1999,136 @@ def sh037_baimao():
                 height=420, tip="三格：夺妇、盗旄、并杀；点一格见本文")
 
 
+SR_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="panels" viewBox="0 34 760 344" style="width:100%;height:344px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="96" font-size="10" fill="#8C2E23">一　去之</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M60 246 L60 158 L112 158 L112 246"/>
+      <path d="M60 174 L112 174"/><path d="M60 190 L112 190"/>
+      <line x1="60" y1="246" x2="52" y2="246"/><line x1="112" y1="246" x2="120" y2="246"/>
+    </g>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="160" cy="176" r="8"/><path d="M160 164 L160 156 M152 156 L168 156"/>
+      <path d="M148 188 L172 188 L167 238 L153 238 Z"/>
+      <path d="M148 196 L142 224 M172 196 L178 224"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M186 226 Q196 214 206 226"/><line x1="186" y1="226" x2="206" y2="226"/>
+      <line x1="190" y1="226" x2="188" y2="238"/><line x1="202" y1="226" x2="204" y2="238"/><line x1="196" y1="228" x2="196" y2="240"/>
+    </g>
+    <text x="86" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">军门</text>
+    <text x="160" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">微子</text>
+    <text x="196" y="266" text-anchor="middle" font-size="9" fill="#8C2E23">祭器</text>
+    <text x="142" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">持其祭器造于军门</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="96" font-size="10" fill="#8C2E23">二　为之奴</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="348" cy="172" r="8"/>
+      <path d="M340 162 Q348 152 356 162"/>
+      <path d="M340 166 Q332 190 334 214" fill="none"/>
+      <path d="M345 168 Q340 196 342 224" fill="none"/>
+      <path d="M352 168 Q356 196 354 224" fill="none"/>
+      <path d="M338 184 L362 184 L357 242 L343 242 Z"/>
+    </g>
+    <g fill="none" stroke="#3B3630" stroke-width="1.1">
+      <path d="M384 238 L456 234 L456 242 L384 246 Z"/>
+      <path d="M392 238 L392 236 M400 237 L400 235 M408 237 L408 235 M416 236 L416 234 M424 236 L424 234 M432 235 L432 233 M440 235 L440 233 M448 234 L448 232"/>
+    </g>
+    <text x="348" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">箕子</text>
+    <text x="420" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">琴</text>
+    <text x="364" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">被发详狂而鼓琴</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="96" font-size="10" fill="#8C2E23">三　谏而死</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="566" cy="172" r="8"/><path d="M566 158 L566 150 M558 150 L574 150"/>
+      <path d="M554 184 L578 184 L573 242 L559 242 Z"/>
+      <path d="M554 192 L548 220 M578 192 L584 220"/>
+    </g>
+    <g fill="none" stroke="#3B3630" stroke-width="1.1">
+      <rect x="598" y="188" width="16" height="48"/>
+      <path d="M598 200 L614 200 M598 212 L614 212 M598 224 L614 224"/>
+    </g>
+    <path d="M626 208 L666 208" fill="none" stroke="#8C2E23" stroke-width="1.3"/>
+    <path d="M660 201 L668 208 L660 215" fill="none" stroke="#8C2E23" stroke-width="1.1"/>
+    <text x="568" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">比干</text>
+    <text x="642" y="266" text-anchor="middle" font-size="9" fill="#8C2E23">折简</text>
+    <text x="612" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">直言谏纣</text>
+  </g>
+  <line x1="28" y1="350" x2="732" y2="350" stroke="#D8D1C3"/>
+  <text x="28" y="372" font-size="9.5" fill="#7C6D5C">点任一格，见《宋微子世家》本文；三仁之目，出孔子之口</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SR_JS = r"""
+const svg=document.getElementById('panels'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+svg.addEventListener('click',e=>{const g=e.target.closest?e.target.closest('g[data-i]'):null;if(g)show(+g.getAttribute('data-i'));});
+show(1);
+"""
+
+SL_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="chain" viewBox="0 0 760 430" style="width:100%;height:430px;display:block">
+  <text x="40" y="30" font-size="10.5" fill="#7C6D5C">宣公让弟，穆公还位，而乱十世——史公曰「国以不宁者十世」</text>
+  <g id="nodes"></g>
+  <g id="edges"></g>
+  <text x="40" y="412" font-size="9.5" fill="#7C6D5C">点一君，见《宋微子世家》本文；朱边为弑夺，墨边为让继</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SL_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const CX=[120,300,480,660];
+const ROW=[92,216,340];
+const H=52,W=150;
+const nodes=document.getElementById('nodes'),edges=document.getElementById('edges');
+function pos(i){const r=Math.floor(i/4), c=i%4, col=(r%2===0)?c:3-c;
+  return {cx:CX[col], cy:ROW[r]};}
+DATA.forEach((d,i)=>{
+  const p=pos(i), hot=['弑','乱','败'].includes(d.e);
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const r=document.createElementNS(NS,'rect');
+  r.setAttribute('x',p.cx-W/2); r.setAttribute('y',p.cy-H/2); r.setAttribute('width',W); r.setAttribute('height',H);
+  r.setAttribute('fill',hot?'#8C2E23':'#2A2721'); r.setAttribute('fill-opacity',.05);
+  r.setAttribute('stroke',hot?'#8C2E23':'#2A2721'); r.setAttribute('stroke-width',1.1); g.appendChild(r);
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('x',p.cx); t.setAttribute('y',p.cy+5); t.setAttribute('text-anchor','middle');
+  t.setAttribute('font-size',13); t.setAttribute('fill',hot?'#8C2E23':'#2A2721'); t.textContent=d.k; g.appendChild(t);
+  g.addEventListener('click',()=>show(i)); nodes.appendChild(g);
+});
+for(let i=1;i<DATA.length;i++){
+  const a=pos(i-1), b=pos(i), e=DATA[i].e;
+  const hot=['弑','乱','败'].includes(e), col=hot?'#8C2E23':'#3B3630';
+  const ln=document.createElementNS(NS,'line');
+  let x1=a.cx,y1=a.cy,x2=b.cx,y2=b.cy;
+  if(y1===y2){ const sg=Math.sign(x2-x1); x1+=sg*W/2; x2-=sg*W/2; }
+  else { const sg=Math.sign(y2-y1); y1+=sg*H/2; y2-=sg*H/2; }
+  ln.setAttribute('x1',x1); ln.setAttribute('y1',y1); ln.setAttribute('x2',x2); ln.setAttribute('y2',y2);
+  ln.setAttribute('stroke',col); ln.setAttribute('stroke-width',1.1);
+  if(!hot) ln.setAttribute('stroke-dasharray','5 4');
+  edges.appendChild(ln);
+  if(e){ const t=document.createElementNS(NS,'text');
+    t.setAttribute('text-anchor','middle'); t.setAttribute('font-size',10.5); t.setAttribute('fill',col);
+    if(y1===y2){ t.setAttribute('x',(x1+x2)/2); t.setAttribute('y',y1-11); }
+    else { t.setAttribute('x',x1+13); t.setAttribute('y',(y1+y2)/2+3); }
+    t.textContent=e; edges.appendChild(t);}
+}
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b>'+(d.e?'　<span style="color:#8C2E23">'+d.e+'</span>':'')+'<br><span style="color:#3B3630">'+d.say+'</span>';}
+show(2);
+"""
+
 def sh037_sijiang():
     return page("卫之四降", "世家七　卫康叔世家　卫公—卫侯—卫君—庶人　爵降而祀不绝", SJ2_HTML,
                 "const DATA=" + json.dumps([
@@ -2055,6 +2185,36 @@ show(3);
 """
 
 
+def sh038_sanren():
+    return page("殷有三仁", "世家八　宋微子世家　微子去之　箕子为之奴　比干谏而死", SR_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "一　微子去之", "say": "微子度纣终不可谏，乃问于太师、少师。太师曰：今诚得治国，国治身死不恨；为死，终不得治，不如去。遂亡。"},
+                    {"k": "二　箕子为之奴", "say": "纣为淫泆，箕子谏不听。人或曰可以去矣。箕子曰：为人臣谏不听而去，是彰君之恶而自说于民，吾不忍为也。乃被发详狂而为奴，遂隐而鼓琴以自悲。"},
+                    {"k": "三　比干谏而死", "say": "比干曰：君有过而不以死争，则百姓何辜！乃直言谏纣。纣怒曰：吾闻圣人之心有七窍，信有诸乎？乃遂杀王子比干，刳视其心。"},
+                ], ensure_ascii=False) + ";\n" + SR_JS,
+                height=420, tip="三格：去、奴、死；点一格见本文")
+
+
+def sh038_shiluan():
+    return page("宋之十世不宁", "世家八　宋微子世家　宣公让弟而乱十世　让一而争十", SL_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"宣公","e":"","say":"宣公有太子与夷。十九年，宣公病，让其弟和，曰：父死子继，兄死弟及，天下通义也。我其立和。和亦三让而受之。"},
+                    {"k":"穆公和","e":"让","say":"穆公九年，病，召大司马孔父曰：先君舍太子与夷而立我，我不敢忘。我死，必立与夷也。君子曰：宋宣公可谓知人矣，立其弟以成义，然卒其子复享之。"},
+                    {"k":"殇公与夷","e":"弑","say":"十年，华督攻杀孔父，取其妻。殇公怒，遂弑殇公，而迎穆公子冯于郑而立之，是为庄公。"},
+                    {"k":"庄公冯","e":"迎","say":"庄公元年，华督为相。九年，执郑之祭仲，要以立突为郑君。十九年，庄公卒。"},
+                    {"k":"湣公捷","e":"弑","say":"十一年秋，湣公与南宫万猎，因博争行，湣公怒，辱之曰：始吾敬若；今若，鲁虏也。万有力，病此言，遂以局杀湣公于蒙泽。"},
+                    {"k":"桓公御说","e":"立","say":"萧及宋之诸公子共击杀南宫牛，弑宋新君游而立湣公弟御说，是为桓公。"},
+                    {"k":"襄公兹甫","e":"败","say":"冬十一月，襄公与楚成王战于泓。楚人未济，目夷曰：及其未济击之。公不听。已济未陈，又曰可击。公曰：待其已陈。宋师大败，襄公伤股。"},
+                    {"k":"成公王臣","e":"继","say":"十四年夏，襄公病伤于泓而竟卒，子成公王臣立。三年，倍楚盟亲晋，以有德于文公也。"},
+                    {"k":"昭公杵臼","e":"弑","say":"九年，昭公无道，国人不附。昭公出猎，夫人王姬使卫伯攻杀昭公杵臼。弟鲍革立，是为文公。"},
+                    {"k":"文公鲍革","e":"代","say":"文公元年，晋率诸侯伐宋，责以弑君。闻文公定立，乃去。"},
+                    {"k":"共公瑕","e":"继","say":"二十二年，文公卒，子共公瑕立。始厚葬。君子讥华元不臣矣。"},
+                    {"k":"平公成","e":"乱","say":"司马唐山攻杀太子肥，欲杀华元，华元奔晋，鱼石止之，至河乃还，诛唐山。乃立共公少子成，是为平公。"},
+                ], ensure_ascii=False) + ";\n" + SL_JS,
+                height=470, tip="十二君一链：让者二，弑者三，乱者二；十世不宁")
+
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -2082,6 +2242,8 @@ FIGS = {
     "sh036-b-erwang": sh036_erwang,
     "sh037-a-baimao": sh037_baimao,
     "sh037-b-sijiang": sh037_sijiang,
+    "sh038-a-sanren": sh038_sanren,
+    "sh038-b-shiluan": sh038_shiluan,
 }
 
 

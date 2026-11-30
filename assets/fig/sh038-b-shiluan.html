@@ -1,0 +1,68 @@
+<!--h:470--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宋之十世不宁</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+</style></head>
+<body><div class="wrap"><h1>宋之十世不宁</h1><div class="subline">世家八　宋微子世家　宣公让弟而乱十世　让一而争十</div><hr>
+
+<div style="max-width:820px;margin:0 auto">
+<svg id="chain" viewBox="0 0 760 430" style="width:100%;height:430px;display:block">
+  <text x="40" y="30" font-size="10.5" fill="#7C6D5C">宣公让弟，穆公还位，而乱十世——史公曰「国以不宁者十世」</text>
+  <g id="nodes"></g>
+  <g id="edges"></g>
+  <text x="40" y="412" font-size="9.5" fill="#7C6D5C">点一君，见《宋微子世家》本文；朱边为弑夺，墨边为让继</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+
+<hr><div class="tip">十二君一链：让者二，弑者三，乱者二；十世不宁</div></div>
+<script>const DATA=[{"k": "宣公", "e": "", "say": "宣公有太子与夷。十九年，宣公病，让其弟和，曰：父死子继，兄死弟及，天下通义也。我其立和。和亦三让而受之。"}, {"k": "穆公和", "e": "让", "say": "穆公九年，病，召大司马孔父曰：先君舍太子与夷而立我，我不敢忘。我死，必立与夷也。君子曰：宋宣公可谓知人矣，立其弟以成义，然卒其子复享之。"}, {"k": "殇公与夷", "e": "弑", "say": "十年，华督攻杀孔父，取其妻。殇公怒，遂弑殇公，而迎穆公子冯于郑而立之，是为庄公。"}, {"k": "庄公冯", "e": "迎", "say": "庄公元年，华督为相。九年，执郑之祭仲，要以立突为郑君。十九年，庄公卒。"}, {"k": "湣公捷", "e": "弑", "say": "十一年秋，湣公与南宫万猎，因博争行，湣公怒，辱之曰：始吾敬若；今若，鲁虏也。万有力，病此言，遂以局杀湣公于蒙泽。"}, {"k": "桓公御说", "e": "立", "say": "萧及宋之诸公子共击杀南宫牛，弑宋新君游而立湣公弟御说，是为桓公。"}, {"k": "襄公兹甫", "e": "败", "say": "冬十一月，襄公与楚成王战于泓。楚人未济，目夷曰：及其未济击之。公不听。已济未陈，又曰可击。公曰：待其已陈。宋师大败，襄公伤股。"}, {"k": "成公王臣", "e": "继", "say": "十四年夏，襄公病伤于泓而竟卒，子成公王臣立。三年，倍楚盟亲晋，以有德于文公也。"}, {"k": "昭公杵臼", "e": "弑", "say": "九年，昭公无道，国人不附。昭公出猎，夫人王姬使卫伯攻杀昭公杵臼。弟鲍革立，是为文公。"}, {"k": "文公鲍革", "e": "代", "say": "文公元年，晋率诸侯伐宋，责以弑君。闻文公定立，乃去。"}, {"k": "共公瑕", "e": "继", "say": "二十二年，文公卒，子共公瑕立。始厚葬。君子讥华元不臣矣。"}, {"k": "平公成", "e": "乱", "say": "司马唐山攻杀太子肥，欲杀华元，华元奔晋，鱼石止之，至河乃还，诛唐山。乃立共公少子成，是为平公。"}];
+
+const NS='http://www.w3.org/2000/svg';
+const CX=[120,300,480,660];
+const ROW=[92,216,340];
+const H=52,W=150;
+const nodes=document.getElementById('nodes'),edges=document.getElementById('edges');
+function pos(i){const r=Math.floor(i/4), c=i%4, col=(r%2===0)?c:3-c;
+  return {cx:CX[col], cy:ROW[r]};}
+DATA.forEach((d,i)=>{
+  const p=pos(i), hot=['弑','乱','败'].includes(d.e);
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const r=document.createElementNS(NS,'rect');
+  r.setAttribute('x',p.cx-W/2); r.setAttribute('y',p.cy-H/2); r.setAttribute('width',W); r.setAttribute('height',H);
+  r.setAttribute('fill',hot?'#8C2E23':'#2A2721'); r.setAttribute('fill-opacity',.05);
+  r.setAttribute('stroke',hot?'#8C2E23':'#2A2721'); r.setAttribute('stroke-width',1.1); g.appendChild(r);
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('x',p.cx); t.setAttribute('y',p.cy+5); t.setAttribute('text-anchor','middle');
+  t.setAttribute('font-size',13); t.setAttribute('fill',hot?'#8C2E23':'#2A2721'); t.textContent=d.k; g.appendChild(t);
+  g.addEventListener('click',()=>show(i)); nodes.appendChild(g);
+});
+for(let i=1;i<DATA.length;i++){
+  const a=pos(i-1), b=pos(i), e=DATA[i].e;
+  const hot=['弑','乱','败'].includes(e), col=hot?'#8C2E23':'#3B3630';
+  const ln=document.createElementNS(NS,'line');
+  let x1=a.cx,y1=a.cy,x2=b.cx,y2=b.cy;
+  if(y1===y2){ const sg=Math.sign(x2-x1); x1+=sg*W/2; x2-=sg*W/2; }
+  else { const sg=Math.sign(y2-y1); y1+=sg*H/2; y2-=sg*H/2; }
+  ln.setAttribute('x1',x1); ln.setAttribute('y1',y1); ln.setAttribute('x2',x2); ln.setAttribute('y2',y2);
+  ln.setAttribute('stroke',col); ln.setAttribute('stroke-width',1.1);
+  if(!hot) ln.setAttribute('stroke-dasharray','5 4');
+  edges.appendChild(ln);
+  if(e){ const t=document.createElementNS(NS,'text');
+    t.setAttribute('text-anchor','middle'); t.setAttribute('font-size',10.5); t.setAttribute('fill',col);
+    if(y1===y2){ t.setAttribute('x',(x1+x2)/2); t.setAttribute('y',y1-11); }
+    else { t.setAttribute('x',x1+13); t.setAttribute('y',(y1+y2)/2+3); }
+    t.textContent=e; edges.appendChild(t);}
+}
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b>'+(d.e?'　<span style="color:#8C2E23">'+d.e+'</span>':'')+'<br><span style="color:#3B3630">'+d.say+'</span>';}
+show(2);
+</script></body></html>
