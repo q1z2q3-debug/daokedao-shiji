@@ -6011,6 +6011,23 @@ FIGS = {
 }
 
 
+
+# ---- 分篇图模块自动装载（scripts/figs/*.py，各导出 FIGS 字典）----
+LOADER_FIGS = True
+try:
+    import glob, importlib.util
+    for _p in sorted(glob.glob(os.path.join(ROOT, "scripts", "figs", "*.py"))):
+        if _p.endswith("__init__.py"):
+            continue
+        _name = "figmod_" + os.path.basename(_p)[:-3]
+        _spec = importlib.util.spec_from_file_location(_name, _p)
+        _mod = importlib.util.module_from_spec(_spec)
+        _spec.loader.exec_module(_mod)
+        FIGS.update(getattr(_mod, "FIGS", {}))
+except Exception as _e:
+    print("figs loader:", _e)
+
+
 def main():
     os.makedirs(FIG, exist_ok=True)
     want = sys.argv[1:]
