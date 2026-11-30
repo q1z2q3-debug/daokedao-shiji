@@ -359,6 +359,31 @@ def tui_en():
 
 FIGS["sh021-a-tui-en"] = tui_en
 
+def xiang_wei():
+    s = head("相位之线", "表十　汉兴以来将相名臣年表　贤者记其治　不贤者彰其事", "二十二")
+    data = [("萧何", 14, 0), ("曹参", 4, 0), ("陈平", 9, 0), ("张苍", 14, 0),
+            ("申屠嘉", 12, 0), ("周亚夫", 4, 0), ("田蚡", 4, 1), ("石庆", 9, 1)]
+    x0, unit, y0 = 214, 20, 192
+    s.append(line(x0, 170, x0, 400, 0.6, INK))
+    for i, (name, yr, wd) in enumerate(data):
+        y = y0 + i * 26
+        s.append(t(196, y + 9, name, 8.4, INK, "right", "bold"))
+        s.append(line(x0, y + 4, x0 + 8, y + 4, 0.5, LIGHT))
+        s.append('<rect x="%.1f" y="%.1f" width="%.1f" height="11" fill="%s" opacity="%.2f" stroke="%s" stroke-width="0.4"/>'
+                 % (x0 + 8, y, yr * unit, RED if wd else INK, 0.26 if wd else 0.22, RED if wd else INK))
+        s.append(t(x0 + 12 + yr * unit, y + 9, "%d年" % yr, 6.8, DARK, "left"))
+    s.append(t(x0 - 4, 176, "丞相", 7.6, DARK, "right"))
+    s.append(t(60, 408, "长者为久任，短者为速罢；一线之下，相权之轻重自见", 7.8, DARK, "left"))
+    s.append(line(60, 428, 700, 428, 0.3, GOLD))
+    s.append(t(380, 452, "国有贤相良将，民之师表也", 8.8, INK, "middle"))
+    s.append(t(380, 476, "武朝相位，唯石庆谨厚得久，余多不终", 9.0, RED, "middle", "bold", 0.4))
+    s.append(t(380, 504, "图 · 相位", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh022-a-xiang-wei"] = xiang_wei
+
+
 
 
 
