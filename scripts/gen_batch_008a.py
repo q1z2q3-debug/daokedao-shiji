@@ -300,6 +300,39 @@ def wu_yuan():
 
 FIGS["sh019-a-wu-yuan"] = wu_yuan
 
+def san_bian():
+    s = head("三边封侯", "表八　建元以来侯者年表　北讨强胡　南诛劲越　将卒以次封", "二十")
+    x0, x1, ax = 96, 676, 306
+    s.append(line(x0, ax, x1, ax, 0.8, INK))
+    def X(year):
+        return x0 + (140 - year) / 39 * (x1 - x0)
+    for yr in (140, 130, 120, 110, 100):
+        s.append(line(X(yr), ax - 6, X(yr), ax + 6, 0.4, DARK))
+        s.append(t(X(yr), ax + 20, "前%d" % yr, 6.6, DARK, "middle"))
+    north = [(129, "卫青出上谷"), (127, "取河南地"), (123, "霍去病冠军侯"),
+             (121, "取河西"), (119, "漠北决战")]
+    others = [(138, "东瓯请降"), (111, "平南越"), (108, "定朝鲜")]
+    for i, (yr, lab) in enumerate(north):
+        h = 44 + (i % 2) * 34
+        s.append(line(X(yr), ax, X(yr), ax - h, 0.4, LIGHT))
+        s.append(t(X(yr), ax - h - 8, lab, 7.0, RED if i < 3 else DARK, "middle"))
+    s.append(t(120, ax - 100, "北　匈奴", 8.4, INK, "left", "bold"))
+    for i, (yr, lab) in enumerate(others):
+        h = 44 + (i % 2) * 34
+        s.append(line(X(yr), ax, X(yr), ax + h, 0.4, LIGHT))
+        s.append(t(X(yr), ax + h + 14, lab, 7.0, INK, "middle"))
+    s.append(t(120, ax + 96, "南　两越　东　朝鲜", 8.4, INK, "left", "bold"))
+    s.append(line(x0, ax, X(101), ax, 0.3, GOLD))
+    s.append(line(60, 448, 700, 448, 0.3, GOLD))
+    s.append(t(380, 472, "二夷交侵，当盛汉之隆——功臣受封侔于祖考", 8.6, DARK, "middle"))
+    s.append(t(380, 498, "岂以晏然不为边境征伐哉", 9.0, RED, "middle", "bold", 0.4))
+    s.append(t(380, 522, "图 · 三边", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh020-a-san-bian"] = san_bian
+
+
 
 
 
