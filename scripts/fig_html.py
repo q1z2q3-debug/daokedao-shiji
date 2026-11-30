@@ -3627,7 +3627,7 @@ DZ_HTML = r"""
     <text x="76" y="278" text-anchor="middle" font-size="8" fill="#7C6D5C">陳涉</text>
     <text x="166" y="278" text-anchor="middle" font-size="8" fill="#7C6D5C">傭者</text>
     <text x="204" y="132" text-anchor="middle" font-size="8" fill="#7C6D5C">鴻鵠</text>
-    <text x="130" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">輟耕之壟上，悵恨久之</text>
+    <text x="130" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">輟耕之壟上，悵恨久之</text>
     <text x="130" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">燕雀安知鴻鵠之志哉</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -3652,7 +3652,7 @@ DZ_HTML = r"""
     </g>
     <text x="346" y="268" text-anchor="middle" font-size="8" fill="#7C6D5C">戍卒九百</text>
     <text x="436" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">將尉</text>
-    <text x="370" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">失期，法皆斬</text>
+    <text x="370" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">失期，法皆斬</text>
     <text x="370" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">王侯將相寧有種乎</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -3675,7 +3675,7 @@ DZ_HTML = r"""
     </g>
     <text x="550" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">壇</text>
     <text x="620" y="216" text-anchor="middle" font-size="8.5" fill="#7C6D5C">大楚</text>
-    <text x="600" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">斬木為兵，揭竿為旗</text>
+    <text x="600" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">斬木為兵，揭竿為旗</text>
     <text x="600" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">袒右，稱大楚</text>
   </g>
   <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
@@ -3734,7 +3734,7 @@ ZW_HTML = r"""
     <text x="316" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">章邯</text>
     <text x="404" y="284" text-anchor="middle" font-size="8" fill="#7C6D5C">周文</text>
     <text x="466" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">敗旗</text>
-    <text x="386" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">免酈山徒以擊楚</text>
+    <text x="386" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">免酈山徒以擊楚</text>
     <text x="386" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">周文自剄，軍遂不戰</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -3833,7 +3833,7 @@ XU_HTML = r"""
       <path d="M222 224 L226 218 M222 224 L228 230" stroke-width="0.8"/>
       <text x="196" y="284" font-size="8" fill="#7C6D5C" text-anchor="middle">許負</text>
     </g>
-    <text x="142" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">許負相薄姬</text>
+    <text x="142" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">許負相薄姬</text>
     <text x="142" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">云「當生天子」</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -3857,7 +3857,7 @@ XU_HTML = r"""
 
       <path d="M440 200 L448 196 M440 210 L448 214" stroke-width="0.6"/>
     </g>
-    <text x="380" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">薄姬輸織室</text>
+    <text x="380" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">薄姬輸織室</text>
     <text x="380" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">歲餘不得幸</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -3877,7 +3877,7 @@ XU_HTML = r"""
       <text x="576" y="270" font-size="8" fill="#7C6D5C" text-anchor="middle">薄姬</text>
       <path d="M640 262 L660 262" stroke-width="0.8"/>
     </g>
-    <text x="618" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">夢蒼龍據吾腹</text>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">夢蒼龍據吾腹</text>
     <text x="618" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">一幸生男，是為代王</text>
   </g>
   <path d="M520 300 L520 302" fill="none" stroke="#B9B1A3" stroke-width="0.6"/>
@@ -3920,7 +3920,7 @@ YI_HTML = r"""
       <text x="212" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">宦者</text>
       <text x="60" y="282" font-size="8" fill="#7C6D5C" text-anchor="middle">竇姬</text>
     </g>
-    <text x="130" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">必置我籍趙之伍中</text>
+    <text x="130" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">必置我籍趙之伍中</text>
     <text x="130" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">宦者忘之，誤置代伍</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -3943,7 +3943,7 @@ YI_HTML = r"""
       <path d="M456 230 L444 246 M476 230 L486 244"/>
       <text x="484" y="288" font-size="8" fill="#7C6D5C" text-anchor="middle">金氏</text>
     </g>
-    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">卜曰「兩女皆當貴」</text>
+    <text x="376" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">卜曰「兩女皆當貴」</text>
     <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">乃奪金氏，內之太子宮</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -3967,7 +3967,7 @@ YI_HTML = r"""
       <text x="700" y="286" font-size="8" fill="#7C6D5C" text-anchor="middle">夫人叩頭</text>
       <path d="M652 236 L656 232 M652 244 L656 248" stroke-width="0.6"/>
     </g>
-    <text x="618" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">圖畫周公負成王</text>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">圖畫周公負成王</text>
     <text x="618" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">「趣行，女不得活」</text>
   </g>
 </svg>
@@ -4027,7 +4027,7 @@ FT_HTML = r"""
       <path d="M208 210 L198 224 M224 210 L232 222" stroke-width="0.8"/>
       <text x="216" y="256" font-size="8" fill="#7C6D5C" text-anchor="middle">客</text>
     </g>
-    <text x="136" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">嫂詳為羹盡，櫟釜</text>
+    <text x="136" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">嫂詳為羹盡，櫟釜</text>
     <text x="136" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">賓客以故去</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -4048,7 +4048,7 @@ FT_HTML = r"""
       <text x="414" y="262" font-size="8" fill="#7C6D5C" text-anchor="middle">高祖</text>
       <text x="336" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">釜中有羹</text>
     </g>
-    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">已而視釜中尚有羹</text>
+    <text x="376" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">已而視釜中尚有羹</text>
     <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">高祖由此怨其嫂</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -4067,7 +4067,7 @@ FT_HTML = r"""
       <path d="M646 232 L598 240" stroke-width="0.9"/>
       <text x="672" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">信</text>
     </g>
-    <text x="614" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">封其子信為羹頡侯</text>
+    <text x="614" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">封其子信為羹頡侯</text>
     <text x="614" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">為其母不長者耳</text>
   </g>
 </svg>
@@ -4107,7 +4107,7 @@ JN_HTML = r"""
       <text x="192" y="274" font-size="8" fill="#7C6D5C" text-anchor="middle">趙夷吾</text>
       <text x="140" y="286" font-size="8" fill="#7C6D5C" text-anchor="middle">楚王戊</text>
     </g>
-    <text x="136" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">其相張尚、太傅趙夷吾諫</text>
+    <text x="136" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">其相張尚、太傅趙夷吾諫</text>
     <text x="136" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">不聽，戊則殺尚、夷吾</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -4132,7 +4132,7 @@ JN_HTML = r"""
       <text x="420" y="162" font-size="8" fill="#7C6D5C" text-anchor="middle">燒殺</text>
       <path d="M296 246 L316 238 M296 254 L316 246" stroke-width="0.6"/>
     </g>
-    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">其相建德、內史王悍諫</text>
+    <text x="376" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">其相建德、內史王悍諫</text>
     <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">遂燒殺建德、王悍</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -4207,7 +4207,7 @@ JJ_HTML = r"""
       <path d="M186 266 L186 250 M196 266 L196 244 M206 266 L206 250 M216 266 L216 244" stroke-width="0.5"/>
       <text x="206" y="240" font-size="8" fill="#7C6D5C" text-anchor="middle">船</text>
     </g>
-    <text x="140" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">渡白馬津，入楚地</text>
+    <text x="140" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">渡白馬津，入楚地</text>
     <text x="140" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">燒其積聚，破其業</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -4226,7 +4226,7 @@ JJ_HTML = r"""
       <path d="M336 262 L440 262" stroke-width="0.5"/>
       <text x="386" y="258" font-size="8" fill="#7C6D5C" text-anchor="middle">共擊項籍</text>
     </g>
-    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">招楚大司馬周殷</text>
+    <text x="376" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">招楚大司馬周殷</text>
     <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">皆會垓下，共擊項籍</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -4282,7 +4282,7 @@ TS_HTML = r"""
       <circle cx="206" cy="242" r="7"/><path d="M198 242 L196 234 M214 242 L216 234" stroke-width="0.4"/>
       <text x="206" y="264" font-size="8" fill="#7C6D5C" text-anchor="middle">金二百斤</text>
     </g>
-    <text x="136" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">田生游乏資，以畫干澤</text>
+    <text x="136" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">田生游乏資，以畫干澤</text>
     <text x="136" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">澤大說之，用金二百斤</text>
   </g>
   <g data-i="1" cursor="pointer">
@@ -4309,7 +4309,7 @@ TS_HTML = r"""
       <text x="424" y="282" font-size="7.5" fill="#7C6D5C" text-anchor="middle">田生</text>
       <path d="M342 246 L400 246" stroke-width="0.5"/>
     </g>
-    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">屏人說張卿，風大臣</text>
+    <text x="376" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">屏人說張卿，風大臣</text>
     <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">乃以營陵侯為瑯邪王</text>
   </g>
   <g data-i="2" cursor="pointer">
@@ -4329,8 +4329,8 @@ TS_HTML = r"""
       <path d="M690 240 L700 232 M690 248 L702 250" stroke-width="0.7"/>
       <text x="700" y="258" font-size="8" fill="#7C6D5C" text-anchor="middle">追</text>
     </g>
-    <text x="618" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">田生勸澤急行，毋留</text>
-    <text x="618" y="328" text-anchor="middle" font-size="8.5" fill="#7C6D5C">太后果使人追止，已出</text>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23">田生勸澤急行，毋留</text>
+    <text x="618" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C">太后果使人追止，已出</text>
   </g>
 </svg>
 <div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
@@ -4363,6 +4363,179 @@ def sh051_tiansheng():
                     {"k":"三　出关","say":"张卿入言，太后然之。乃以营陵侯刘泽为琅邪王。琅邪王乃与田生之国。田生劝泽急行，毋留。出关，太后果使人追止之，已出，即还。"},
                 ], ensure_ascii=False) + ";\n" + TS_JS,
                 height=620, tip="三格：田生干策、帷帐说张卿、急行出关；一策换一王")
+
+
+QT_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="qt" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23" stroke="none">一　為酒吏</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 288 L244 288" stroke-width="0.8"/>
+      <path d="M116 252 L198 252 L198 258 L116 258 Z" stroke-width="1"/>
+      <path d="M124 258 L124 284 M190 258 L190 284" stroke-width="0.7"/>
+      <path d="M148 252 Q146 236 148 226 L168 226 Q170 236 168 252" stroke-width="1"/>
+      <path d="M148 234 L138 228 M168 234 L178 228" stroke-width="0.7"/>
+      <path d="M148 226 L148 220 L156 220" stroke-width="0.6"/>
+      <path d="M204 250 L216 250 L213 238 L207 238 Z" stroke-width="0.9"/>
+      <path d="M216 244 Q222 244 222 248" stroke-width="0.6"/>
+      <circle cx="76" cy="204" r="7"/>
+      <path d="M68 214 L84 214 L80 274 L72 274 Z" stroke-width="1"/>
+      <path d="M84 222 L96 232" stroke-width="0.7"/>
+      <path d="M97 234 L128 198" stroke-width="1.1"/>
+      <path d="M92 236 L104 226" stroke-width="0.8"/>
+      <path d="M97 234 L91 240" stroke-width="0.6"/>
+    </g>
+    <text x="136" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">臣，將種也　請以軍法行酒</text>
+    <text x="136" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">朱虛侯劉章為酒吏</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23" stroke="none">二　耕田歌</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 288 L480 288" stroke-width="0.8"/>
+      <path d="M288 240 Q330 230 372 240 Q414 250 456 240" stroke-width="0.9"/>
+      <path d="M288 262 Q330 252 372 262 Q414 272 456 262" stroke-width="0.9"/>
+      <path d="M288 284 Q330 274 372 284 Q414 294 456 284" stroke-width="0.9"/>
+      <path d="M300 232 L300 214 M318 228 L318 210 M336 226 L336 208 M354 228 L354 210 M372 232 L372 214 M390 236 L390 218 M404 240 L404 222" stroke-width="0.6"/>
+      <path d="M302 254 L302 238 M320 250 L320 234 M338 248 L338 232 M356 250 L356 234 M374 254 L374 238 M392 258 L392 242 M406 260 L406 244" stroke-width="0.6"/>
+      <path d="M304 276 L304 260 M322 272 L322 256 M340 270 L340 254 M358 272 L358 256 M376 276 L376 260 M394 280 L394 264" stroke-width="0.6"/>
+      <path d="M300 240 L300 226 M306 241 L306 227" stroke-width="0.5"/>
+      <path d="M422 244 Q426 234 430 244 Q434 234 438 244" stroke-width="0.8"/>
+      <path d="M425 246 L425 252 M433 246 L433 252" stroke-width="0.5"/>
+      <path d="M456 286 L434 228" stroke-width="1"/>
+      <path d="M428 226 L442 222 L446 234 L432 238 Z" stroke-width="0.8"/>
+    </g>
+    <text x="462" y="222" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">鉏</text>
+    <text x="330" y="206" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">苗</text>
+    <text x="380" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">深耕穊種，立苗欲疏</text>
+    <text x="380" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">非其種者，鉏而去之</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23" stroke="none">三　斬亡酒</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M516 288 L724 288" stroke-width="0.8"/>
+      <path d="M548 272 L574 258 L578 240 L556 236 Z" stroke-width="1"/>
+      <path d="M578 262 Q586 268 582 276" stroke-width="0.6"/>
+      <path d="M560 250 Q570 248 574 256" stroke-width="0.4"/>
+      <path d="M540 280 Q548 276 552 280 M548 284 Q556 280 560 284" stroke-width="0.4"/>
+      <path d="M624 286 L644 216" stroke-width="1.3"/>
+      <path d="M612 228 L634 220 L638 232 L616 240 Z" stroke-width="0.8"/>
+      <path d="M616 244 L608 286 M628 236 L620 286" stroke-width="0.5"/>
+      <path d="M604 286 L596 286 M632 286 L640 286" stroke-width="0.5"/>
+    </g>
+    <text x="692" y="252" font-size="9" fill="#7C6D5C" text-anchor="middle" stroke="none">亡酒</text>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">章追，拔劍斬之</text>
+    <text x="614" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">諸呂憚朱虛侯，劉氏益彊</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+QT_JS = r"""
+const svg=document.getElementById("qt"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+YF_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="yf" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23" stroke="none">一　食七十城</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 288 L244 288" stroke-width="0.8"/>
+      <rect x="52" y="112" width="180" height="150" stroke-width="0.5"/>
+      <path d="M72 264 L72 182 L110 182 L110 264" stroke-width="1"/>
+      <path d="M72 204 L110 204 M72 226 L110 226" stroke-width="0.5"/>
+      <path d="M80 264 L80 238 L102 238 L102 264" stroke-width="0.8"/>
+      <path d="M66 182 L66 170 L116 170 L116 182" stroke-width="0.7"/>
+      <text x="158" y="196" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">臨菑</text>
+      <path d="M138 208 L178 208" stroke-width="0.4"/>
+      <text x="158" y="228" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">食七十城</text>
+      <text x="158" y="248" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">能齊言者予之</text>
+    </g>
+    <text x="136" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">高祖六年，立肥為齊王</text>
+    <text x="136" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">食七十城，都臨菑</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23" stroke="none">二　分齊為七</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <rect x="282" y="112" width="196" height="132" stroke-width="0.5"/>
+      <path d="M282 176 L478 176" stroke-width="0.8"/>
+      <path d="M331 112 L331 176 M380 112 L380 176 M429 112 L429 176" stroke-width="0.7"/>
+      <path d="M347 176 L347 244 M413 176 L413 244" stroke-width="0.7"/>
+      <text x="306" y="148" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">齊</text>
+      <text x="355" y="148" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">城陽</text>
+      <text x="404" y="148" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">濟北</text>
+      <text x="453" y="148" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">濟南</text>
+      <text x="314" y="216" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">菑川</text>
+      <text x="380" y="216" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">膠西</text>
+      <text x="446" y="216" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">膠東</text>
+      <text x="380" y="262" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">悼惠王子七人，各王一郡</text>
+    </g>
+    <text x="380" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">文帝十六年，分齊為七</text>
+    <text x="380" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">故齊別郡盡以王悼惠王子</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23" stroke="none">三　唯二國存</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <rect x="516" y="112" width="94" height="70" stroke-width="1.2"/>
+      <text x="563" y="142" font-size="8.5" fill="#7C6D5C" text-anchor="middle" stroke="none">城陽</text>
+      <text x="563" y="162" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">景王章</text>
+      <rect x="620" y="112" width="100" height="70" stroke-width="1.2"/>
+      <text x="670" y="142" font-size="8.5" fill="#7C6D5C" text-anchor="middle" stroke="none">菑川</text>
+      <text x="670" y="162" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">懿王志</text>
+      <g stroke-dasharray="3 3" stroke-width="0.7">
+        <rect x="516" y="196" width="42" height="34"/>
+        <rect x="566" y="196" width="42" height="34"/>
+        <rect x="616" y="196" width="42" height="34"/>
+        <rect x="666" y="196" width="42" height="34"/>
+      </g>
+      <text x="600" y="248" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">濟北　濟南　膠西　膠東</text>
+      <text x="600" y="264" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">與吳楚反，誅，地入于漢</text>
+      <text x="618" y="278" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">割環冢園邑予菑川，奉祭祀</text>
+    </g>
+    <text x="618" y="308" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">及後分裂，固其理也</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+YF_JS = r"""
+const svg=document.getElementById("yf"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+def sh052_gengtian():
+    return page("耕田歌", "世家二十二　齊悼惠王世家　酒吏　軍法行酒　非其種者鉏而去之", QT_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　为酒吏","say":"朱虚侯年二十，有气力，忿刘氏不得职。尝入待高后燕饮，高后令朱虚侯刘章为酒吏。章自请曰「臣，将种也，请得以军法行酒」。高后曰「可」。酒酣，章进饮歌舞。"},
+                    {"k":"二　耕田歌","say":"已而曰「请为太后言耕田歌」。高后儿子畜之，笑曰「顾而父知田耳。若生而为王子，安知田乎」？章曰「臣知之」。太后曰「试为我言田」。章曰「深耕穊种，立苗欲疏，非其种者，鉏而去之」。吕后默然。"},
+                    {"k":"三　斩亡酒","say":"顷之，诸吕有一人醉，亡酒，章追，拔剑斩之，而还报曰「有亡酒一人，臣谨行法斩之」。太后左右皆大惊。业已许其军法，无以罪也。因罢。自是之后，诸吕惮朱虚侯，虽大臣皆依朱虚侯，刘氏为益彊。"},
+                ], ensure_ascii=False) + ";\n" + QT_JS,
+                height=620, tip="三格：为酒吏、耕田歌、斩亡酒；一歌一剑，刘氏益彊")
+
+def sh052_yifen():
+    return page("一分七", "世家二十二　齊悼惠王世家　食七十城　分齊為七　唯二國存", YF_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　食七十城","say":"齐悼惠王刘肥者，高祖长庶男也。其母外妇也，曰曹氏。高祖六年，立肥为齐王，食七十城，诸民能齐言者皆予齐王。齐王，孝惠帝兄也。孝惠帝二年，齐王入朝，惠帝与齐王燕饮，亢礼如家人。"},
+                    {"k":"二　分齐为七","say":"文帝十六年，复以齐悼惠王子安都侯志为济北王；济南王辟光、菑川王贤、胶西王卬、胶东王雄渠，皆以列侯于文帝十六年为王。故齐别郡尽以王悼惠王子：子志为济北王，子辟光为济南王，子贤为菑川王，子卬为胶西王，子雄渠为胶东王，与城阳、齐凡七王。"},
+                    {"k":"三　唯二国存","say":"齐悼惠王后尚有二国，城阳及菑川。菑川地比齐。天子怜齐，为悼惠王冢园在郡，割临菑东环悼惠王冢园邑尽以予菑川，以奉悼惠王祭祀。太史公曰：诸侯大国无过齐悼惠王。以海内初定，子弟少，激秦之无尺土封，故大封同姓，以填万民之心。及后分裂，固其理也。"},
+                ], ensure_ascii=False) + ";\n" + YF_JS,
+                height=620, tip="三格：食七十城、分齐为七、唯二国存；大封同姓，及后分裂")
 
 
 FIGS = {
@@ -4419,6 +4592,8 @@ FIGS = {
     "sh050-a-geng": sh050_geng,
     "sh050-b-jian": sh050_jian,
     "sh051-a-liujia": sh051_liujia,
+    "sh052-a-gengtian": sh052_gengtian,
+    "sh052-b-yifen": sh052_yifen,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
