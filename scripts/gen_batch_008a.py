@@ -171,6 +171,37 @@ def liuguo():
 
 FIGS["sh015-a-guo-zuo"] = liuguo
 
+def kedu():
+    s = head("三刻度", "表四　秦楚之际月表　世·年·月，同一段史，三种尺", "十六")
+    x0, x1 = 176, 690
+    rows = [(196, "三代世表", "以世", 14, "十四世，跨千余年：一格难容一年", "共 14 格"),
+            (286, "十二诸侯年表", "以年", 40, "三百六十五年：一年一格", "共 365 格（示意 40 齿）"),
+            (376, "秦楚之际月表", "以月", 88, "八十余月：一月一格，事急则尺密", "共 88 格")]
+    for y, nm, unit, n, note, cnt in rows:
+        s.append(t(x0 - 14, y + 3, nm, 8.4, INK, "end", "bold"))
+        s.append(t(x0 - 14, y + 18, unit, 7.2, RED, "end"))
+        s.append(line(x0, y, x1, y, 0.5, INK if unit != "以月" else RED))
+        for k in range(n + 1):
+            x = x0 + (x1 - x0) * k / n
+            h = 9 if unit != "以月" else 7
+            s.append(line(x, y - h, x, y + h, 0.34 if unit != "以月" else 0.30, INK))
+        s.append(t(x0, y - 13, note, 6.8, DARK, "start"))
+        s.append(t(x1, y - 13, cnt, 6.8, DARK, "end"))
+    # 三嬗
+    s.append(line(176, 424, 690, 424, 0.5, GOLD))
+    for k, (nm, xx) in enumerate((("陈涉", 230), ("项氏", 430), ("汉家", 620))):
+        s.extend(circ(xx, 424, 4.2, 0.42, RED))
+        s.append(t(xx, 442, nm, 8.0, RED, "middle", "bold"))
+    s.append(t(340, 442, "号令三嬗", 7.4, DARK, "middle"))
+    s.append(t(380, 470, "五年之间，号令三嬗——此事按年记则漏，故太史公降年为月。", 8.4, DARK, "middle"))
+    s.append(t(380, 498, "尺愈密，则事愈显；亦愈难读——月表之难，在八十余格无以措手", 8.8, RED, "middle", "bold", 0.3))
+    s.append(t(380, 516, "图 · 刻度", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh016-a-ke-du"] = kedu
+
+
 
 
 if __name__ == "__main__":
