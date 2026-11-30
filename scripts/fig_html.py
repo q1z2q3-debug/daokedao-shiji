@@ -2129,6 +2129,151 @@ function show(i){const d=DATA[i];const note=document.getElementById('note');
 show(2);
 """
 
+TY_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="panels" viewBox="0 34 760 344" style="width:100%;height:344px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="96" font-size="10" fill="#8C2E23">一　削桐叶</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="110" cy="168" r="8"/><path d="M110 154 L110 146 M102 146 L118 146"/>
+      <path d="M96 182 L124 182 L119 240 L101 240 Z"/><path d="M96 190 L84 214 M124 190 L136 214"/>
+    </g>
+    <g fill="none" stroke="#3B3630" stroke-width="1.1">
+      <path d="M146 226 Q162 210 176 226 Q162 242 146 226 Z"/>
+      <path d="M146 226 L176 226"/>
+      <path d="M160 214 L160 238"/>
+    </g>
+    <path d="M182 222 L196 218" fill="none" stroke="#8C2E23" stroke-width="1" stroke-dasharray="3 3"/>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M202 200 L212 190 L222 200 L222 244 L202 244 Z"/>
+      <path d="M206 208 L218 208"/>
+    </g>
+    <text x="212" y="266" text-anchor="middle" font-size="9" fill="#8C2E23">圭</text>
+    <text x="110" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">成王</text>
+    <text x="158" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">桐叶</text>
+    <text x="142" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">以此封若</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="96" font-size="10" fill="#8C2E23">二　史佚请期</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="330" cy="170" r="8"/><path d="M330 156 L330 148 M322 148 L338 148"/>
+      <path d="M316 182 L344 182 L339 240 L321 240 Z"/><path d="M316 190 L306 212 M344 190 L352 212"/>
+      <rect x="356" y="184" width="16" height="50"/>
+      <path d="M356 196 L372 196 M356 208 L372 208 M356 220 L372 220"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M400 208 L446 208"/><path d="M440 200 L448 208 L440 216"/>
+    </g>
+    <text x="330" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">史佚</text>
+    <text x="426" y="266" text-anchor="middle" font-size="9" fill="#8C2E23">择日</text>
+    <text x="360" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">言则史书之</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="96" font-size="10" fill="#8C2E23">三　封唐</text>
+    <g fill="none" stroke="#3B3630" stroke-width="1.2">
+      <path d="M512 240 Q546 208 580 240"/><path d="M598 240 Q632 216 664 240"/>
+    </g>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <rect x="586" y="188" width="46" height="30"/><path d="M586 188 L598 178 L632 178 L644 188"/>
+      <path d="M600 218 L600 198 M618 218 L618 198"/>
+    </g>
+    <text x="546" y="262" text-anchor="middle" font-size="9" fill="#7C6D5C">河</text>
+    <text x="632" y="262" text-anchor="middle" font-size="9" fill="#7C6D5C">汾</text>
+    <text x="604" y="278" text-anchor="middle" font-size="9" fill="#1B1A17">唐</text>
+    <text x="604" y="296" text-anchor="middle" font-size="9" fill="#7C6D5C">河汾之东方百里</text>
+  </g>
+  <line x1="28" y1="350" x2="732" y2="350" stroke="#D8D1C3"/>
+  <text x="28" y="372" font-size="9.5" fill="#7C6D5C">点任一格，见《晋世家》本文；晋之始封，出于一叶之戏</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+TY_JS = r"""
+const svg=document.getElementById('panels'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+svg.addEventListener('click',e=>{const g=e.target.closest?e.target.closest('g[data-i]'):null;if(g)show(+g.getAttribute('data-i'));});
+show(1);
+"""
+
+QW_HTML = r"""
+<div style="max-width:830px;margin:0 auto">
+<svg id="qw" viewBox="0 0 760 440" style="width:100%;height:440px;display:block">
+  <text x="30" y="30" font-size="10.5" fill="#7C6D5C">大宗在上（翼），小宗在下（曲沃）；六十七年，小宗代大宗</text>
+  <text x="30" y="58" font-size="9.5" fill="#3B3630">大宗</text>
+  <text x="30" y="212" font-size="9.5" fill="#8C2E23">小宗</text>
+  <g id="nodes"></g>
+  <g id="arrows"></g>
+  <g stroke="#7C6D5C" stroke-width=".9" fill="none">
+    <path d="M140 316 L140 310 M140 310 L525 310 M525 310 L525 316"/>
+  </g>
+  <text x="332" y="332" text-anchor="middle" font-size="9.5" fill="#7C6D5C">自桓叔初封曲沃至武公灭晋，凡六十七岁</text>
+  <text x="30" y="392" font-size="10" fill="#8C2E23">尽以其宝器赂献于周厘王，厘王命曲沃武公为晋君，列为诸侯——天子受赂而许篡，礼之终也。</text>
+  <text x="30" y="418" font-size="9.5" fill="#7C6D5C">点一君，见《晋世家》本文</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+QW_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const BOX=[
+ {i:0,k:'文侯仇',x:80,y:96,w:100,hot:0},
+ {i:1,k:'昭侯伯',x:195,y:96,w:100,hot:0},
+ {i:2,k:'孝侯平',x:310,y:96,w:100,hot:1},
+ {i:3,k:'鄂侯郄',x:425,y:96,w:100,hot:0},
+ {i:4,k:'哀侯光',x:540,y:96,w:100,hot:1},
+ {i:5,k:'小子',x:655,y:96,w:100,hot:1},
+ {i:7,k:'桓叔成师',x:195,y:250,w:110,hot:0},
+ {i:8,k:'曲沃庄伯',x:340,y:250,w:110,hot:0},
+ {i:9,k:'武公称',x:470,y:250,w:110,hot:1},
+ {i:6,k:'侯缗',x:690,y:250,w:80,hot:1}
+];
+const H=44;
+const nodes=document.getElementById('nodes'),arrows=document.getElementById('arrows');
+BOX.forEach(b=>{
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const r=document.createElementNS(NS,'rect');
+  r.setAttribute('x',b.x-b.w/2); r.setAttribute('y',b.y-H/2); r.setAttribute('width',b.w); r.setAttribute('height',H);
+  r.setAttribute('fill',b.hot?'#8C2E23':'#2A2721'); r.setAttribute('fill-opacity',.06);
+  r.setAttribute('stroke',b.hot?'#8C2E23':'#2A2721'); r.setAttribute('stroke-width',1.1); g.appendChild(r);
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('x',b.x); t.setAttribute('y',b.y+4); t.setAttribute('text-anchor','middle');
+  t.setAttribute('font-size',12); t.setAttribute('fill',b.hot?'#8C2E23':'#2A2721'); t.textContent=b.k;
+  g.appendChild(t);
+  g.addEventListener('click',()=>show(b.i)); nodes.appendChild(g);
+});
+const AR=[
+ {x1:195,y1:228,x2:195,y2:118,dash:1,t:'迎',tx:205,ty:172},
+ {x1:340,y1:228,x2:318,y2:118,dash:0,t:'弑',tx:352,ty:176},
+ {x1:470,y1:228,x2:533,y2:118,dash:0,t:'虏',tx:462,ty:178},
+ {x1:505,y1:222,x2:640,y2:114,dash:1,t:'诱杀',tx:584,ty:160},
+ {x1:525,y1:250,x2:649,y2:250,dash:0,t:'灭',tx:590,ty:242}
+];
+AR.forEach(a=>{
+  const ln=document.createElementNS(NS,'line');
+  ln.setAttribute('x1',a.x1); ln.setAttribute('y1',a.y1); ln.setAttribute('x2',a.x2); ln.setAttribute('y2',a.y2);
+  ln.setAttribute('stroke','#8C2E23'); ln.setAttribute('stroke-width',1.2);
+  if(a.dash) ln.setAttribute('stroke-dasharray','5 4');
+  arrows.appendChild(ln);
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('x',a.tx); t.setAttribute('y',a.ty); t.setAttribute('font-size',10); t.setAttribute('fill','#8C2E23');
+  t.textContent=a.t; arrows.appendChild(t);
+});
+[ [250,250,285,250],[395,250,415,250] ].forEach(p=>{
+  const ln=document.createElementNS(NS,'line');
+  ln.setAttribute('x1',p[0]); ln.setAttribute('y1',p[1]); ln.setAttribute('x2',p[2]); ln.setAttribute('y2',p[3]);
+  ln.setAttribute('stroke','#3B3630'); ln.setAttribute('stroke-width',1.1); ln.setAttribute('stroke-dasharray','5 4');
+  arrows.appendChild(ln);
+});
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+show(1);
+"""
+
 def sh037_sijiang():
     return page("卫之四降", "世家七　卫康叔世家　卫公—卫侯—卫君—庶人　爵降而祀不绝", SJ2_HTML,
                 "const DATA=" + json.dumps([
@@ -2215,6 +2360,34 @@ def sh038_shiluan():
 
 
 
+def sh039_tongye():
+    return page("桐叶封弟", "世家九　晋世家　削桐叶为珪　天子无戏言　封叔虞于唐", TY_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "一　削桐叶", "say": "成王与叔虞戏，削桐叶为珪以与叔虞，曰：以此封若。"},
+                    {"k": "二　史佚请期", "say": "史佚因请择日立叔虞。成王曰：吾与之戏耳。史佚曰：天子无戏言。言则史书之，礼成之，乐歌之。"},
+                    {"k": "三　封唐", "say": "于是遂封叔虞于唐。唐在河、汾之东，方百里，故曰唐叔虞。"},
+                ], ensure_ascii=False) + ";\n" + TY_JS,
+                height=420, tip="三格：削桐叶、史佚请期、封唐")
+
+
+def sh039_quwo():
+    return page("曲沃代翼", "世家九　晋世家　小宗三世　六十七年　赂王而受命", QW_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"文侯仇","say":"穆侯太子仇率其徒袭殇叔而立，是为文侯。文侯十年，周幽王无道，犬戎杀幽王，周东徙。"},
+                    {"k":"昭侯伯","say":"昭侯元年，封文侯弟成师于曲沃。曲沃邑大于翼。君子曰：晋之乱其在曲沃矣，末大于本而得民心，不乱何待！"},
+                    {"k":"孝侯平","say":"孝侯十五年，曲沃庄伯弑其君晋孝侯于翼。"},
+                    {"k":"鄂侯郄","say":"鄂侯六年卒。曲沃庄伯闻晋鄂侯卒，乃兴兵伐晋。周平王使虢公将兵伐曲沃庄伯，庄伯走保曲沃。"},
+                    {"k":"哀侯光","say":"哀侯九年，伐晋于汾旁，虏哀侯。晋人乃立哀侯子小子为君，是为小子侯。"},
+                    {"k":"小子","say":"晋小子之四年，曲沃武公诱召晋小子杀之。"},
+                    {"k":"侯缗","say":"晋侯二十八年，齐桓公始霸。曲沃武公伐晋侯缗，灭之，尽以其宝器赂献于周厘王。"},
+                    {"k":"桓叔成师","say":"成师封曲沃，号为桓叔。桓叔是时年五十八矣，好德，晋国之众皆附焉。"},
+                    {"k":"曲沃庄伯","say":"孝侯八年，曲沃桓叔卒，子庄伯立。孝侯十五年，曲沃庄伯弑其君晋孝侯于翼。"},
+                    {"k":"武公称","say":"曲沃武公已即位三十七年矣，更号曰晋武公。自桓叔初封曲沃以至武公灭晋也，凡六十七岁，而卒代晋为诸侯。"},
+                ], ensure_ascii=False) + ";\n" + QW_JS,
+                height=470, tip="大宗六君在上，小宗三世在下；五道朱箭为弑夺，终以赂王受命")
+
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -2244,6 +2417,8 @@ FIGS = {
     "sh037-b-sijiang": sh037_sijiang,
     "sh038-a-sanren": sh038_sanren,
     "sh038-b-shiluan": sh038_shiluan,
+    "sh039-a-tongye": sh039_tongye,
+    "sh039-b-quwo": sh039_quwo,
 }
 
 

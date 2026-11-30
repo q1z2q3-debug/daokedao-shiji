@@ -1,0 +1,89 @@
+<!--h:470--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>曲沃代翼</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+</style></head>
+<body><div class="wrap"><h1>曲沃代翼</h1><div class="subline">世家九　晋世家　小宗三世　六十七年　赂王而受命</div><hr>
+
+<div style="max-width:830px;margin:0 auto">
+<svg id="qw" viewBox="0 0 760 440" style="width:100%;height:440px;display:block">
+  <text x="30" y="30" font-size="10.5" fill="#7C6D5C">大宗在上（翼），小宗在下（曲沃）；六十七年，小宗代大宗</text>
+  <text x="30" y="58" font-size="9.5" fill="#3B3630">大宗</text>
+  <text x="30" y="212" font-size="9.5" fill="#8C2E23">小宗</text>
+  <g id="nodes"></g>
+  <g id="arrows"></g>
+  <g stroke="#7C6D5C" stroke-width=".9" fill="none">
+    <path d="M140 316 L140 310 M140 310 L525 310 M525 310 L525 316"/>
+  </g>
+  <text x="332" y="332" text-anchor="middle" font-size="9.5" fill="#7C6D5C">自桓叔初封曲沃至武公灭晋，凡六十七岁</text>
+  <text x="30" y="392" font-size="10" fill="#8C2E23">尽以其宝器赂献于周厘王，厘王命曲沃武公为晋君，列为诸侯——天子受赂而许篡，礼之终也。</text>
+  <text x="30" y="418" font-size="9.5" fill="#7C6D5C">点一君，见《晋世家》本文</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+
+<hr><div class="tip">大宗六君在上，小宗三世在下；五道朱箭为弑夺，终以赂王受命</div></div>
+<script>const DATA=[{"k": "文侯仇", "say": "穆侯太子仇率其徒袭殇叔而立，是为文侯。文侯十年，周幽王无道，犬戎杀幽王，周东徙。"}, {"k": "昭侯伯", "say": "昭侯元年，封文侯弟成师于曲沃。曲沃邑大于翼。君子曰：晋之乱其在曲沃矣，末大于本而得民心，不乱何待！"}, {"k": "孝侯平", "say": "孝侯十五年，曲沃庄伯弑其君晋孝侯于翼。"}, {"k": "鄂侯郄", "say": "鄂侯六年卒。曲沃庄伯闻晋鄂侯卒，乃兴兵伐晋。周平王使虢公将兵伐曲沃庄伯，庄伯走保曲沃。"}, {"k": "哀侯光", "say": "哀侯九年，伐晋于汾旁，虏哀侯。晋人乃立哀侯子小子为君，是为小子侯。"}, {"k": "小子", "say": "晋小子之四年，曲沃武公诱召晋小子杀之。"}, {"k": "侯缗", "say": "晋侯二十八年，齐桓公始霸。曲沃武公伐晋侯缗，灭之，尽以其宝器赂献于周厘王。"}, {"k": "桓叔成师", "say": "成师封曲沃，号为桓叔。桓叔是时年五十八矣，好德，晋国之众皆附焉。"}, {"k": "曲沃庄伯", "say": "孝侯八年，曲沃桓叔卒，子庄伯立。孝侯十五年，曲沃庄伯弑其君晋孝侯于翼。"}, {"k": "武公称", "say": "曲沃武公已即位三十七年矣，更号曰晋武公。自桓叔初封曲沃以至武公灭晋也，凡六十七岁，而卒代晋为诸侯。"}];
+
+const NS='http://www.w3.org/2000/svg';
+const BOX=[
+ {i:0,k:'文侯仇',x:80,y:96,w:100,hot:0},
+ {i:1,k:'昭侯伯',x:195,y:96,w:100,hot:0},
+ {i:2,k:'孝侯平',x:310,y:96,w:100,hot:1},
+ {i:3,k:'鄂侯郄',x:425,y:96,w:100,hot:0},
+ {i:4,k:'哀侯光',x:540,y:96,w:100,hot:1},
+ {i:5,k:'小子',x:655,y:96,w:100,hot:1},
+ {i:7,k:'桓叔成师',x:195,y:250,w:110,hot:0},
+ {i:8,k:'曲沃庄伯',x:340,y:250,w:110,hot:0},
+ {i:9,k:'武公称',x:470,y:250,w:110,hot:1},
+ {i:6,k:'侯缗',x:690,y:250,w:80,hot:1}
+];
+const H=44;
+const nodes=document.getElementById('nodes'),arrows=document.getElementById('arrows');
+BOX.forEach(b=>{
+  const g=document.createElementNS(NS,'g'); g.setAttribute('cursor','pointer');
+  const r=document.createElementNS(NS,'rect');
+  r.setAttribute('x',b.x-b.w/2); r.setAttribute('y',b.y-H/2); r.setAttribute('width',b.w); r.setAttribute('height',H);
+  r.setAttribute('fill',b.hot?'#8C2E23':'#2A2721'); r.setAttribute('fill-opacity',.06);
+  r.setAttribute('stroke',b.hot?'#8C2E23':'#2A2721'); r.setAttribute('stroke-width',1.1); g.appendChild(r);
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('x',b.x); t.setAttribute('y',b.y+4); t.setAttribute('text-anchor','middle');
+  t.setAttribute('font-size',12); t.setAttribute('fill',b.hot?'#8C2E23':'#2A2721'); t.textContent=b.k;
+  g.appendChild(t);
+  g.addEventListener('click',()=>show(b.i)); nodes.appendChild(g);
+});
+const AR=[
+ {x1:195,y1:228,x2:195,y2:118,dash:1,t:'迎',tx:205,ty:172},
+ {x1:340,y1:228,x2:318,y2:118,dash:0,t:'弑',tx:352,ty:176},
+ {x1:470,y1:228,x2:533,y2:118,dash:0,t:'虏',tx:462,ty:178},
+ {x1:505,y1:222,x2:640,y2:114,dash:1,t:'诱杀',tx:584,ty:160},
+ {x1:525,y1:250,x2:649,y2:250,dash:0,t:'灭',tx:590,ty:242}
+];
+AR.forEach(a=>{
+  const ln=document.createElementNS(NS,'line');
+  ln.setAttribute('x1',a.x1); ln.setAttribute('y1',a.y1); ln.setAttribute('x2',a.x2); ln.setAttribute('y2',a.y2);
+  ln.setAttribute('stroke','#8C2E23'); ln.setAttribute('stroke-width',1.2);
+  if(a.dash) ln.setAttribute('stroke-dasharray','5 4');
+  arrows.appendChild(ln);
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('x',a.tx); t.setAttribute('y',a.ty); t.setAttribute('font-size',10); t.setAttribute('fill','#8C2E23');
+  t.textContent=a.t; arrows.appendChild(t);
+});
+[ [250,250,285,250],[395,250,415,250] ].forEach(p=>{
+  const ln=document.createElementNS(NS,'line');
+  ln.setAttribute('x1',p[0]); ln.setAttribute('y1',p[1]); ln.setAttribute('x2',p[2]); ln.setAttribute('y2',p[3]);
+  ln.setAttribute('stroke','#3B3630'); ln.setAttribute('stroke-width',1.1); ln.setAttribute('stroke-dasharray','5 4');
+  arrows.appendChild(ln);
+});
+function show(i){const d=DATA[i];const note=document.getElementById('note');
+  note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+show(1);
+</script></body></html>

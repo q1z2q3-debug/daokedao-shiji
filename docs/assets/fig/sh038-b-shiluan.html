@@ -58,8 +58,8 @@ for(let i=1;i<DATA.length;i++){
   edges.appendChild(ln);
   if(e){ const t=document.createElementNS(NS,'text');
     t.setAttribute('text-anchor','middle'); t.setAttribute('font-size',10.5); t.setAttribute('fill',col);
-    if(y1===y2){ t.setAttribute('x',(x1+x2)/2); t.setAttribute('y',y1-7); }
-    else { t.setAttribute('x',x1+9); t.setAttribute('y',(y1+y2)/2); }
+    if(y1===y2){ t.setAttribute('x',(x1+x2)/2); t.setAttribute('y',y1-11); }
+    else { t.setAttribute('x',x1+13); t.setAttribute('y',(y1+y2)/2+3); }
     t.textContent=e; edges.appendChild(t);}
 }
 function show(i){const d=DATA[i];const note=document.getElementById('note');
