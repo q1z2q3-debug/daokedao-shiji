@@ -332,6 +332,34 @@ def san_bian():
 
 FIGS["sh020-a-san-bian"] = san_bian
 
+def tui_en():
+    s = head("一诏百侯", "表九　建元已来王子侯者年表　推私恩分子弟邑　一人有庆天下赖之", "二十一")
+    s.append('<rect x="250" y="150" width="260" height="52" fill="none" stroke="%s" stroke-width="1.0"/>' % RED)
+    s.append(t(380, 170, "制诏御史", 8.8, INK, "middle", "bold"))
+    s.append(t(380, 188, "诸侯王欲推私恩分子弟邑者，各条上", 7.2, DARK, "middle"))
+    guo = ["赵", "河间", "中山", "长沙", "齐", "胶东", "城阳", "广川"]
+    n = 4
+    for i, g in enumerate(guo):
+        x = 96 + i * 74
+        s.append(line(380, 202, x + 26, 244, 0.4, LIGHT))
+        s.append('<rect x="%d" y="244" width="52" height="26" fill="none" stroke="%s" stroke-width="0.7"/>' % (x, INK))
+        s.append(t(x + 26, 261, g, 8.0, INK, "middle", "bold"))
+        cnt = 2 + (i % 4)
+        for k in range(cnt):
+            s.append('<rect x="%.1f" y="286" width="10" height="10" fill="%s" opacity="0.34" stroke="%s" stroke-width="0.4"/>'
+                     % (x + 26 - cnt * 6 + k * 12, RED, INK))
+    s.append(t(380, 322, "每一小格，一王子侯", 7.4, DARK, "middle"))
+    s.append(line(60, 350, 700, 350, 0.3, GOLD))
+    s.append(t(380, 374, "一王分子弟，一国分为数国；分者百数十人", 8.6, DARK, "middle"))
+    s.append(t(380, 398, "诸侯之地，自此不待削而自削", 8.6, INK, "middle"))
+    s.append(t(380, 434, "盛哉，天子之德——一人有庆，天下赖之", 9.4, RED, "middle", "bold", 0.4))
+    s.append(t(380, 462, "图 · 推恩", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh021-a-tui-en"] = tui_en
+
+
 
 
 
