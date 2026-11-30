@@ -5739,6 +5739,202 @@ def sh059_sansi():
                 height=620, tip="三格：药不尝·县为榷会·私作楼车")
 
 
+W60A_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="wsa" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　青社　東土</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M44 288 L240 288" stroke-width="0.7"/>
+      <path d="M78 288 L78 262 L202 262 L202 288" stroke-width="1"/>
+      <path d="M78 262 L90 254 L190 254 L202 262" stroke-width="0.8"/>
+      <path d="M90 254 L98 248 L182 248 L190 254" stroke-width="0.7"/>
+      <path d="M112 288 L112 262 M168 262 L168 288" stroke-width="0.4"/>
+      <path d="M120 254 Q120 230 140 228 Q160 230 160 254" stroke-width="1"/>
+      <path d="M120 254 L160 254" stroke-width="0.7"/>
+      <path d="M140 228 L130 212 M138 216 L126 202" stroke-width="0.8"/>
+      <path d="M140 228 L150 214 M142 222 L154 204" stroke-width="0.8"/>
+      <path d="M122 242 L158 242" stroke-width="0.5"/>
+      <path d="M136 242 Q140 248 144 242" stroke-width="0.4"/>
+      <path d="M47 206 L47 248" stroke-width="0.7"/>
+      <path d="M53 206 L53 248" stroke-width="0.7"/>
+      <path d="M59 206 L59 248" stroke-width="0.7"/>
+      <path d="M65 206 L65 248" stroke-width="0.7"/>
+      <path d="M71 206 L71 248" stroke-width="0.7"/>
+      <path d="M45 216 L71 216 M45 238 L71 238" stroke-width="0.5"/>
+    </g>
+    <text x="140" y="186" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">白茅裹青土</text>
+    <text x="57" y="200" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">策</text>
+    <text x="142" y="312" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">受茲青社</text>
+    <text x="142" y="332" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">封于東土　世為漢藩輔</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　玄社　北土</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M282 288 L478 288" stroke-width="0.7"/>
+      <path d="M316 288 L316 262 L440 262 L440 288" stroke-width="1"/>
+      <path d="M316 262 L328 254 L428 254 L440 262" stroke-width="0.8"/>
+      <path d="M328 254 L336 248 L420 248 L428 254" stroke-width="0.7"/>
+      <path d="M350 288 L350 262 M406 262 L406 288" stroke-width="0.4"/>
+      <path d="M358 254 Q358 230 378 228 Q398 230 398 254" stroke-width="1"/>
+      <path d="M358 254 L398 254" stroke-width="0.7"/>
+      <path d="M378 228 L368 212 M376 216 L364 202" stroke-width="0.8"/>
+      <path d="M378 228 L388 214 M380 222 L392 204" stroke-width="0.8"/>
+      <path d="M360 242 L396 242" stroke-width="0.5"/>
+      <path d="M374 242 Q378 248 382 242" stroke-width="0.4"/>
+      <path d="M285 206 L285 248" stroke-width="0.7"/>
+      <path d="M291 206 L291 248" stroke-width="0.7"/>
+      <path d="M297 206 L297 248" stroke-width="0.7"/>
+      <path d="M303 206 L303 248" stroke-width="0.7"/>
+      <path d="M309 206 L309 248" stroke-width="0.7"/>
+      <path d="M283 216 L309 216 M283 238 L309 238" stroke-width="0.5"/>
+    </g>
+    <text x="378" y="186" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">白茅裹玄土</text>
+    <text x="295" y="200" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">策</text>
+    <text x="380" y="312" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">受茲玄社</text>
+    <text x="380" y="332" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">封于北土　世為漢藩輔</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　赤社　南土</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M520 288 L716 288" stroke-width="0.7"/>
+      <path d="M554 288 L554 262 L678 262 L678 288" stroke-width="1"/>
+      <path d="M554 262 L566 254 L666 254 L678 262" stroke-width="0.8"/>
+      <path d="M566 254 L574 248 L658 248 L666 254" stroke-width="0.7"/>
+      <path d="M588 288 L588 262 M644 262 L644 288" stroke-width="0.4"/>
+      <path d="M596 254 Q596 230 616 228 Q636 230 636 254" stroke-width="1"/>
+      <path d="M596 254 L636 254" stroke-width="0.7"/>
+      <path d="M616 228 L606 212 M614 216 L602 202" stroke-width="0.8"/>
+      <path d="M616 228 L626 214 M618 222 L630 204" stroke-width="0.8"/>
+      <path d="M598 242 L634 242" stroke-width="0.5"/>
+      <path d="M612 242 Q616 248 620 242" stroke-width="0.4"/>
+      <path d="M523 206 L523 248" stroke-width="0.7"/>
+      <path d="M529 206 L529 248" stroke-width="0.7"/>
+      <path d="M535 206 L535 248" stroke-width="0.7"/>
+      <path d="M541 206 L541 248" stroke-width="0.7"/>
+      <path d="M547 206 L547 248" stroke-width="0.7"/>
+      <path d="M521 216 L547 216 M521 238 L547 238" stroke-width="0.5"/>
+    </g>
+    <text x="616" y="186" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">白茅裹赤土</text>
+    <text x="533" y="200" font-size="7" fill="#7C6D5C" text-anchor="middle" stroke="none">策</text>
+    <text x="618" y="312" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">受茲赤社</text>
+    <text x="618" y="332" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">封于南土　世為漢藩輔</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+W60B_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="wsb" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　慎內</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M44 288 L240 288" stroke-width="0.7"/>
+      <path d="M98 288 L98 222 M180 222 L180 288" stroke-width="1.1"/>
+      <path d="M92 222 L186 222" stroke-width="1"/>
+      <path d="M92 216 L186 216" stroke-width="0.6"/>
+      <path d="M104 226 L104 262 Q110 268 116 262 Q122 256 128 262 Q134 268 140 262 Q146 256 152 262 Q158 268 164 262 Q170 256 176 262 L176 226" stroke-width="0.9"/>
+      <path d="M104 234 Q140 240 176 234" stroke-width="0.4"/>
+      <path d="M128 248 L112 236 M152 248 L168 236" stroke-width="0.6"/>
+      <path d="M134 248 Q140 244 146 248" stroke-width="0.5"/>
+      <path d="M140 248 L140 254" stroke-width="0.4"/>
+      <path d="M198 246 L222 246 L222 284" stroke-width="0.7"/>
+      <circle cx="199" cy="242" r="5"/>
+      <path d="M204 242 L218 236" stroke-width="0.4"/>
+      <path d="M206 250 L206 262 Q210 266 214 262" stroke-width="0.4"/>
+    </g>
+    <text x="140" y="204" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">帷　門以內</text>
+    <text x="142" y="312" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">齊地多變詐，不習於禮義</text>
+    <text x="142" y="332" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">故戒之曰「恭朕之詔」</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　無作怨</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M282 288 L478 288" stroke-width="0.7"/>
+      <path d="M296 288 Q340 266 384 288" stroke-width="0.8"/>
+      <path d="M340 288 L348 256 L352 232 L380 232 L384 256 L392 288" stroke-width="1.1"/>
+      <path d="M348 256 L384 256" stroke-width="0.6"/>
+      <path d="M352 232 L360 226 L360 232 M366 232 L366 224 L372 232 M378 232 L378 226 L384 232" stroke-width="0.7"/>
+      <path d="M356 240 L376 240" stroke-width="0.3"/>
+      <path d="M354 262 L378 262 M352 274 L380 274" stroke-width="0.4"/>
+      <path d="M362 226 Q356 210 364 200 Q372 192 368 182" stroke-width="0.4" stroke-dasharray="4 4"/>
+      <path d="M374 222 Q370 204 378 194 Q386 186 382 176" stroke-width="0.4" stroke-dasharray="4 4"/>
+      <path d="M344 290 L344 288" stroke-width="0.5"/>
+    </g>
+    <text x="368" y="170" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">烽　燧</text>
+    <text x="374" y="312" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">燕土墝埆，北迫匈奴</text>
+    <text x="374" y="332" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">「毋作怨　毋卹德　毋乃廢備」</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　慎外</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M520 288 L716 288" stroke-width="0.7"/>
+      <path d="M534 286 Q528 280 534 274 Q542 268 548 274 Q554 280 548 286" stroke-width="0.5"/>
+      <path d="M556 286 Q552 278 558 272 Q568 266 574 274 Q578 282 572 286" stroke-width="0.5"/>
+      <path d="M640 286 Q634 280 640 274 Q650 268 656 274 Q662 280 656 286" stroke-width="0.5"/>
+      <path d="M668 286 Q662 278 668 272 Q678 266 684 274 Q690 282 684 286" stroke-width="0.5"/>
+      <path d="M700 286 Q696 280 702 274 Q710 270 714 276" stroke-width="0.4"/>
+      <path d="M566 268 Q566 286 582 288 L626 288 Q644 286 648 268" stroke-width="1.1"/>
+      <path d="M566 268 L648 268" stroke-width="0.9"/>
+      <path d="M580 268 L580 262 L636 262 L636 268" stroke-width="0.4"/>
+      <path d="M576 268 L572 252 M638 268 L644 252" stroke-width="0.7"/>
+      <path d="M598 268 L606 288" stroke-width="0.4"/>
+      <path d="M562 240 Q590 232 618 240" stroke-width="0.4" stroke-dasharray="5 5"/>
+      <path d="M640 240 Q668 232 696 240" stroke-width="0.4" stroke-dasharray="5 5"/>
+    </g>
+    <text x="610" y="228" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">江湖之閒　其人輕心</text>
+    <text x="618" y="312" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">毋侗好軼　毋邇宵人</text>
+    <text x="618" y="332" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">「臣不作威　不作福」</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+W60A_JS = r"""
+const svg=document.getElementById("wsa"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+W60B_JS = r"""
+const svg=document.getElementById("wsb"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh060_sance():
+    return page("三策", "世家三十　三王世家　青社　玄社　赤社", W60A_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　齐王策","say":"维六年四月乙巳，皇帝使御史大夫汤庙立子闳为齐王。曰：於戏，小子闳，受兹青社！朕承祖考，维稽古建尔国家，封于东土，世为汉藩辅。"},
+                    {"k":"二　燕王策","say":"维六年四月乙巳，皇帝使御史大夫汤庙立子旦为燕王。曰：於戏，小子旦，受兹玄社！朕承祖考，维稽古，建尔国家，封于北土，世为汉藩辅。"},
+                    {"k":"三　广陵王策","say":"维六年四月乙巳，皇帝使御史大夫汤庙立子胥为广陵王。曰：於戏，小子胥，受兹赤社！朕承祖考，维稽古建尔国家，封于南土，世为汉藩辅。"},
+                ], ensure_ascii=False) + ";\n" + W60A_JS,
+                height=620, tip="三格：青社东土·玄社北土·赤社南土")
+
+def sh060_sanjie():
+    return page("三诫", "世家三十　三王世家　慎内　无作怨　慎外", W60B_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　诫齐以慎内","say":"齐地多变诈，不习于礼义，故戒之曰「恭朕之诏，唯命不可为常。人之好德，能明显光。不图于义，使君子怠慢」。齐王之國，左右维持以礼义，不幸中年早夭。然全身无过，如其策意。"},
+                    {"k":"二　诫燕以无作怨","say":"燕土墝埆，北迫匈奴，其人民勇而少虑，故诫之曰「荤粥氏无有孝行而禽兽心」。「悉若心，无作怨」者，勿使从俗以怨望也。「无俷德」者，勿使背德也。「无废备」者，无乏武备，常备匈奴也。"},
+                    {"k":"三　诫广陵以慎外","say":"夫广陵在吴越之地，其民精而轻，故诫之曰「江湖之闲，其人轻心」。「臣不作威」者，勿使因轻以倍义也。「臣不作福」者，勿使行财币，厚赏赐，以立声誉，为四方所归也。"},
+                ], ensure_ascii=False) + ";\n" + W60B_JS,
+                height=620, tip="三格：帷慎内·烽燧无作怨·江湖慎外")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -5809,6 +6005,8 @@ FIGS = {
     "sh058-b-sanyan": sh058_sanyan,
     "sh059-a-sanwu": sh059_sanwu,
     "sh059-b-sansi": sh059_sansi,
+    "sh060-a-sance": sh060_sance,
+    "sh060-b-sanjie": sh060_sanjie,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
