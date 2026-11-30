@@ -97,7 +97,7 @@ def audio_block(key):
 
 
 def shaonian_of(md):
-    m = re.search(r"## 十二　少年读\s*(.+?)\s*$", md, re.S)
+    m = re.search(r"## (?:十二　)?少年读\s*(.+?)\s*$", md, re.S)
     return m.group(1).strip() if m else ""
 
 
@@ -131,7 +131,7 @@ def main():
                           "desc": "《史记》卷 %d 章 %d %s" % (num, ci, title)})
         else:
             vols.append({"no": num, "key": "sh%03d" % num, "title": rest,
-                         "html": html})
+                         "html": html, "shaon": shaonian_of(raw)})
 
     # 章页
     for c in chaps:
@@ -188,8 +188,8 @@ def main():
         idx += '<h3 style="margin:22px 0 8px;border:none;color:#994433">%s（%d–%d）　已收 %d 卷</h3>' % (name, lo, hi, len(vv))
         for v in vv:
             own = [c for c in chaps if c["vol"] == v["no"]]
-            idx += '<div class="volbox"><p class="vt"><a href="ch/%s.html">第%03d篇　%s</a>　<span style="font-size:12px;color:#7C6D5C">%d 章</span></p>' % (
-                v["key"], v["no"], v["title"], len(own))
+            idx += '<div class="volbox"><p class="vt"><a href="ch/%s.html">第%03d篇　%s</a>　<span style="font-size:12px;color:#7C6D5C">%s</span></p>' % (
+                v["key"], v["no"], v["title"], ("%d 章" % len(own)) if own else "单篇")
             for c in own:
                 idx += '<p><a href="ch/%s.html">章%d　%s</a></p>' % (c["key"], c["no"], c["title"])
             idx += "</div>"
@@ -207,6 +207,11 @@ def main():
             continue
         sh += '<div class="shaon"><p class="sh-t"><a href="ch/%s.html">%s</a></p>%s</div>' % (
             c["key"], c["title"], conv(c["shaon"], prefix=""))
+    for v in vols:
+        if not v.get("shaon"):
+            continue
+        sh += '<div class="shaon"><p class="sh-t"><a href="ch/%s.html">%s（单篇）</a></p>%s</div>' % (
+            v["key"], v["title"], conv(v["shaon"], prefix=""))
     open(os.path.join(DOCS, "shaonian.html"), "w", encoding="utf-8").write(
         SHELL.format(title="少年读 · 道可道之史记", desc="《史记》少年读：每章一段，二百余字，末留一问。",
                      canonical=SITE + "/shaonian.html", css=CSS, body=sh,
