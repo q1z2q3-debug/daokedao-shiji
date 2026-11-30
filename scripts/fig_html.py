@@ -1154,6 +1154,178 @@ show(0);
 """
 
 
+def sh031_jian():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("季札之剑", "世家一　吴太伯世家　徐君好剑　系之冢树　延陵季子", JIAN_HTML, height=560,
+                tip="季札过徐，徐君好其剑而未言；还而徐君已死，乃解剑系于冢树——一诺不因生死而废")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + JIAN_JS + "</script></body></html>")
+    return html
+
+
+def sh031_shixi():
+    return page("吴君世系", "世家一　吴太伯世家　太伯让国　寿梦四子　季札三让　夫差亡吴", SX_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "太王", "x": 380, "y": 78, "say": "太伯、仲雍皆周太王之子，而王季历之兄也。太王欲立季历以及昌。"},
+                    {"k": "太伯", "x": 288, "y": 148, "say": "太伯、仲雍二人乃奔荆蛮，文身断发，示不可用，以避季历。太伯之奔荆蛮，自号句吴。"},
+                    {"k": "仲雍", "x": 380, "y": 148, "say": "太伯卒，无子，弟仲雍立，是为吴仲雍。"},
+                    {"k": "虞仲", "x": 288, "y": 208, "say": "周武王克殷，求太伯、仲雍之后，得周章；又封周章弟虞仲于周之北故夏虚，是为虞仲。"},
+                    {"k": "周章", "x": 380, "y": 208, "say": "周章已君吴，因而封之。自太伯作吴，五世而武王克殷，封其后为二：其一虞，在中国；其一吴，在夷蛮。"},
+                    {"k": "寿梦", "x": 380, "y": 285, "say": "王寿梦二年，楚之亡大夫申公巫臣……自晋使吴，教吴用兵乘车，吴于是始通于中国。"},
+                    {"k": "诸樊", "x": 288, "y": 352, "say": "王诸樊元年，诸樊已除丧，让位季札。季札谢……" },
+                    {"k": "余祭", "x": 380, "y": 352, "say": "十三年，王诸樊卒。有命授弟余祭，欲传以次，必致国于季札而止。"},
+                    {"k": "余眛", "x": 472, "y": 352, "say": "十七年，王余祭卒，弟余眛立。"},
+                    {"k": "季札", "x": 564, "y": 352, "say": "季札贤，而寿梦欲立之，季札让不可；余眛卒，欲授弟季札，季札让，逃去。"},
+                    {"k": "僚", "x": 472, "y": 424, "say": "吴人曰：先王有命，兄卒弟代立，必致季子；季子今逃位，则王余眛后立。今卒，其子当代。乃立王余眛之子僚为王。"},
+                    {"k": "光", "x": 380, "y": 424, "say": "公子光者，王诸樊之子也。常以为吾父兄弟四人，当传至季子；季子即不受国，光父先立。"},
+                    {"k": "夫差", "x": 380, "y": 496, "say": "王夫差元年……二年，吴王悉精兵以伐越，败之夫椒。二十三年，越败吴，吴王自杀。"},
+                ], ensure_ascii=False) + ";\n" + SX_JS,
+                height=600, tip="自太王至夫差；实线为传位，虚线为让国；点一君，见本篇原文")
+
+
+JIAN_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:400px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <span id="read" style="color:#8C2E23">点剑身、格、首，各见其名</span>
+</div>
+</div>
+"""
+
+JIAN_JS = r"""
+const W=()=>stage.clientWidth,H=()=>400;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(36,W()/H(),0.1,500);
+let renderer=null;
+try{renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(W(),H());stage.appendChild(renderer.domElement);}catch(e){renderer=null;}
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg'); sv.setAttribute('viewBox','0 0 760 400');
+  sv.style.width='100%'; sv.style.height='400px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  // 剑：首—茎—格—身—锋，横置于案
+  sv.appendChild(el('line',{x1:96,y1:272,x2:676,y2:272,stroke:'#C9BFAE','stroke-width':1}));
+  // 身（微收，端有锋）
+  sv.appendChild(el('path',{d:'M 206 247 L 560 246 L 624 252 L 560 258 L 206 257 Z',fill:'none',stroke:'#1B1A17','stroke-width':1.3}));
+  // 格（竖阑）
+  sv.appendChild(el('rect',{x:192,y:230,width:10,height:44,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  // 茎
+  sv.appendChild(el('rect',{x:126,y:244,width:66,height:16,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  // 首
+  sv.appendChild(el('circle',{cx:114,cy:252,r:11,fill:'none',stroke:'#1B1A17','stroke-width':1.2}));
+  sv.appendChild(el('text',{x:114,y:296,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'剑首'));
+  sv.appendChild(el('text',{x:158,y:228,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'茎'));
+  sv.appendChild(el('text',{x:197,y:218,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'格'));
+  sv.appendChild(el('text',{x:400,y:296,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'剑身'));
+  sv.appendChild(el('text',{x:640,y:296,'text-anchor':'middle','font-size':10,fill:'#8C2E23'},'锋'));
+  sv.appendChild(el('text',{x:380,y:180,'text-anchor':'middle','font-size':10.5,fill:'#3B3630'},'「解其宝剑，系之徐君冢树而去」'));
+  sv.appendChild(el('text',{x:380,y:360,'text-anchor':'middle','font-size':10,fill:'#7C6D5C'},'无 WebGL，退为侧视白描'));
+  stage.appendChild(sv); btnA.style.display='none'; read.textContent='白描：首、茎、格、身、锋';
+}
+
+if(renderer){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,1.05));
+  const dl=new THREE.DirectionalLight(0xffffff,0.6); dl.position.set(2,8,9); scene.add(dl);
+  const bronze=new THREE.MeshStandardMaterial({color:0xA8843C,metalness:.6,roughness:.38});
+  const group=new THREE.Group(); scene.add(group);
+  const add=(m,l)=>{m.userData.label=l;group.add(m);return m;};
+
+  // 剑身：横置于 X 轴，断面薄
+  const blade=new THREE.Mesh(new THREE.BoxGeometry(4.2,0.16,0.5),bronze); blade.position.set(0.7,0,0); add(blade,'剑身');
+  const tip=new THREE.Mesh(new THREE.ConeGeometry(0.35,0.9,4),bronze);
+  tip.rotation.z=-Math.PI/2; tip.rotation.x=Math.PI/4; tip.position.set(3.2,0,0); add(tip,'锋');
+  const ge=new THREE.Mesh(new THREE.BoxGeometry(0.22,0.22,1.05),bronze); ge.position.set(-1.55,0,0); add(ge,'格');
+  const jing=new THREE.Mesh(new THREE.BoxGeometry(0.9,0.18,0.3),bronze); jing.position.set(-2.1,0,0); add(jing,'茎');
+  const shou=new THREE.Mesh(new THREE.CylinderGeometry(0.26,0.26,0.14,24),bronze);
+  shou.rotation.z=Math.PI/2; shou.position.set(-2.62,0,0); add(shou,'剑首');
+  // 案（承剑之木）
+  const table=new THREE.Mesh(new THREE.BoxGeometry(9,0.12,1.6),new THREE.MeshLambertMaterial({color:0x8C6A3F}));
+  table.position.set(0.4,-0.35,0); add(table,'承剑之案');
+
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);
+  controls.enableDamping=true; controls.dampingFactor=.08; controls.minDistance=4; controls.maxDistance=16;
+  camera.position.set(5,4.2,6.5); controls.target.set(0.4,0,0); controls.update();
+  btnA.onclick=()=>{camera.position.set(5,4.2,6.5);controls.target.set(0.4,0,0);controls.update();};
+
+  const ray=new THREE.Raycaster(), ndc=new THREE.Vector2();
+  renderer.domElement.addEventListener('pointerdown',e=>{
+    const r=renderer.domElement.getBoundingClientRect();
+    ndc.x=((e.clientX-r.left)/r.width)*2-1; ndc.y=-((e.clientY-r.top)/r.height)*2+1;
+    ray.setFromCamera(ndc,camera);
+    const hit=ray.intersectObjects(group.children,true)[0];
+    if(hit){let o=hit.object;while(o&&!o.userData.label)o=o.parent;
+      if(o&&o.userData.label){read.textContent=o.userData.label;read.style.color='#1B1A17';}}
+  });
+  function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+  tick();
+  addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+SX_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="map" style="height:520px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+
+SX_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 520');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='520px';svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+const DEF=document.createElementNS(NS,'defs');
+DEF.innerHTML='<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1B1A17"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#A8843C"/></marker>';
+svg.appendChild(DEF);
+const ln=(x1,y1,x2,y2,dash,left)=>{
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:dash?'#A8843C':'#1B1A17','stroke-width':dash?1.1:1.2,
+    'stroke-dasharray':dash?'5 4':null,'marker-end':left?'url(#ay)':'url(#ar)'}));
+};
+
+ln(380,100,380,134,false);
+svg.appendChild(el('text',{x:392,y:116,'font-size':9.5,fill:'#7C6D5C'},'传位'));
+ln(324,150,346,150,true,false);
+svg.appendChild(el('text',{x:304,y:150,'text-anchor':'end','font-size':9.5,fill:'#8C2E23'},'让'));
+ln(380,164,380,198,false);
+ln(348,214,316,214,true,true);
+svg.appendChild(el('text',{x:308,y:204,'text-anchor':'end','font-size':9,fill:'#8C6A3F'},'别封'));
+svg.appendChild(el('path',{d:'M 380 228 L 380 262',fill:'none',stroke:'#1B1A17','stroke-width':1,'stroke-dasharray':'3 4','marker-end':'url(#ar)'}));
+svg.appendChild(el('text',{x:394,y:250,'font-size':9.5,fill:'#7C6D5C'},'十二世　句卑、去齐以下略'));
+ln(380,306,380,330,false);
+ln(290,330,560,330,false);
+svg.appendChild(el('text',{x:380,y:320,'text-anchor':'middle','font-size':9,fill:'#7C6D5C'},'寿梦四子　兄终弟及，欲传以次'));
+[290,380,470,560].forEach(x=>{ln(x,330,x,340,false);});
+ln(290,370,340,410,false);
+svg.appendChild(el('text',{x:300,y:404,'font-size':8.6,fill:'#7C6D5C'},'诸樊之子'));
+ln(470,370,470,410,false);
+svg.appendChild(el('text',{x:482,y:396,'font-size':8.6,fill:'#7C6D5C'},'余眛之子'));
+ln(560,370,502,412,true,false);
+svg.appendChild(el('text',{x:568,y:404,'font-size':9,fill:'#8C2E23'},'让'));
+ln(350,438,350,478,false);
+
+DATA.forEach((d,i)=>{
+  const w=(d.k.length>2)?80:62;
+  const g=el('rect',{x:d.x-w/2,y:d.y-14,width:w,height:28,rx:2,fill:'#F7F4EE',stroke:'#1B1A17','stroke-width':1.1});
+  g.setAttribute('data-i',i); g.style.cursor='pointer'; svg.appendChild(g);
+  const t=el('text',{x:d.x,y:d.y+4,'text-anchor':'middle','font-size':11,fill:'#1B1A17'},d.k);
+  t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+});
+
+svg.appendChild(el('text',{x:80,y:518,'font-size':9.5,fill:'#7C6D5C'},'实线传位　虚线让国·别封　点一君见原文'));
+document.getElementById('map').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){const d=DATA[i];panel.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">《吴太伯世家》：「'+d.say+'」</span>';}
+svg.addEventListener('click',e=>{const i=e.target.getAttribute && e.target.getAttribute('data-i');if(i!==null&&i!==undefined)show(+i);});
+show(1);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1167,6 +1339,8 @@ FIGS = {
     "sh029-b-kou": sh029_kou,
     "sh030-a-qianfa": sh030_qianfa,
     "sh030-b-pingzhun": sh030_pingzhun,
+    "sh031-a-jian": sh031_jian,
+    "sh031-b-shixi": sh031_shixi,
 }
 
 
