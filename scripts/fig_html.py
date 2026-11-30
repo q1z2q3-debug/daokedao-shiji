@@ -3270,6 +3270,147 @@ def sh044_qiefu():
                 height=620, tip="三格：围邯郸、矫符夺军、河外破秦；符可矫，义不可矫")
 
 
+CW_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="cw" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　卜卦</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M84 160 L196 160 M84 148 L196 148 M84 136 L196 136"/>
+      <path d="M84 124 L132 124 M160 124 L196 124"/>
+      <path d="M84 112 L196 112 M84 100 L196 100"/>
+      <ellipse cx="96" cy="238" rx="34" ry="20"/>
+      <path d="M68 238 L124 238 M96 220 L96 256 M84 224 L108 252 M108 224 L84 252"/>
+      <circle cx="192" cy="208" r="7"/><path d="M192 200 L192 194"/>
+      <path d="M182 218 L202 218 L198 264 L186 264 Z"/>
+      <path d="M182 226 L166 236 M202 226 L218 240"/>
+      <rect x="206" y="238" width="26" height="34"/>
+      <path d="M212 238 L212 272 M220 238 L220 272 M228 238 L228 272"/>
+    </g>
+    <circle cx="146" cy="124" r="3.2" fill="#8C2E23" stroke="none"/>
+    <text x="146" y="178" text-anchor="middle" font-size="8.5" fill="#7C6D5C">觀之否</text>
+    <text x="192" y="288" text-anchor="middle" font-size="9" fill="#7C6D5C">周太史</text>
+    <text x="96" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">龜</text>
+    <text x="140" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">觀國之光，利用賓于王</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　奔齊</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M284 286 L284 212 L294 212 L294 200 L304 200 L304 212 L314 212 L314 200 L324 200 L324 212 L334 212 L334 286"/>
+      <path d="M298 286 L298 250 Q309 240 320 250 L320 286"/>
+      <circle cx="396" cy="212" r="7"/><path d="M396 204 L396 198"/>
+      <path d="M386 222 L406 222 L402 272 L390 272 Z"/>
+      <path d="M386 230 L372 246 M406 230 L420 246"/>
+      <path d="M348 252 L424 252" stroke-dasharray="7 7"/>
+      <path d="M418 246 L430 252 L418 258"/>
+      <path d="M446 286 L446 222 M486 286 L486 222"/>
+      <path d="M438 222 L494 222"/>
+    </g>
+    <text x="309" y="302" text-anchor="middle" font-size="9" fill="#7C6D5C">陳</text>
+    <text x="396" y="290" text-anchor="middle" font-size="9" fill="#7C6D5C">完</text>
+    <text x="466" y="302" text-anchor="middle" font-size="9" fill="#7C6D5C">齊</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">恐禍及己，完故奔齊</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　鳳皇</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <ellipse cx="572" cy="238" rx="26" ry="14"/>
+      <path d="M548 238 L596 238 M572 224 L572 252 M558 228 L586 248 M586 228 L558 248"/>
+      <circle cx="664" cy="212" r="7"/><path d="M664 205 L664 199 M671 209 L676 206"/>
+      <path d="M664 219 L664 244 L680 262 M664 226 L690 244"/>
+      <path d="M636 228 Q648 210 664 214 Q678 217 675 230 Q667 242 648 240 Q635 237 636 228"/>
+      <path d="M677 210 L688 213 L677 217"/>
+      <path d="M640 224 Q652 216 664 222 M640 231 Q654 235 670 230"/>
+      <path d="M650 240 Q672 260 708 268 M648 238 Q668 264 702 282 M653 236 Q654 260 682 274"/>
+      <path d="M656 241 L653 254 M665 240 L667 253"/>
+    </g>
+    <text x="572" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">懿仲</text>
+    <text x="700" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">鳳</text>
+    <text x="616" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">五世其昌，八世莫之與京</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《田敬仲完世家》本文；两次卜筮，一次出奔</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+CW_JS = r"""
+const svg=document.getElementById("cw"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(1);
+"""
+
+QW_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="qw" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　濟西</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M58 286 L58 208 L68 208 L68 196 L78 196 L78 208 L88 208 L88 196 L98 196 L98 208 L108 208 L108 286"/>
+      <path d="M74 286 L74 252 Q83 244 92 252 L92 286"/>
+      <path d="M64 226 L84 212 M78 232 L96 220"/>
+      <path d="M122 286 L122 204 M122 204 L140 212 L122 220"/>
+      <path d="M148 286 L148 210 M148 210 L166 218 L148 226"/>
+      <path d="M174 286 L174 204 M174 204 L192 212 L174 220"/>
+      <path d="M200 286 L200 210 M200 210 L218 218 L200 226"/>
+      <path d="M52 286 L224 286"/>
+    </g>
+    <text x="83" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">臨菑</text>
+    <text x="170" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">五國之師</text>
+    <text x="140" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">敗我濟西，樂毅入臨淄</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　愛粟</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M282 286 L282 214 L292 214 L292 202 L302 202 L302 214 L312 214 L312 202 L322 202 L322 214 L332 214 L332 286"/>
+      <path d="M296 286 L296 252 Q304 244 312 252 L312 286"/>
+      <path d="M356 286 L356 210 M356 210 L374 218 L356 226"/>
+      <path d="M390 240 L390 286 M390 240 L408 248 L390 256"/>
+      <path d="M420 286 L420 244 L470 244 L470 286"/>
+      <path d="M420 244 L445 226 L470 244"/>
+      <path d="M428 258 Q432 268 436 258 M444 258 Q448 268 452 258 M458 256 Q462 266 466 256"/>
+      <path d="M352 286 L488 286"/>
+    </g>
+    <text x="298" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">趙</text>
+    <text x="374" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">秦</text>
+    <text x="445" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">齊粟</text>
+    <text x="386" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">脣亡則齒寒，齊王弗聽</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　松柏</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="540" cy="216" r="7"/><path d="M540 209 L540 203"/>
+      <path d="M530 226 L550 226 L546 278 L534 278 Z"/>
+      <path d="M566 286 L584 210" stroke-width="1.2"/>
+      <path d="M584 210 L584 226 L604 244 L584 252"/>
+      <path d="M566 286 L566 292 M566 286 L578 292"
+      <path d="M642 286 L642 240 M630 256 L642 246 L654 256 M628 274 L642 262 L656 274"/>
+      <path d="M706 286 L706 238 M692 254 L706 244 L720 254 M690 274 L706 262 L722 274"/>
+      <path d="M636 286 L726 286"/>
+    </g>
+    <text x="548" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">王建</text>
+    <text x="594" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">降旗</text>
+    <text x="680" y="302" text-anchor="middle" font-size="8.5" fill="#7C6D5C">松柏</text>
+    <text x="620" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">不戰以兵降秦，遷之共</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《田敬仲完世家》本文；济西一败，齐不复振</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+QW_JS = CW_JS.replace('"cw"', '"qw"').replace("show(1);", "show(0);")
+
+
 def sh045_hanjue():
     return page("韩厥存孤", "世家十五　韓世家　鞍之戰　稱趙成季之功　復趙氏田邑", HJ_HTML,
                 "const DATA=" + json.dumps([
@@ -3287,6 +3428,25 @@ def sh045_shangdang():
                     {"k":"三　长平","say":"桓惠王十四年，秦拔赵上党，杀马服子卒四十余万于长平。韩嫁祸于赵，赵以四十万人受之；而韩亦不免，二十九年秦拔我十三城，王安九年秦虏王安，韩亡。"},
                 ], ensure_ascii=False) + ";\n" + SD_JS,
                 height=620, tip="三格：道绝、献地、长平；嫁祸者亦不免于祸")
+
+
+def sh046_chenwan():
+    return page("田氏之兴", "世家十六　田敬仲完世家　觀之否　完奔齊　鳳皇于蜚", CW_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　卜卦","say":"陈完者，陈厉公他之子也。完生，周太史过陈，陈厉公使卜完，卦得观之否：「是为观国之光，利用宾于王。此其代陈有国乎？不在此而在异国乎？非此其身也，在其子孙。若在异国，必姜姓。物莫能两大，陈衰，此其昌乎？」"},
+                    {"k":"二　奔齐","say":"宣公二十一年杀其太子御寇，御寇与完相爱，恐祸及己，完故奔齐。齐桓公欲使为卿，辞曰「羁旅之臣幸得免负檐，君之惠也，不敢当高位」，桓公使为工正；敬仲之如齐，以陈字为田氏。"},
+                    {"k":"三　凤皇","say":"齐懿仲欲妻完，卜之，占曰「是谓凤皇于蜚，和鸣锵锵。有妫之后，将育于姜。五世其昌，并于正卿。八世之后，莫之与京」，卒妻完。完之奔齐，齐桓公立十四年矣。"},
+                ], ensure_ascii=False) + ";\n" + CW_JS,
+                height=620, tip="三格：卜卦、奔齐、凤皇；田氏之兴，起于两次卜筮")
+
+def sh046_qiwang():
+    return page("齐之亡", "世家十六　田敬仲完世家　濟西之敗　愛粟不救趙　不戰降秦", QW_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　济西","say":"湣王四十年，燕、秦、楚、三晋合谋，各出锐师以伐，败我济西。燕将乐毅遂入临淄，尽取齐之宝藏器；湣王出亡，走莒，楚使淖齿将兵救齐，因相齐湣王，淖齿遂杀湣王而与燕共分齐之侵地卤器。"},
+                    {"k":"二　爱粟","say":"王建六年，秦攻赵，齐楚救之。赵无食，请粟于齐，齐不听。周子曰「赵之于齐楚，捍蔽也，犹齿之有唇也，唇亡则齿寒……救赵，高义也；却秦兵，显名也」，齐王弗听。秦破赵于长平四十余万，遂围邯郸。"},
+                    {"k":"三　松柏","say":"四十四年，秦兵击齐，齐王听相后胜计，不战，以兵降秦，秦虏王建，迁之共，遂灭齐为郡。齐人歌之曰「松耶柏耶？住建共者客耶」，疾建用客之不详也。"},
+                ], ensure_ascii=False) + ";\n" + QW_JS,
+                height=620, tip="三格：济西、爱粟、松柏；得齐以德，失齐以吝")
 
 
 FIGS = {
@@ -3332,6 +3492,8 @@ FIGS = {
     "sh044-b-qiefu": sh044_qiefu,
     "sh045-a-hanjue": sh045_hanjue,
     "sh045-b-shangdang": sh045_shangdang,
+    "sh046-a-chenwan": sh046_chenwan,
+    "sh046-b-qiwang": sh046_qiwang,
 }
 
 
