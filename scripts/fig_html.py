@@ -2740,6 +2740,163 @@ show(0);
 """
 
 
+XG_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="xg" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　下宮</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M44 146 L142 112 L240 146"/>
+      <path d="M52 146 L52 288 M232 146 L232 288"/>
+      <path d="M36 288 L248 288"/>
+      <path d="M96 288 L96 196 L142 178 L188 196 L188 288"/>
+      <path d="M142 196 L142 288"/>
+      <path d="M96 240 L188 240"/>
+      <path d="M62 300 L62 196 L78 196 L78 300" stroke-width="1"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M148 298 L204 298 M148 302 L204 302"/>
+      <path d="M148 298 L138 300 L148 302"/>
+      <path d="M206 302 L206 292 M214 292 L214 312 M210 292 L210 312"/>
+    </g>
+    <text x="142" y="306" text-anchor="middle" font-size="8.5" fill="#7C6D5C">下宮</text>
+    <text x="142" y="326" text-anchor="middle" font-size="9" fill="#7C6D5C">屠岸賈不請而攻趙氏，滅其族</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　藏孤</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 292 Q306 206 336 246 Q366 186 396 246 Q426 202 458 292"/>
+      <path d="M356 292 L356 236 Q380 218 404 236 L404 292"/>
+      <circle cx="330" cy="226" r="8"/><path d="M330 212 L330 204"/>
+      <path d="M318 236 L342 236 L336 288 L324 288 Z"/>
+      <path d="M318 244 L308 268 M342 244 L352 268"/>
+      <path d="M346 258 Q360 250 374 258 Q374 276 360 276 Q346 276 346 258 Z" stroke="#8C2E23"/>
+      <path d="M360 250 L360 244" stroke="#8C2E23"/>
+      <circle cx="424" cy="226" r="8"/><path d="M424 212 L424 204"/>
+      <path d="M412 236 L436 236 L430 288 L418 288 Z"/>
+      <path d="M412 244 L402 268 M436 244 L446 268"/>
+    </g>
+    <text x="330" y="302" text-anchor="middle" font-size="9" fill="#7C6D5C">公孫杵臼</text>
+    <text x="424" y="302" text-anchor="middle" font-size="9" fill="#7C6D5C">程嬰</text>
+    <text x="390" y="256" font-size="8" fill="#8C2E23">孤</text>
+    <text x="380" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">死易，立孤難耳</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　復立</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M516 152 L618 120 L720 152"/>
+      <path d="M524 152 L524 288 M712 152 L712 288"/>
+      <path d="M508 288 L728 288"/>
+      <circle cx="588" cy="204" r="8"/><path d="M588 190 L588 182"/>
+      <path d="M576 214 L600 214 L594 276 L582 276 Z"/>
+      <path d="M576 222 L566 250 M600 222 L610 250"/>
+      <path d="M648 208 L674 208 L674 232 L648 232 Z"/>
+      <path d="M654 232 L654 262 M668 232 L668 262"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <circle cx="660" cy="190" r="8"/>
+      <path d="M648 200 L672 200 L666 262 L654 262 Z"/>
+      <path d="M648 208 L640 232 M672 208 L680 232"/>
+      <path d="M676 234 L676 292"/>
+      <path d="M668 234 L684 234 M672 226 L672 234 M680 226 L680 234"/>
+    </g>
+    <text x="588" y="298" text-anchor="middle" font-size="9" fill="#7C6D5C">趙武</text>
+    <text x="660" y="298" text-anchor="middle" font-size="9" fill="#8C2E23">程嬰</text>
+    <text x="618" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">我將下報趙宣孟與公孫杵臼</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《赵世家》本文；下宫一难，程婴杵臼以两命换一孤</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+XG_JS = HQ_JS.replace('document.getElementById("panels")','document.getElementById("xg")').replace('show(2);','show(0);')
+
+HF_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="hf" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　大朝信宮</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M44 150 L142 116 L240 150"/>
+      <path d="M56 150 L56 286 M228 150 L228 286"/>
+      <path d="M40 286 L244 286"/>
+      <circle cx="118" cy="198" r="8"/><path d="M118 184 L118 176"/>
+      <path d="M106 208 L130 208 L124 268 L112 268 Z"/>
+      <path d="M106 216 L96 244 M130 216 L140 244"/>
+      <circle cx="198" cy="206" r="8"/><path d="M198 192 L198 184"/>
+      <path d="M186 216 L210 216 L204 268 L192 268 Z"/>
+      <path d="M186 224 L176 250 M210 224 L220 250"/>
+      <path d="M138 214 L152 214 L152 242 L138 242 Z"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M60 206 L60 244 L74 244 L74 206 Z"/>
+      <path d="M64 210 L70 210 M64 218 L70 218 M64 226 L70 226"/>
+    </g>
+    <text x="118" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">武靈王</text>
+    <text x="198" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">肥義</text>
+    <text x="142" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">今吾將胡服騎射以教百姓</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　公子成家</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 154 L380 122 L484 154"/>
+      <path d="M288 154 L288 286 M472 154 L472 286"/>
+      <path d="M272 286 L488 286"/>
+      <circle cx="332" cy="204" r="8"/><path d="M332 190 L332 182"/>
+      <path d="M320 214 L344 214 L338 274 L326 274 Z"/>
+      <path d="M320 222 L310 248 M344 222 L354 248"/>
+      <circle cx="430" cy="208" r="8"/><path d="M430 194 L430 186"/>
+      <path d="M418 218 L442 218 L436 274 L424 274 Z"/>
+      <path d="M418 226 L408 250 M442 226 L452 250"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M374 196 L374 246"/>
+      <path d="M360 196 L388 196 L388 214 L360 214 Z"/>
+      <path d="M366 214 L366 240 M382 214 L382 240"/>
+      <path d="M372 246 L366 254 M376 246 L382 254"/>
+    </g>
+    <text x="332" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">武靈王</text>
+    <text x="430" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">公子成</text>
+    <text x="374" y="188" text-anchor="middle" font-size="8" fill="#8C2E23">胡服</text>
+    <text x="380" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">服者所以便用，禮者所以便事</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　沙丘</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M516 286 L516 150 L720 150 L720 286"/>
+      <path d="M516 178 L720 178"/>
+      <path d="M546 178 L546 200 M576 178 L576 200 M606 178 L606 200 M636 178 L636 200 M666 178 L666 200 M696 178 L696 200"/>
+      <path d="M600 214 Q620 202 640 214 Q640 234 620 234 Q600 234 600 214 Z"/>
+      <path d="M612 206 L612 198 M628 206 L628 198"/>
+      <circle cx="660" cy="236" r="8"/><path d="M660 222 L660 214"/>
+      <path d="M648 246 L672 246 L666 288 L654 288 Z"/>
+      <path d="M648 254 L620 232 M672 254 L684 244"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <circle cx="614" cy="220" r="2"/><circle cx="626" cy="220" r="2"/>
+    </g>
+    <text x="620" y="196" text-anchor="middle" font-size="8" fill="#7C6D5C">爵鷇</text>
+    <text x="660" y="304" text-anchor="middle" font-size="9" fill="#8C2E23">主父</text>
+    <text x="618" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">探爵鷇而食之，三月餘而餓死</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《赵世家》本文；一变服，一变礼，一变父子</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+HF_JS = XG_JS.replace('"xg"','"hf"').replace('show(0);','show(1);')
+
+
 def sh042_huangquan():
     return page("黄泉见母", "世家十二　鄭世家　遷母城潁　潁考叔獻食　穿地及泉", HQ_HTML,
                 "const DATA=" + json.dumps([
@@ -2797,6 +2954,25 @@ def sh040_sanding():
 
 
 
+def sh043_xiaogong():
+    return page("下宫之难", "世家十三　趙世家　屠岸賈誅趙氏　杵臼程嬰藏孤　趙武復立", XG_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　下宫","say":"晉景公三年，大夫屠岸賈欲誅趙氏，遍告諸將曰：盾雖不知，猶為賊首，以臣弒君，子孫在朝，何以懲罪？韓厥諫不聽，告趙朔趣亡。朔曰：子必不絕趙祀，朔死不恨。賈不請而擅與諸將攻趙氏於下宮，殺趙朔、趙同、趙括、趙嬰齊，皆滅其族。"},
+                    {"k":"二　藏孤","say":"趙朔妻有遺腹，走公宮匿，生男。屠岸賈索於宮中，夫人置兒袴中，祝曰：趙宗滅乎，若號；即不滅，若無聲。及索，兒竟無聲。程嬰謂杵臼曰：立孤與死孰難？杵臼曰：死易，立孤難耳。乃取他人嬰兒負之，匿山中；程嬰謬告諸將，攻杵臼，殺之與孤兒，而真孤反在。"},
+                    {"k":"三　復立","say":"居十五年，景公疾，卜曰大業之後不遂者為祟。韓厥具以實告，景公乃與韓厥謀立趙孤，名曰武。諸將反與程嬰、趙武攻屠岸賈，滅其族。及趙武冠，程嬰辭曰：我將下報趙宣孟與公孫杵臼。遂自殺。趙武服齊衰三年，世世祠之。"},
+                ], ensure_ascii=False) + ";\n" + XG_JS,
+                height=620, tip="三格：下宫、藏孤、复立；两命换一孤，一孤续一宗")
+
+def sh043_hufu():
+    return page("胡服骑射", "世家十三　趙世家　大朝信宮　公子成家　沙丘宮", HF_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　大朝信宫","say":"十九年春正月，大朝信宫，召肥义与议天下，五日而毕。王曰：吾欲胡服。群臣皆不欲。肥义曰：疑事无功，疑行无名。王曰：虽驱世以笑我，胡地中山吾必有之。于是遂胡服矣。"},
+                    {"k":"二　公子成家","say":"王使王绁告公子成，成称疾不从，曰：中国者，聪明徇智之所居，诗书礼乐之所用，今王舍此而袭远方之服，臣愿王图之。王自往请之，曰：服者，所以便用也；礼者，所以便事也。乡异而用变，事异而礼易。成再拜曰：臣敢不听命。乃赐胡服，明日服而朝。"},
+                    {"k":"三　沙丘","say":"二十七年，传国于王子何，自号主父。封长子章为代安阳君，章心不服。主父及王游沙丘，异宫，章与田不礼作乱，诈以主父令召王；肥义先入，被杀。公子成、李兑起兵杀章，因围主父宫，令宫中后出者夷。主父欲出不得，又不得食，探爵鷇而食之，三月余而饿死沙丘宫。"},
+                ], ensure_ascii=False) + ";\n" + HF_JS,
+                height=620, tip="三格：议服、辩服、饿死；一变服而强，一变礼而乱")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -2834,6 +3010,8 @@ FIGS = {
     "sh041-b-sizhiren": sh041_sizhiren,
     "sh042-a-huangquan": sh042_huangquan,
     "sh042-b-zichan": sh042_zichan,
+    "sh043-a-xiaogong": sh043_xiaogong,
+    "sh043-b-hufu": sh043_hufu,
 }
 
 
