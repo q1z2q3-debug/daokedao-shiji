@@ -383,6 +383,45 @@ def xiang_wei():
 
 FIGS["sh022-a-xiang-wei"] = xiang_wei
 
+def li_zhi_qi():
+    old = F.BANNER
+    F.BANNER = "八　书"
+    s = head("欲与饰", "书一　礼书　缘人情而制礼　依人性而作仪", "二十三")
+    F.BANNER = old
+    left = ["人体安驾乘", "目好五色", "耳乐钟磬", "口甘五味", "情好珍善"]
+    mid = ["金舆错衡", "黼黻文章", "调谐八音", "庶羞酸咸", "琢磨圭璧"]
+    right = ["大路越席", "皮弁布裳", "朱弦洞越", "大羹玄酒"]
+    y0, h, gap = 176, 26, 12
+    s.append(t(150, 160, "人之所欲", 8.4, INK, "middle", "bold"))
+    s.append(t(310, 160, "为之饰", 8.4, INK, "middle", "bold"))
+    s.append(t(500, 160, "俭以救其弊", 8.4, RED, "middle", "bold"))
+    for i, a in enumerate(left):
+        y = y0 + i * (h + gap)
+        s.append('<rect x="90" y="%d" width="120" height="%d" fill="none" stroke="%s" stroke-width="0.6"/>' % (y, h, INK))
+        s.append(t(150, y + 17, a, 7.6, INK, "middle"))
+        s.append(line(210, y + h / 2, 246, y + h / 2, 0.4, LIGHT))
+    for i, b in enumerate(mid):
+        y = y0 + i * (h + gap)
+        s.append('<rect x="246" y="%d" width="128" height="%d" fill="none" stroke="%s" stroke-width="0.6"/>' % (y, h, INK))
+        s.append(t(310, y + 17, b, 7.6, INK, "middle"))
+    for i, c in enumerate(right):
+        y = y0 + 6 + i * (h + 22)
+        s.append('<rect x="424" y="%d" width="166" height="%d" fill="none" stroke="%s" stroke-width="0.7"/>' % (y, h, RED))
+        s.append(t(507, y + 17, c, 7.8, RED, "middle", "bold"))
+    s.append(line(412, y0 + 2, 412, y0 + 6 + 3 * (h + 22) + h - 2, 0.5, GOLD))
+    s.append(t(310, 372, "饰以表其能，俭以救其弊", 7.6, DARK, "middle"))
+    s.append(t(380, 392, "上下有别，而奢不逾节", 7.4, DARK, "middle"))
+    s.append(line(60, 408, 700, 408, 0.3, GOLD))
+    s.append(t(380, 432, "事有宜适，物有节文", 9.0, INK, "middle"))
+    s.append(t(380, 456, "礼者养也——养人之欲，给人之求", 9.4, RED, "middle", "bold", 0.4))
+    s.append(t(380, 480, "欲不穷于物，物不屈于欲，二者相待而长", 7.6, DARK, "middle"))
+    s.append(t(380, 508, "图 · 欲与饰", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh023-a-yu-shi"] = li_zhi_qi
+
+
 
 
 
