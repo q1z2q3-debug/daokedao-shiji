@@ -4003,6 +4003,190 @@ def sh049_yixian():
                 height=620, tip="三格：宦者一笔、臧儿一卜、武帝一图；三朝之柄，系于一线")
 
 
+FT_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="ft" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　櫟釜</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M46 286 L240 286" stroke-width="0.8"/>
+      <path d="M64 250 L64 286 M96 250 L96 286 M128 250 L128 286" stroke-width="0.7"/>
+      <path d="M58 250 L134 250" stroke-width="1"/>
+      <path d="M70 246 Q96 226 122 246" stroke-width="1.1"/>
+      <path d="M76 246 L80 232 M92 246 L92 228 M108 246 L104 232" stroke-width="0.5"/>
+      <path d="M70 246 L70 238 M122 246 L122 238" stroke-width="0.7"/>
+      <text x="96" y="272" font-size="8" fill="#7C6D5C" text-anchor="middle">釜</text>
+      <circle cx="164" cy="200" r="8"/><path d="M164 192 L164 186"/>
+      <path d="M154 210 L174 210 L170 256 L158 256 Z"/>
+      <path d="M154 220 L140 232 M174 220 L184 234"/>
+      <path d="M140 232 L132 236" stroke-width="0.9"/>
+      <text x="164" y="274" font-size="8" fill="#7C6D5C" text-anchor="middle">嫂</text>
+      <circle cx="216" cy="196" r="6"/><path d="M216 190 L216 186"/>
+      <path d="M208 204 L224 204 L221 240 L211 240 Z" stroke-width="0.9"/>
+      <path d="M208 210 L198 224 M224 210 L232 222" stroke-width="0.8"/>
+      <text x="216" y="256" font-size="8" fill="#7C6D5C" text-anchor="middle">客</text>
+    </g>
+    <text x="136" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">嫂詳為羹盡，櫟釜</text>
+    <text x="136" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">賓客以故去</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　視釜</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M280 286 L480 286" stroke-width="0.8"/>
+      <path d="M304 230 L304 286 M336 230 L336 286 M368 230 L368 286" stroke-width="0.7"/>
+      <path d="M298 230 L374 230" stroke-width="1"/>
+      <path d="M310 226 Q336 200 362 226" stroke-width="1.2"/>
+      <path d="M316 224 Q336 208 356 224" stroke-width="0.9"/>
+      <path d="M316 222 L316 214 M356 222 L356 214" stroke-width="0.7"/>
+      <path d="M314 216 Q336 210 358 216" stroke-width="0.8"/>
+      <path d="M398 214 Q412 204 426 214 Q440 224 452 214" stroke-width="0.6"/>
+      <circle cx="414" cy="186" r="8"/><path d="M414 178 L414 172"/>
+      <path d="M404 196 L424 196 L420 240 L408 240 Z"/>
+      <path d="M404 206 L396 220 M424 206 L434 220"/>
+      <text x="414" y="262" font-size="8" fill="#7C6D5C" text-anchor="middle">高祖</text>
+      <text x="336" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">釜中有羹</text>
+    </g>
+    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">已而視釜中尚有羹</text>
+    <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">高祖由此怨其嫂</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　羹頡</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M520 286 L724 286" stroke-width="0.8"/>
+      <path d="M552 236 L592 236 L592 266 L552 266 Z" stroke-width="1.1"/>
+      <path d="M558 234 Q572 220 586 234" stroke-width="0.9"/>
+      <path d="M562 232 L562 226 M582 232 L582 226" stroke-width="0.6"/>
+      <text x="572" y="258" font-size="9" fill="#8C2E23" text-anchor="middle">羹頡</text>
+      <text x="572" y="282" font-size="8" fill="#7C6D5C" text-anchor="middle">印</text>
+      <circle cx="668" cy="204" r="8"/><path d="M668 196 L668 190"/>
+      <path d="M658 214 L678 214 L674 258 L662 258 Z"/>
+      <path d="M658 224 L646 236 M678 224 L690 236"/>
+      <path d="M646 232 L598 240" stroke-width="0.9"/>
+      <text x="672" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">信</text>
+    </g>
+    <text x="614" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">封其子信為羹頡侯</text>
+    <text x="614" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">為其母不長者耳</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+FT_JS = r"""
+const svg=document.getElementById("ft"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+JN_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="jn" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　楚諫</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M46 286 L240 286" stroke-width="0.8"/>
+      <path d="M52 268 L232 268 M64 268 L64 286 M220 268 L220 286" stroke-width="0.7"/>
+      <path d="M64 268 L64 246 M220 268 L220 246 M64 246 L220 246" stroke-width="0.9"/>
+      <circle cx="140" cy="222" r="8"/><path d="M140 214 L140 208"/>
+      <path d="M130 232 L150 232 L146 264 L134 264 Z"/>
+      <path d="M130 238 L152 244" stroke-width="0.8"/>
+      <text x="140" y="240" font-size="0" fill="#7C6D5C" text-anchor="middle">王</text>
+      <circle cx="88" cy="210" r="7"/><path d="M88 203 L88 198"/>
+      <path d="M78 220 L98 220 L94 258 L82 258 Z"/>
+      <path d="M98 226 L112 214"/>
+      <text x="88" y="274" font-size="8" fill="#7C6D5C" text-anchor="middle">張尚</text>
+      <circle cx="192" cy="210" r="7"/><path d="M192 203 L192 198"/>
+      <path d="M182 220 L202 220 L198 258 L186 258 Z"/>
+      <path d="M182 226 L168 214"/>
+      <text x="192" y="274" font-size="8" fill="#7C6D5C" text-anchor="middle">趙夷吾</text>
+      <text x="140" y="286" font-size="8" fill="#7C6D5C" text-anchor="middle">楚王戊</text>
+    </g>
+    <text x="136" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">其相張尚、太傅趙夷吾諫</text>
+    <text x="136" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">不聽，戊則殺尚、夷吾</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　趙諫</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M280 286 L480 286" stroke-width="0.8"/>
+      <circle cx="330" cy="210" r="8"/><path d="M330 202 L330 196"/>
+      <path d="M320 220 L340 220 L336 262 L324 262 Z"/>
+      <path d="M340 226 L356 216"/>
+      <text x="330" y="278" font-size="8" fill="#7C6D5C" text-anchor="middle">趙王遂</text>
+      <circle cx="392" cy="212" r="7"/>
+      <path d="M382 222 L402 222 L398 260 L386 260 Z"/>
+      <path d="M382 228 L370 216"/>
+      <text x="392" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">建德</text>
+      <circle cx="446" cy="212" r="7"/>
+      <path d="M436 222 L456 222 L452 260 L440 260 Z"/>
+      <path d="M436 228 L426 216"/>
+      <text x="446" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">王悍</text>
+      <path d="M400 190 Q412 170 424 190 M414 190 Q426 172 438 190" stroke-width="0.9"/>
+      <path d="M408 186 L404 178 M430 186 L434 178" stroke-width="0.6"/>
+      <text x="420" y="162" font-size="8" fill="#7C6D5C" text-anchor="middle">燒殺</text>
+      <path d="M296 246 L316 238 M296 254 L316 246" stroke-width="0.6"/>
+    </g>
+    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">其相建德、內史王悍諫</text>
+    <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">遂燒殺建德、王悍</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　灌城</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M520 286 L724 286" stroke-width="0.8"/>
+      <path d="M536 286 L536 216 L552 216 L552 200 L604 200 L604 216 L620 216 L620 286" stroke-width="1"/>
+      <path d="M544 226 L544 278 M556 226 L556 278 M580 226 L580 278 M592 226 L592 278 M600 226 L600 278" stroke-width="0.6"/>
+      <path d="M620 286 L620 250 L640 250 L640 286" stroke-width="0.8"/>
+      <path d="M528 292 Q560 280 596 292 Q628 304 656 290 Q684 278 712 292" stroke-width="0.9"/>
+      <path d="M528 300 Q562 288 598 300 Q630 312 660 298 Q688 286 714 300" stroke-width="0.6"/>
+      <text x="596" y="188" font-size="8" fill="#7C6D5C" text-anchor="middle">邯鄲</text>
+      <path d="M672 216 L686 208 M672 224 L688 230" stroke-width="0.6"/>
+      <circle cx="702" cy="196" r="7"/>
+      <path d="M694 204 L710 204 L707 236 L697 236 Z" stroke-width="0.8"/>
+      <text x="702" y="252" font-size="8" fill="#7C6D5C" text-anchor="middle">欒布</text>
+    </g>
+    <text x="618" y="316" text-anchor="middle" font-size="9" fill="#8C2E23">欒布引水灌趙城</text>
+    <text x="618" y="334" text-anchor="middle" font-size="9" fill="#8C2E23">趙城壞，趙王遂自殺</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+JN_JS = r"""
+const svg=document.getElementById("jn"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh050_geng():
+    return page("一釜之怨", "世家二十　楚元王世家　櫟釜　尚有羹　羹頡侯", FT_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　栎釜","say":"高祖兄弟四人，长兄伯，伯蚤卒。始高祖微时，尝辟事，时时与宾客过巨嫂食。嫂厌叔，叔与客来，嫂详为羹尽，栎釜，宾客以故去。"},
+                    {"k":"二　视釜","say":"已而视釜中尚有羹，高祖由此怨其嫂。及高祖为帝，封昆弟，而伯子独不得封。太上皇以为言，高祖曰「某非忘封之也，为其母不长者耳」。于是乃封其子信为羹颉侯。"},
+                    {"k":"三　羹颉","say":"「羹颉」之名，后世注家或解为「戛羹」（以勺刮釜之声），或以为地名，其义不专。而一封之由，出于一釜之怨，此《史记》记高祖性情之处。"},
+                ], ensure_ascii=False) + ";\n" + FT_JS,
+                height=620, tip="三格：栎釜逐客、视釜尚羹、封羹颉侯；一釜之怨，记了一辈子")
+
+def sh050_jian():
+    return page("谏而不听", "世家二十　楚元王世家　張尚趙夷吾　建德王悍　引水灌趙城", JN_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　楚谏","say":"王戊立二十年，冬，坐为薄太后服私奸，削东海郡。春，戊与吴王合谋反，其相张尚、太傅赵夷吾谏，不听。戊则杀尚、夷吾，起兵与吴西攻梁，破棘壁。至昌邑南，与汉将周亚夫战。汉绝吴楚粮道，士卒饥，吴王走，楚王戊自杀，军遂降汉。"},
+                    {"k":"二　赵谏","say":"遂既王赵二十六年，孝景帝时坐晁错以适削赵王常山之郡。吴楚反，赵王遂与合谋起兵。其相建德、内史王悍谏，不听。遂烧杀建德、王悍，发兵屯其西界，欲待吴与俱西。北使匈奴，与连和攻汉。"},
+                    {"k":"三　灌城","say":"汉使曲周侯郦寄击之。赵王遂还，城守邯郸，相距七月。吴楚败于梁，不能西。匈奴闻之，亦止，不肯入汉边。栾布自破齐还，乃并兵引水灌赵城。赵城坏，赵王自杀，邯郸遂降。赵幽王绝后。"},
+                ], ensure_ascii=False) + ";\n" + JN_JS,
+                height=620, tip="三格：楚杀二谏臣、赵烧二谏臣、引水灌城；两王皆自杀")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -4054,6 +4238,8 @@ FIGS = {
     "sh048-b-zhangchu": sh048_zhangchu,
     "sh049-a-xufu": sh049_xufu,
     "sh049-b-yixian": sh049_yixian,
+    "sh050-a-geng": sh050_geng,
+    "sh050-b-jian": sh050_jian,
 }
 
 
