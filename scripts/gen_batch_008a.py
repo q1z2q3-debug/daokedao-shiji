@@ -126,6 +126,52 @@ def nianbiao():
 
 FIGS["sh014-a-nian-biao"] = nianbiao
 
+def liuguo():
+    s = head("六国年表·国祚", "表三　前476—前207　二百七十年　周经既断，秦与六国并列", "十五")
+    ys, ye = 178, 438
+    def yy(year):  # 公元前年份 -> y
+        return ye - (year - 207) / (476 - 207) * (ye - ys)
+    states = [("周", 256, 12), ("秦", 207, 2), ("魏", 225, 4), ("韩", 230, 2),
+              ("赵", 228, 3), ("楚", 223, 5), ("燕", 222, 4), ("齐", 221, 2)]
+    x0, gap, bw = 96, 74, 26
+    for i, (nm, endy, cut) in enumerate(states):
+        x = x0 + i * gap
+        ytop, yend = ys, yy(endy)
+        col = RED if nm == "秦" else INK
+        s.append(line(x, ytop, x, yend, 0.62 if nm in ("秦", "周") else 0.48, col))
+        s.append(line(x + bw, ytop, x + bw, yend, 0.62 if nm in ("秦", "周") else 0.48, col))
+        s.append(line(x, ytop, x + bw, ytop, 0.46, col))
+        # 断口
+        if nm == "秦":
+            s.append(line(x - 5, ye, x + bw + 5, ye, 0.66, RED))
+            s.append(t(x + bw / 2, ye + 16, "前207 秦亡", 6.4, RED, "middle"))
+        else:
+            s.append(line(x - 5, yend, x + bw + 5, yend, 0.5, RED if nm == "周" else DARK))
+            s.append(t(x + bw / 2, yend - 6, nm, 8.4, col, "middle", "bold"))
+            s.append(t(x + bw / 2, yend + 12, "前%d" % endy, 6.0, DARK, "middle"))
+    s.append(t(x0 - 12, ys - 12, "前476　元王元年　表起", 6.4, RED, "start"))
+    # 秦并天下标记（齐断处）
+    yq = yy(221)
+    s.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.42" stroke-dasharray="6 4"/>'
+             % (x0 - 12, yq, x0 + 7 * gap + bw + 14, yq, GOLD))
+    s.append(t(x0 + 7 * gap + bw + 18, yq - 4, "前221 秦并天下", 6.4, GOLD, "start"))
+    # 三家为诸侯
+    y3 = yy(403)
+    s.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.42" stroke-dasharray="6 4"/>'
+             % (x0 - 12, y3, x0 + 7 * gap + bw + 14, y3, GOLD))
+    s.append(t(x0 + 7 * gap + bw + 18, y3 - 4, "前403 三家为诸侯", 6.4, GOLD, "start"))
+    # 周亡
+    yz = yy(256)
+    s.append(t(x0 - 14, yz + 2, "周亡", 6.6, RED, "end"))
+    s.append(t(380, 462, "周为经，至此断；秦自西垂而东，与六国并列，终兼六国而独为一列。", 8.2, DARK, "middle"))
+    s.append(t(380, 494, "六国相继剪断，秦一柱到底——表之杀气，在长短上", 9.0, RED, "middle", "bold", 0.4))
+    s.append(t(380, 516, "图 · 国祚", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh015-a-guo-zuo"] = liuguo
+
+
 
 if __name__ == "__main__":
     main()
