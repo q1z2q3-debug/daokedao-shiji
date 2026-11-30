@@ -1,0 +1,82 @@
+<!--h:560--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>七十六年一蔀</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+svg text{font-family:inherit}</style></head>
+<body><div class="wrap"><h1>七十六年一蔀</h1><div class="subline">书四　历书　历术甲子篇　十九年一章　四章一蔀</div><hr>
+
+<div id="disc" style="height:380px"></div>
+<div id="panel" style="margin-top:2px;font-size:13px;line-height:1.9;min-height:56px"></div>
+
+<hr><div class="tip">一蔀七十六年，四章，一章十九年而七闰；点任一年，见其章次与冬至方位</div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+const W=760,H=380,CX=380,CY=190,R=138;
+const LEAP=[2,5,8,10,13,16,18];
+const DIRS=['正北','正西','正南','正东'];
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='380px';svg.style.display='block';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;}
+const rad=d=>(Math.PI/2+d*Math.PI/180);
+const pos=(i,r)=>{const a=rad(i*(360/76));return [CX+r*Math.cos(a),CY-r*Math.sin(a)];};
+
+// 四章
+for(let c=0;c<4;c++){
+  const a0=rad(c*19*360/76), a1=rad((c+1)*19*360/76);
+  const x0=CX+R*Math.cos(a0),y0=CY-R*Math.sin(a0),x1=CX+R*Math.cos(a1),y1=CY-R*Math.sin(a1);
+  svg.appendChild(el('path',{d:`M ${CX} ${CY} L ${x0} ${y0} A ${R} ${R} 0 0 0 ${x1} ${y1} Z`,
+    fill: c%2? '#EFE9DE':'#F7F4EE', stroke:'#D8D1C3','stroke-width':.8}));
+  const am=rad((c*19+9.5)*360/76);
+  svg.appendChild(el('text',{x:CX+(R*0.63)*Math.cos(am),y:CY-(R*0.63)*Math.sin(am),'text-anchor':'middle',
+    'font-size':11,fill:'#8C2E23'},`第${'一二三四'[c]}章`));
+}
+// 七十六年刻
+for(let i=0;i<76;i++){
+  const leap=LEAP.includes(i%19);
+  const [x1,y1]=pos(i,R-6),[x2,y2]=pos(i,R);
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:leap?'#8C2E23':'#B9B1A3','stroke-width':leap?1.4:.7}));
+  const [tx,ty]=pos(i,R+12);
+  if(i%5===0 && i<75) svg.appendChild(el('text',{x:tx,y:ty+3,'text-anchor':'middle','font-size':8,'fill':'#3B3630'},String(i+1)));
+}
+// 四正方位
+DIRS.forEach((d,c)=>{
+  const i=c*19;const [x,y]=pos(i,R+34);
+  svg.appendChild(el('text',{x,y:y+4,'text-anchor':'middle','font-size':11,fill:'#A8843C'},d));
+});
+// 内环
+svg.appendChild(el('circle',{cx:CX,cy:CY,r:R-14,fill:'none',stroke:'#A8843C','stroke-opacity':.35,'stroke-width':.8}));
+svg.appendChild(el('text',{x:CX,y:CY-30,'text-anchor':'middle','font-size':12,fill:'#1B1A17'},'一蔀七十六年'));
+svg.appendChild(el('text',{x:CX,y:CY-6,'text-anchor':'middle','font-size':10.5,fill:'#3B3630'},'四章　一章十九年　七闰'));
+svg.appendChild(el('text',{x:CX,y:CY+18,'text-anchor':'middle','font-size':9.5,fill:'#8C2E23'},'闰年朱刻'));
+document.getElementById('disc').appendChild(svg);
+
+const panel=document.getElementById('panel');
+const CN='一二三四';
+function show(i){
+  const c=Math.floor(i/19), j=i%19+1, leap=LEAP.includes(i%19);
+  panel.innerHTML=`<b>第 ${i+1} 年</b>　太初历第 ${c+1} 章　第 ${j} 年　`+
+    (leap?'<span style="color:#8C2E23">闰年（十三月）</span>':'常岁（十二月）')+
+    `　冬至方位 <b>${DIRS[c]}</b><br><span style="color:#3B3630">四章毕，方位一周，复归正北——此即一蔀。`+
+    `历家以蔀为推步之界：蔀首必朔旦冬至甲子夜半，然后六十年甲子可循环而不乱。</span>`;
+  [...svg.querySelectorAll('line')].forEach((l,k)=>{});
+}
+// 按角度判年：直接给每格一个不可见热区
+for(let i=0;i<76;i++){
+  const a0=rad(i*360/76), a1=rad((i+1)*360/76);
+  const x0=CX+R*Math.cos(a0),y0=CY-R*Math.sin(a0),x1=CX+R*Math.cos(a1),y1=CY-R*Math.sin(a1);
+  const hit=el('path',{d:`M ${CX} ${CY} L ${x0} ${y0} A ${R} ${R} 0 0 1 ${x1} ${y1} Z`,
+    fill:'#000', 'fill-opacity':0, cursor:'pointer'});
+  hit.dataset.i=i; svg.appendChild(hit);
+}
+svg.addEventListener('click',e=>{ if(e.target.dataset && e.target.dataset.i!==undefined) show(+e.target.dataset.i); });
+show(0);
+</script></body></html>

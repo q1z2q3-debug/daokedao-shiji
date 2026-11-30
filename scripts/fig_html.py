@@ -254,9 +254,193 @@ def sh025_bianzhong():
     return html
 
 
+
+
+# ── 三　七十六年一蔀（2D 交互） ─────────────────────────────
+def sh026_bu():
+    body = """
+<div id="disc" style="height:380px"></div>
+<div id="panel" style="margin-top:2px;font-size:13px;line-height:1.9;min-height:56px"></div>
+"""
+    script = r"""
+const NS='http://www.w3.org/2000/svg';
+const W=760,H=380,CX=380,CY=190,R=138;
+const LEAP=[2,5,8,10,13,16,18];
+const DIRS=['正北','正西','正南','正东'];
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='380px';svg.style.display='block';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;}
+const rad=d=>(Math.PI/2+d*Math.PI/180);
+const pos=(i,r)=>{const a=rad(i*(360/76));return [CX+r*Math.cos(a),CY-r*Math.sin(a)];};
+
+// 四章
+for(let c=0;c<4;c++){
+  const a0=rad(c*19*360/76), a1=rad((c+1)*19*360/76);
+  const x0=CX+R*Math.cos(a0),y0=CY-R*Math.sin(a0),x1=CX+R*Math.cos(a1),y1=CY-R*Math.sin(a1);
+  svg.appendChild(el('path',{d:`M ${CX} ${CY} L ${x0} ${y0} A ${R} ${R} 0 0 0 ${x1} ${y1} Z`,
+    fill: c%2? '#EFE9DE':'#F7F4EE', stroke:'#D8D1C3','stroke-width':.8}));
+  const am=rad((c*19+9.5)*360/76);
+  svg.appendChild(el('text',{x:CX+(R*0.63)*Math.cos(am),y:CY-(R*0.63)*Math.sin(am),'text-anchor':'middle',
+    'font-size':11,fill:'#8C2E23'},`第${'一二三四'[c]}章`));
+}
+// 七十六年刻
+for(let i=0;i<76;i++){
+  const leap=LEAP.includes(i%19);
+  const [x1,y1]=pos(i,R-6),[x2,y2]=pos(i,R);
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:leap?'#8C2E23':'#B9B1A3','stroke-width':leap?1.4:.7}));
+  const [tx,ty]=pos(i,R+12);
+  if(i%5===0 && i<75) svg.appendChild(el('text',{x:tx,y:ty+3,'text-anchor':'middle','font-size':8,'fill':'#3B3630'},String(i+1)));
+}
+// 四正方位
+DIRS.forEach((d,c)=>{
+  const i=c*19;const [x,y]=pos(i,R+34);
+  svg.appendChild(el('text',{x,y:y+4,'text-anchor':'middle','font-size':11,fill:'#A8843C'},d));
+});
+// 内环
+svg.appendChild(el('circle',{cx:CX,cy:CY,r:R-14,fill:'none',stroke:'#A8843C','stroke-opacity':.35,'stroke-width':.8}));
+svg.appendChild(el('text',{x:CX,y:CY-30,'text-anchor':'middle','font-size':12,fill:'#1B1A17'},'一蔀七十六年'));
+svg.appendChild(el('text',{x:CX,y:CY-6,'text-anchor':'middle','font-size':10.5,fill:'#3B3630'},'四章　一章十九年　七闰'));
+svg.appendChild(el('text',{x:CX,y:CY+18,'text-anchor':'middle','font-size':9.5,fill:'#8C2E23'},'闰年朱刻'));
+document.getElementById('disc').appendChild(svg);
+
+const panel=document.getElementById('panel');
+const CN='一二三四';
+function show(i){
+  const c=Math.floor(i/19), j=i%19+1, leap=LEAP.includes(i%19);
+  panel.innerHTML=`<b>第 ${i+1} 年</b>　太初历第 ${c+1} 章　第 ${j} 年　`+
+    (leap?'<span style="color:#8C2E23">闰年（十三月）</span>':'常岁（十二月）')+
+    `　冬至方位 <b>${DIRS[c]}</b><br><span style="color:#3B3630">四章毕，方位一周，复归正北——此即一蔀。`+
+    `历家以蔀为推步之界：蔀首必朔旦冬至甲子夜半，然后六十年甲子可循环而不乱。</span>`;
+  [...svg.querySelectorAll('line')].forEach((l,k)=>{});
+}
+// 按角度判年：直接给每格一个不可见热区
+for(let i=0;i<76;i++){
+  const a0=rad(i*360/76), a1=rad((i+1)*360/76);
+  const x0=CX+R*Math.cos(a0),y0=CY-R*Math.sin(a0),x1=CX+R*Math.cos(a1),y1=CY-R*Math.sin(a1);
+  const hit=el('path',{d:`M ${CX} ${CY} L ${x0} ${y0} A ${R} ${R} 0 0 1 ${x1} ${y1} Z`,
+    fill:'#000', 'fill-opacity':0, cursor:'pointer'});
+  hit.dataset.i=i; svg.appendChild(hit);
+}
+svg.addEventListener('click',e=>{ if(e.target.dataset && e.target.dataset.i!==undefined) show(+e.target.dataset.i); });
+show(0);
+"""
+    return page("七十六年一蔀", "书四　历书　历术甲子篇　十九年一章　四章一蔀", body, script,
+                extra_css="svg text{font-family:inherit}", height=560,
+                tip="一蔀七十六年，四章，一章十九年而七闰；点任一年，见其章次与冬至方位")
+
+
+# ── 四　圭表测影（3D 可旋转） ─────────────────────────────
+GB_HTML = r"""
+<div id="stage" style="width:100%;height:430px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">侧视</button>
+  <button id="btnB" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">俯视</button>
+  <span id="read" style="color:#8C2E23">点表、圭、影，各见其名</span>
+</div>
+"""
+
+GB_JS = r"""
+const W=()=>stage.clientWidth, H=()=>430;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(38, W()/H(), 0.1, 500);
+let renderer=null;
+try{
+  renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setSize(W(),H());
+  stage.appendChild(renderer.domElement);
+}catch(e){ renderer=null; }
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg');
+  sv.setAttribute('viewBox','0 0 760 430'); sv.style.width='100%'; sv.style.height='430px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  sv.appendChild(el('line',{x1:150,y1:330,x2:612,y2:330,stroke:'#8C6A3F','stroke-width':1.2}));
+  sv.appendChild(el('rect',{x:150,y:326,width:462,height:8,fill:'none',stroke:'#8C6A3F','stroke-width':1}));
+  sv.appendChild(el('line',{x1:160,y1:330,x2:160,y2:126,stroke:'#1B1A17','stroke-width':3}));
+  sv.appendChild(el('line',{x1:160,y1:126,x2:602,y2:330,stroke:'#8C2E23','stroke-width':1,'stroke-dasharray':'6 4'}));
+  for(let k=1;k<=13;k++){const x=160+k*34; sv.appendChild(el('line',{x1:x,y1:324,x2:x,y2:336,stroke:'#B9B1A3'}));}
+  sv.appendChild(el('text',{x:160,y:112,'text-anchor':'middle','font-size':11,fill:'#1B1A17'},'表　八尺'));
+  sv.appendChild(el('text',{x:380,y:352,'text-anchor':'middle','font-size':11,fill:'#3B3630'},'圭　一丈三尺'));
+  sv.appendChild(el('text',{x:420,y:300,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},'冬至正午之影'));
+  sv.appendChild(el('text',{x:380,y:404,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},
+    '此环境无 WebGL，退为侧视白描；影与圭齐，即冬至'));
+  stage.appendChild(sv);
+  btnA.disabled=btnB.disabled=true; btnA.style.opacity=btnB.style.opacity=.4;
+}
+
+if(renderer){
+const ink=0x1B1A17, wood=0x6B4A2F, gold=0xA8843C;
+const matWood=new THREE.MeshLambertMaterial({color:wood});
+const matStone=new THREE.MeshLambertMaterial({color:0xD8D1C3});
+const group=new THREE.Group(); scene.add(group);
+
+// 圭：南北向石尺，长十三尺
+const gui=new THREE.Mesh(new THREE.BoxGeometry(0.9,0.22,15),matStone);
+gui.position.set(0,0.11,5.5); group.add(gui); gui.userData.label='圭 · 一丈三尺';
+// 刻度
+for(let k=1;k<=13;k++){
+  const tick=new THREE.Mesh(new THREE.BoxGeometry(1.0,0.03,0.06),new THREE.MeshLambertMaterial({color:gold}));
+  tick.position.set(0,0.24,-2+k); group.add(tick);
+}
+// 表：立于圭南端，高八尺
+const biao=new THREE.Mesh(new THREE.BoxGeometry(0.3,8,0.3),matWood);
+biao.position.set(0,4,-1.6); group.add(biao); biao.userData.label='表 · 八尺';
+// 表座
+const base=new THREE.Mesh(new THREE.BoxGeometry(1.4,0.5,1.4),matStone);
+base.position.set(0,0.25,-1.6); group.add(base);
+// 影：自表足北指，长十三尺，近冬至
+const sh=new THREE.Mesh(new THREE.PlaneGeometry(0.9,13.4),
+  new THREE.MeshBasicMaterial({color:0x8C2E23,transparent:true,opacity:0.28,side:THREE.DoubleSide}));
+sh.rotation.x=-Math.PI/2; sh.position.set(0,0.26,-1.6+6.7); group.add(sh); sh.userData.label='冬至之影 · 长一丈三尺';
+// 日光
+const sun=new THREE.Line(new THREE.BufferGeometry().setFromPoints([
+  new THREE.Vector3(0,8,-1.6), new THREE.Vector3(0,0.27,11.2)]),
+  new THREE.LineBasicMaterial({color:0xA8843C,transparent:true,opacity:.55})); group.add(sun);
+
+scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,0.9));
+const dl=new THREE.DirectionalLight(0xffffff,0.55); dl.position.set(6,12,-8); scene.add(dl);
+
+const controls=new THREE.OrbitControls(camera,renderer.domElement);
+controls.target.set(0,3,4); controls.enableDamping=true; controls.dampingFactor=.08;
+controls.minDistance=8; controls.maxDistance=40; controls.maxPolarAngle=Math.PI/2-.04;
+camera.position.set(14,7,22); controls.update();
+
+const ray=new THREE.Raycaster(), ndc=new THREE.Vector2();
+renderer.domElement.addEventListener('pointerdown',e=>{
+  const r=renderer.domElement.getBoundingClientRect();
+  ndc.x=((e.clientX-r.left)/r.width)*2-1; ndc.y=-((e.clientY-r.top)/r.height)*2+1;
+  ray.setFromCamera(ndc,camera);
+  const hit=ray.intersectObjects(group.children,false)[0];
+  if(hit && hit.object.userData.label){read.textContent=hit.object.userData.label;read.style.color='#1B1A17';}
+});
+btnA.onclick=()=>{camera.position.set(14,7,22);controls.target.set(0,3,4);controls.update();};
+btnB.onclick=()=>{camera.position.set(0,22,10);controls.target.set(0,0,5);controls.update();};
+function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+tick();
+addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+
+def sh026_guibiao():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("圭表测影", "书四　历书　表八尺　圭一丈三尺　影至则冬至至", GB_HTML, height=580,
+                tip="冬至正午，八尺之表投影一丈三尺，与圭齐；影短则近夏至，影长则近冬至")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + GB_JS + "</script></body></html>")
+    return html
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
+    "sh026-a-bu": sh026_bu,
+    "sh026-b-guibiao": sh026_guibiao,
 }
 
 
