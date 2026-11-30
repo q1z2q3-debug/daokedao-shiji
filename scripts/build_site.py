@@ -28,6 +28,7 @@ th{background:#FCFAF6}
 figure{margin:26px 0;text-align:center}
 figure img{width:100%;max-width:760px;border:1px solid var(--line);background:#F7F4EE}
 figcaption{color:var(--brown);font-size:12.5px;letter-spacing:1px;margin-top:8px}
+figure.figh iframe{width:100%;max-width:760px;height:600px;border:1px solid var(--line);background:#F7F4EE;display:block;margin:0 auto}
 hr{border:none;border-top:1px solid var(--line);margin:36px 0}
 .card{background:#FCFAF6;border-left:2px solid var(--red);padding:12px 16px;margin:14px 0;font-size:15.5px}
 .foot{color:var(--brown);font-size:12px;text-align:center;margin-top:60px;letter-spacing:1px}
@@ -73,6 +74,16 @@ VOLS = [(1, 12, "十二本纪"), (13, 22, "十表"), (23, 30, "八书"),
 def conv(md_text, prefix="../"):
     def fig(m):
         key, cap = m.group(1).strip(), m.group(2).strip()
+        if key.endswith(".html"):
+            h = 600
+            path = os.path.join(ROOT, "assets", "fig", key)
+            if os.path.exists(path):
+                mm = re.search(r"<!--h:(\d+)-->", open(path, encoding="utf-8").read(400))
+                if mm:
+                    h = int(mm.group(1))
+            return ('<figure class="figh"><iframe src="%sassets/fig/%s" title="%s" '
+                    'style="height:%dpx" loading="lazy" scrolling="no"></iframe>'
+                    '<figcaption>%s</figcaption></figure>' % (prefix, key, cap, h, cap))
         return ('<figure><img src="%sassets/fig/%s.svg" alt="%s"><figcaption>%s</figcaption></figure>'
                 % (prefix, key, cap, cap))
     md_text = re.sub(r"\{\{fig:([^|]+)\|([^}]+)\}\}", fig, md_text)
