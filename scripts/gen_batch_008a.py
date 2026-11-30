@@ -85,5 +85,47 @@ def main():
         print("write", name)
 
 
+def nianbiao():
+    s = head("十二诸侯年表·骨架", "表二　共和元年讫敬王四十三年　周为经、十二诸侯为纬", "十四")
+    x0, x1 = 92, 700
+    cols = ["周", "鲁", "齐", "晋", "秦", "楚", "宋", "卫", "陈", "蔡", "曹", "郑", "燕"]
+    cw = (x1 - x0) / len(cols)
+    top, hy = 176, 20
+    s.append('<rect x="%d" y="%d" width="%d" height="%d" fill="none" stroke="%s" stroke-width="0.6"/>'
+             % (x0, top, x1 - x0, hy, INK))
+    for i, c in enumerate(cols):
+        s.append(t(x0 + cw * (i + 0.5), top + 14, c, 8.2, RED if i == 0 else INK, "middle", "bold" if i == 0 else ""))
+    rows = [("共和", "841—828", 14), ("宣王", "827—782", 46), ("幽王", "781—771", 11),
+            ("平王", "770—720", 51), ("桓王", "719—697", 23), ("庄王", "696—682", 15),
+            ("釐王", "681—677", 5), ("惠王", "676—652", 25), ("襄王", "651—619", 33),
+            ("顷王", "618—613", 6), ("匡王", "612—607", 6), ("定王", "606—586", 21),
+            ("简王", "585—572", 14), ("灵王", "571—545", 27), ("景王", "544—520", 25),
+            ("敬王", "519—477", 43)]
+    ry0, ry1 = top + hy, 424
+    rh = (ry1 - ry0) / len(rows)
+    for k, (nm, yrs, n) in enumerate(rows):
+        y = ry0 + rh * k
+        if k % 2 == 0:
+            s.append('<rect x="%d" y="%.2f" width="%d" height="%.2f" fill="#FBF8F2"/>' % (x0, y, x1 - x0, rh))
+        s.append(line(x0, y, x1, y, 0.32, LIGHT))
+        s.append(t(x0 - 6, y + rh / 2 + 2.8, nm, 7.4, INK, "end", "bold"))
+        s.append(t(x1 + 6, y + rh / 2 + 2.8, "前" + yrs, 6.2, DARK, "start"))
+    s.append(line(x0, ry1, x1, ry1, 0.32, LIGHT))
+    for i in range(1, len(cols)):
+        s.append(line(x0 + cw * i, top, x0 + cw * i, ry1, 0.24, LIGHT))
+    s.append('<rect x="%d" y="%d" width="%d" height="%.2f" fill="none" stroke="%s" stroke-width="0.6"/>'
+             % (x0, top, x1 - x0, ry1 - top, INK))
+    # 断限
+    s.append(line(x0, ry1 + 10, x1, ry1 + 10, 0.28, GOLD))
+    s.append(t(x0, ry1 + 27, "起：前841　共和元年——中国有连续纪年自此始", 7.6, RED, "start"))
+    s.append(t(x1, ry1 + 27, "讫：前477　敬王四十三年　凡三六五年", 7.6, RED, "end"))
+    s.append(t(380, ry1 + 46, "空格不为无：或无事可记，或未即位，或史阙——表以空当「无」。", 8.2, DARK, "middle"))
+    s.append(t(380, 516, "图 · 年表骨架", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh014-a-nian-biao"] = nianbiao
+
+
 if __name__ == "__main__":
     main()
