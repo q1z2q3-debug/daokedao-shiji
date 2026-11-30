@@ -4187,6 +4187,184 @@ def sh050_jian():
                 height=620, tip="三格：楚杀二谏臣、赵烧二谏臣、引水灌城；两王皆自杀")
 
 
+JJ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="jj" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　燒積聚</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 264 Q70 252 100 264 Q130 276 158 262 Q186 250 214 264 Q232 274 244 266" stroke-width="0.9"/>
+      <path d="M40 276 Q72 264 102 276 Q132 288 160 274 Q188 262 216 276" stroke-width="0.6"/>
+      <path d="M64 250 L64 224 L112 224 L112 250" stroke-width="1"/>
+      <path d="M64 236 L112 236" stroke-width="0.5"/>
+      <path d="M70 250 L70 238 M82 250 L82 238 M94 250 L94 238 M106 250 L106 238" stroke-width="0.4"/>
+      <text x="88" y="214" font-size="8" fill="#7C6D5C" text-anchor="middle">積聚</text>
+      <path d="M124 242 Q128 226 124 210 M136 242 Q142 222 136 202 M148 242 Q154 224 148 208" stroke-width="1.2"/>
+      <path d="M128 216 Q132 210 136 214 M140 208 Q144 202 148 206" stroke-width="0.6"/>
+      <text x="136" y="196" font-size="8" fill="#7C6D5C" text-anchor="middle">火</text>
+      <path d="M178 264 Q190 250 202 264 Q214 250 226 264" stroke-width="0.9"/>
+      <path d="M186 266 L186 250 M196 266 L196 244 M206 266 L206 250 M216 266 L216 244" stroke-width="0.5"/>
+      <text x="206" y="240" font-size="8" fill="#7C6D5C" text-anchor="middle">船</text>
+    </g>
+    <text x="140" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">渡白馬津，入楚地</text>
+    <text x="140" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">燒其積聚，破其業</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　會垓下</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M280 286 L480 286" stroke-width="0.8"/>
+      <path d="M300 286 L300 214 L300 214 L326 226 L300 238" stroke-width="1.1"/>
+      <text x="312" y="212" font-size="8" fill="#7C6D5C" text-anchor="middle">漢</text>
+      <path d="M348 286 L348 206 M348 206 L372 216 L348 226" stroke-width="1.1"/>
+      <text x="360" y="204" font-size="8" fill="#7C6D5C" text-anchor="middle">九江</text>
+      <path d="M398 286 L398 214 M398 214 L422 224 L398 234" stroke-width="1.1"/>
+      <text x="410" y="212" font-size="8" fill="#7C6D5C" text-anchor="middle">黥布</text>
+      <path d="M442 286 L442 220 M442 220 L464 230 L442 240" stroke-width="1.1"/>
+      <text x="454" y="218" font-size="8" fill="#7C6D5C" text-anchor="middle">彭越</text>
+      <path d="M336 262 L440 262" stroke-width="0.5"/>
+      <text x="386" y="258" font-size="8" fill="#7C6D5C" text-anchor="middle">共擊項籍</text>
+    </g>
+    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">招楚大司馬周殷</text>
+    <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">皆會垓下，共擊項籍</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　王淮東</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M524 286 L524 232 L540 232 L540 216 L604 216 L604 232 L620 232 L620 286" stroke-width="1"/>
+      <path d="M532 240 L532 278 M548 240 L548 278 M572 240 L572 278 M588 240 L588 278 M596 240 L596 278" stroke-width="0.5"/>
+      <path d="M540 216 L540 204 M604 216 L604 204 M540 204 L604 204" stroke-width="0.6"/>
+      <text x="572" y="196" font-size="8" fill="#7C6D5C" text-anchor="middle">淮東</text>
+      <path d="M644 250 L690 250 L690 278 L644 278 Z" stroke-width="1.1"/>
+      <path d="M652 244 Q667 232 682 244" stroke-width="0.9"/>
+      <text x="667" y="270" font-size="10" fill="#8C2E23" text-anchor="middle">荊</text>
+      <text x="667" y="294" font-size="8" fill="#7C6D5C" text-anchor="middle">王印</text>
+      <path d="M636 286 L700 286" stroke-width="0.7"/>
+    </g>
+    <text x="614" y="316" text-anchor="middle" font-size="9" fill="#8C2E23">立劉賈為荊王</text>
+    <text x="614" y="334" text-anchor="middle" font-size="8.5" fill="#7C6D5C">王淮東五十二城</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+JJ_JS = r"""
+const svg=document.getElementById("jj"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+TS_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="ts" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　干策</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M40 286 L240 286" stroke-width="0.8"/>
+      <path d="M74 216 L74 268 M84 216 L84 268 M94 216 L94 268 M104 216 L104 268 M114 216 L114 268" stroke-width="0.6"/>
+      <path d="M68 216 L120 216 M68 268 L120 268" stroke-width="0.9"/>
+      <text x="94" y="206" font-size="8" fill="#7C6D5C" text-anchor="middle">策</text>
+      <circle cx="60" cy="196" r="7"/><path d="M60 189 L60 184"/>
+      <path d="M50 206 L70 206 L66 252 L54 252 Z"/>
+      <path d="M70 214 L86 226"/>
+      <text x="60" y="272" font-size="8" fill="#7C6D5C" text-anchor="middle">田生</text>
+      <circle cx="158" cy="190" r="8"/><path d="M158 182 L158 176"/>
+      <path d="M148 200 L168 200 L164 254 L152 254 Z"/>
+      <path d="M148 210 L134 226 M168 210 L180 224"/>
+      <text x="158" y="272" font-size="8" fill="#7C6D5C" text-anchor="middle">營陵侯澤</text>
+      <circle cx="206" cy="222" r="7"/><path d="M198 222 L196 214 M214 222 L216 214" stroke-width="0.4"/>
+      <circle cx="206" cy="242" r="7"/><path d="M198 242 L196 234 M214 242 L216 234" stroke-width="0.4"/>
+      <text x="206" y="264" font-size="8" fill="#7C6D5C" text-anchor="middle">金二百斤</text>
+    </g>
+    <text x="136" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">田生游乏資，以畫干澤</text>
+    <text x="136" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">澤大說之，用金二百斤</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　帷帳</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 286 L480 286" stroke-width="0.8"/>
+      <path d="M288 192 L456 192" stroke-width="1.1"/>
+      <path d="M300 192 Q306 214 300 238 Q294 258 300 278" stroke-width="0.7"/>
+      <path d="M330 192 Q336 214 330 238 Q324 258 330 278" stroke-width="0.7"/>
+      <path d="M440 192 Q446 214 440 238 Q434 258 440 278" stroke-width="0.7"/>
+      <text x="366" y="176" font-size="8" fill="#7C6D5C" text-anchor="middle">盛帷帳共具</text>
+      <path d="M362 286 Q356 268 362 258 L362 250 L370 244 L378 244 L386 250 L386 258 Q392 268 386 286" stroke-width="1"/>
+      <path d="M370 244 L370 236 M378 244 L378 236 M370 236 L378 236" stroke-width="0.6"/>
+      <path d="M386 262 Q396 262 396 270" stroke-width="0.7"/>
+      <text x="374" y="296" font-size="8" fill="#7C6D5C" text-anchor="middle">酒</text>
+      <circle cx="320" cy="222" r="7"/><path d="M320 215 L320 210"/>
+      <path d="M312 232 L328 232 L325 268 L315 268 Z" stroke-width="0.9"/>
+      <path d="M328 238 L342 246"/>
+      <text x="318" y="282" font-size="7.5" fill="#7C6D5C" text-anchor="middle">張卿</text>
+      <circle cx="422" cy="222" r="7"/><path d="M422 215 L422 210"/>
+      <path d="M414 232 L430 232 L427 268 L417 268 Z" stroke-width="0.9"/>
+      <path d="M414 238 L400 246"/>
+      <text x="424" y="282" font-size="7.5" fill="#7C6D5C" text-anchor="middle">田生</text>
+      <path d="M342 246 L400 246" stroke-width="0.5"/>
+    </g>
+    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">屏人說張卿，風大臣</text>
+    <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">乃以營陵侯為瑯邪王</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　出關</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M520 286 L724 286" stroke-width="0.8"/>
+      <path d="M544 286 L544 216 M544 216 L600 216 M600 216 L600 286" stroke-width="1"/>
+      <path d="M536 216 L536 204 L608 204 L608 216" stroke-width="0.8"/>
+      <path d="M530 204 L572 186 L614 204" stroke-width="0.8"/>
+      <text x="572" y="200" font-size="8" fill="#7C6D5C" text-anchor="middle">關</text>
+      <path d="M606 258 L654 258 L654 274 L606 274 Z" stroke-width="0.9"/>
+      <circle cx="616" cy="282" r="8"/><circle cx="644" cy="282" r="8"/>
+      <path d="M616 282 L616 274 M644 282 L644 274" stroke-width="0.6"/>
+      <path d="M654 256 L674 250 M654 262 L674 262" stroke-width="0.6"/>
+      <text x="630" y="270" font-size="8" fill="#7C6D5C" text-anchor="middle">車</text>
+      <path d="M690 240 L700 232 M690 248 L702 250" stroke-width="0.7"/>
+      <text x="700" y="258" font-size="8" fill="#7C6D5C" text-anchor="middle">追</text>
+    </g>
+    <text x="618" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">田生勸澤急行，毋留</text>
+    <text x="618" y="328" text-anchor="middle" font-size="8.5" fill="#7C6D5C">太后果使人追止，已出</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+TS_JS = r"""
+const svg=document.getElementById("ts"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh051_liujia():
+    return page("烧积聚", "世家二十一　荊燕世家　白馬津　垓下　王淮東五十二城", JJ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　烧积聚","say":"汉四年，汉王之败成皋，北渡河，得张耳、韩信军，军修武，深沟高垒，使刘贾将二万人、骑数百，渡白马津入楚地，烧其积聚，以破其业，无以给项王军食。已而楚兵击刘贾，贾辄壁不肯与战，而与彭越相保。"},
+                    {"k":"二　会垓下","say":"汉五年，汉王追项籍至固陵，使刘贾南渡淮围寿春。还至，使人间招楚大司马周殷。周殷反楚，佐刘贾举九江，迎武王黥布兵，皆会垓下，共击项籍。汉王因使刘贾将九江兵，与太尉卢绾西南击临江王共尉。"},
+                    {"k":"三　王淮东","say":"汉六年春，会诸侯于陈，废楚王信，囚之，分其地为二国。当是时也，高祖子幼，昆弟少，又不贤，欲王同姓以镇天下，乃诏曰「将军刘贾有功，及择子弟可以为王者」。群臣皆曰「立刘贾为荆王，王淮东五十二城；高祖弟交为楚王，王淮西三十六城」。"},
+                ], ensure_ascii=False) + ";\n" + JJ_JS,
+                height=620, tip="三格：烧积聚、会垓下、王淮东；以策为王，填江淮之间")
+
+def sh051_tiansheng():
+    return page("一策三转", "世家二十一　荊燕世家　以畫干澤　盛帷說張卿　急行出關", TS_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　干策","say":"高后时，齐人田生游乏资，以画干营陵侯泽。泽大说之，用金二百斤为田生寿。田生已得金，即归齐。二年，泽使人谓田生曰「弗与矣」。田生如长安，不见泽，而假大宅，令其子求事吕后所幸大谒者张子卿。"},
+                    {"k":"二　帷帐","say":"居数月，田生子请张卿临，亲修具。张卿许往。田生盛帷帐共具，譬如列侯。张卿惊。酒酣，乃屏人说张卿曰「……何不风大臣以闻太后，太后必喜。诸吕已王，万户侯亦卿之有」，又说之曰「今营陵侯泽，诸刘，为大将军，独此尚觖望。今卿言太后，列十余县王之，彼得王，喜去，诸吕王益固矣」。"},
+                    {"k":"三　出关","say":"张卿入言，太后然之。乃以营陵侯刘泽为琅邪王。琅邪王乃与田生之国。田生劝泽急行，毋留。出关，太后果使人追止之，已出，即还。"},
+                ], ensure_ascii=False) + ";\n" + TS_JS,
+                height=620, tip="三格：田生干策、帷帐说张卿、急行出关；一策换一王")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -4240,6 +4418,8 @@ FIGS = {
     "sh049-b-yixian": sh049_yixian,
     "sh050-a-geng": sh050_geng,
     "sh050-b-jian": sh050_jian,
+    "sh051-a-liujia": sh051_liujia,
+    "sh051-b-cetui": sh051_tiansheng,
 }
 
 
