@@ -1589,6 +1589,143 @@ show(0);
 """
 
 
+def sh034_gantang():
+    return page("甘棠听讼", "世家四　燕召公世家　召公巡行乡邑　决狱政事其下　甘棠且思之", GT_HTML,
+                GT_JS, height=420,
+                tip="甘棠听讼：棠树、席、简牍、讼者、乡邑；召公自侯伯至庶人各得其所，无失职者")
+
+
+def sh034_sie():
+    return page("燕之四厄", "世家四　燕召公世家　召公封燕　子之之乱　昭王招贤　秦灭燕", SE_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "召公封燕", "y": "周初", "say": "周武王之灭纣，封召公于北燕。其在成王时，召公为三公：自陜以西，召公主之。"},
+                    {"k": "子之之乱", "y": "前三一六", "say": "鹿毛寿谓燕王：不如以国让相子之。王因收印自三百石吏而效之子之。三年，国大乱，百姓恫恐。"},
+                    {"k": "昭王招贤", "y": "前三一一", "say": "燕昭王于破燕之后即位，卑身厚币以招贤者。谓郭隗曰：诚得贤士以共国，以雪先王之耻，孤之愿也。"},
+                    {"k": "秦灭燕", "y": "前二二二", "say": "三十三年，秦拔辽东，虏燕王喜，卒灭燕。是岁，秦将王贲亦虏代王嘉。"},
+                ], ensure_ascii=False) + ";\n" + SE_JS,
+                height=410, tip="四格：召公封燕、子之之乱、昭王招贤、秦灭燕；点一格见本文")
+
+
+GT_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg viewBox="0 0 760 360" style="width:100%;height:360px;display:block">
+  <line x1="56" y1="296" x2="704" y2="296" stroke="#B9B1A3" stroke-width="1"/>
+  <ellipse cx="150" cy="296" rx="52" ry="6" fill="#E6DFD2"/>
+  <path d="M150 296 L150 190 M150 238 L120 212 M150 246 L182 220 M150 220 L130 202" fill="none" stroke="#1B1A17" stroke-width="2"/>
+  <g fill="none" stroke="#2A2721" stroke-width="1.05">
+    <circle cx="150" cy="146" r="40"/><circle cx="110" cy="166" r="24"/><circle cx="190" cy="162" r="23"/>
+    <circle cx="128" cy="120" r="21"/><circle cx="174" cy="122" r="23"/><circle cx="150" cy="174" r="19"/>
+  </g>
+  <g stroke="#2A2721" stroke-width=".9" fill="none">
+    <path d="M120 174 q9 7 18 0"/><path d="M150 186 q9 7 18 0"/><path d="M176 168 q9 7 18 0"/>
+    <path d="M112 154 q8 6 16 0"/><path d="M182 148 q8 6 16 0"/>
+  </g>
+  <polygon points="296,296 322,272 464,272 438,296" fill="none" stroke="#1B1A17" stroke-width="1.3"/>
+  <g stroke="#7C6D5C" stroke-width=".7">
+    <line x1="303" y1="290" x2="457" y2="290"/><line x1="309" y1="284" x2="463" y2="284"/><line x1="316" y1="278" x2="470" y2="278"/>
+  </g>
+  <g stroke="#8C6A3F" stroke-width="1" fill="none">
+    <polygon points="330,286 354,266 452,266 428,286"/>
+    <polygon points="332,292 356,272 460,272 436,292"/>
+  </g>
+  <g fill="none" stroke="#2A2721" stroke-width="1.1">
+    <circle cx="522" cy="250" r="9"/><path d="M510 262 q12 -6 24 0"/><path d="M510 262 L506 296 M534 262 L538 296 M522 262 L522 296"/>
+    <circle cx="608" cy="254" r="9"/><path d="M596 266 q12 -6 24 0"/><path d="M596 266 L592 296 M620 266 L624 296 M608 266 L608 296"/>
+  </g>
+  <g stroke="#3B3630" stroke-width="1" fill="none">
+    <path d="M652 296 L652 262 L690 262 L690 296"/><path d="M644 262 L671 244 L698 262"/><line x1="671" y1="262" x2="671" y2="296"/>
+  </g>
+  <g font-size="10" fill="#8C2E23">
+    <circle cx="92" cy="104" r="9" fill="none" stroke="#8C2E23" stroke-width="1"/><text x="88" y="108" fill="#8C2E23">1</text>
+    <circle cx="278" cy="266" r="9" fill="none" stroke="#8C2E23" stroke-width="1"/><text x="274" y="270" fill="#8C2E23">2</text>
+    <circle cx="352" cy="250" r="9" fill="none" stroke="#8C2E23" stroke-width="1"/><text x="348" y="254" fill="#8C2E23">3</text>
+    <circle cx="560" cy="240" r="9" fill="none" stroke="#8C2E23" stroke-width="1"/><text x="556" y="244" fill="#8C2E23">4</text>
+    <circle cx="712" cy="252" r="9" fill="none" stroke="#8C2E23" stroke-width="1"/><text x="708" y="256" fill="#8C2E23">5</text>
+  </g>
+  <text x="56" y="330" font-size="10.5" fill="#3B3630">「召公巡行鄉邑，有棠樹，決獄政事其下，自侯伯至庶人各得其所，無失職者。」</text>
+  <text x="56" y="352" font-size="9.5" fill="#7C6D5C">点①—⑤，各见其名与本文</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+GT_JS = r"""
+const DATA={
+ 1:{k:'棠树', v:'「召公巡行乡邑，有棠树，决狱政事其下。」——《诗经·召南·甘棠》即咏此树；树不在高，在其下所行之事。'},
+ 2:{k:'席', v:'召公所坐之席。不设厅堂、不设狱署，就树下铺席而听——这是「简」的治体，也是「近民」的姿态。'},
+ 3:{k:'简牍', v:'狱讼之辞与政事之籍。棠树之下所决者，非一狱，是「自侯伯至庶人」之政。'},
+ 4:{k:'讼者', v:'自侯伯至庶人，各得其所，无失职者。图作二人跪坐，示「有诉者、有听者」；不设官威，唯见席次。'},
+ 5:{k:'乡邑', v:'召公所巡之邑。屋三楹以示意：非王城，是乡里；召公之政，行于野。'}
+};
+const svg=document.querySelector('svg'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.v+'</span>';}
+svg.addEventListener('click',e=>{
+  const t=e.target; if(t.tagName!=='text'&&t.tagName!=='circle')return;
+  const s=t.textContent.trim();
+  if(/^[1-5]$/.test(s))show(+s);
+});
+show(1);
+"""
+
+SE_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="panels" viewBox="0 34 760 350" style="width:100%;height:400px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="30" y="76" width="168" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="44" y="98" font-size="10" fill="#8C2E23">一　召公封燕</text>
+    <path d="M76 292 L76 214 M76 244 L56 228 M76 252 L98 236" fill="none" stroke="#1B1A17" stroke-width="1.8"/>
+    <g fill="none" stroke="#2A2721" stroke-width="1"><circle cx="76" cy="196" r="26"/><circle cx="52" cy="208" r="16"/><circle cx="100" cy="206" r="15"/></g>
+    <g stroke="#3B3630" stroke-width="1" fill="none"><path d="M132 292 L132 250 L172 250 L172 292"/><path d="M126 250 L152 232 L178 250"/></g>
+    <text x="114" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">棠树与燕城</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="212" y="76" width="168" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="226" y="98" font-size="10" fill="#8C2E23">二　子之之乱</text>
+    <g stroke="#2A2721" stroke-width="1.1" fill="none">
+      <rect x="240" y="150" width="52" height="66"/><rect x="252" y="140" width="52" height="66"/>
+    </g>
+    <text x="278" y="186" text-anchor="middle" font-size="9" fill="#3B3630">印</text>
+    <path d="M300 210 L330 200" fill="none" stroke="#8C2E23" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <g stroke="#3B3630" stroke-width="1" fill="none"><path d="M300 268 L300 236 L352 236 L352 268"/><path d="M310 236 L310 268"/><path d="M326 236 L326 268"/><path d="M342 236 L342 268"/></g>
+    <text x="296" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">收印效之，国大乱</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="394" y="76" width="168" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="408" y="98" font-size="10" fill="#8C2E23">三　昭王招贤</text>
+    <g stroke="#1B1A17" stroke-width="1.2" fill="none">
+      <rect x="420" y="248" width="112" height="44"/><rect x="432" y="212" width="88" height="36"/><rect x="444" y="182" width="64" height="30"/>
+    </g>
+    <circle cx="452" cy="168" r="8" fill="none" stroke="#2A2721" stroke-width="1.1"/>
+    <path d="M444 176 q8 -5 16 0 L458 196 L438 196 Z" fill="none" stroke="#2A2721" stroke-width="1.1"/>
+    <circle cx="494" cy="168" r="8" fill="none" stroke="#2A2721" stroke-width="1.1"/>
+    <path d="M486 176 q8 -5 16 0 L500 196 L480 196 Z" fill="none" stroke="#2A2721" stroke-width="1.1"/>
+    <text x="476" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">筑台而师事郭隗</text>
+  </g>
+  <g data-i="3" cursor="pointer">
+    <rect x="576" y="76" width="158" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="590" y="98" font-size="10" fill="#8C2E23">四　秦灭燕</text>
+    <g stroke="#2A2721" stroke-width="1.1" fill="none">
+      <path d="M600 268 L600 224 L636 224 L636 268"/><path d="M624 224 L624 205 L648 205 L648 224"/>
+    </g>
+    <path d="M648 216 L648 258 M648 216 L666 210 L660 226 L648 228" fill="none" stroke="#8C2E23" stroke-width="1.3"/>
+    <path d="M596 288 q34 14 70 0" fill="none" stroke="#3B3630" stroke-width="1"/>
+    <text x="654" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">拔辽东，虏王喜</text>
+  </g>
+  <line x1="30" y1="352" x2="734" y2="352" stroke="#D8D1C3" stroke-width="1"/>
+  <text x="30" y="374" font-size="9.5" fill="#7C6D5C">点任一格，见《燕召公世家》本文</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SE_JS = r"""
+const svg=document.getElementById('panels'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b>　<span style="color:#8C2E23">'+d.y+'</span><br><span style="color:#3B3630">'+d.say+'</span>';}
+svg.addEventListener('click',e=>{const g=e.target.closest?e.target.closest('g[data-i]'):null;if(g)show(+g.getAttribute('data-i'));});
+show(0);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1608,6 +1745,8 @@ FIGS = {
     "sh032-b-tianshi": sh032_tianshi,
     "sh033-a-jinteng": sh033_jinteng,
     "sh033-b-lishen": sh033_lishen,
+    "sh034-a-gantang": sh034_gantang,
+    "sh034-b-sie": sh034_sie,
 }
 
 
