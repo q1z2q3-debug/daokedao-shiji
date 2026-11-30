@@ -5232,6 +5232,179 @@ def sh056_sanzi():
                 height=620, tip="三格：醇酒自污·让右丞相·宰相分职")
 
 
+J57A_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="jh" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　薄曲</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M56 206 L138 206 L138 284 L56 284 Z" stroke-width="1"/>
+      <path d="M70 206 L70 284 M84 206 L84 284 M98 206 L98 284 M112 206 L112 284 M126 206 L126 284" stroke-width="0.5"/>
+      <path d="M56 234 L138 234 M56 262 L138 262" stroke-width="0.6"/>
+      <path d="M60 284 L60 290 M72 284 L72 290 M96 284 L96 290 M108 284 L108 290 M132 284 L132 290" stroke-width="0.5"/>
+      <path d="M152 214 L152 262 M162 210 L162 262 M172 206 L172 262 M182 208 L182 262 M192 214 L192 262" stroke-width="0.9"/>
+      <path d="M150 262 Q172 272 194 262" stroke-width="0.8"/>
+      <ellipse cx="152" cy="214" rx="2.6" ry="1.6"/><ellipse cx="162" cy="210" rx="2.6" ry="1.6"/><ellipse cx="172" cy="206" rx="2.6" ry="1.6"/><ellipse cx="182" cy="208" rx="2.6" ry="1.6"/><ellipse cx="192" cy="214" rx="2.6" ry="1.6"/>
+    </g>
+    <text x="97" y="196" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">薄曲</text>
+    <text x="172" y="196" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">簫</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">勃以織薄曲為生，常為人吹簫給喪事</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">材官引彊</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　左袒</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M288 286 L288 222 L336 222 L336 286" stroke-width="1"/>
+      <path d="M424 286 L424 222 L472 222 L472 286" stroke-width="1"/>
+      <path d="M286 216 L474 216" stroke-width="1"/>
+      <path d="M300 228 L300 216 M322 228 L322 216 M438 228 L438 216 M460 228 L460 216" stroke-width="0.6"/>
+      <path d="M344 232 L362 232 L362 242 L344 242 Z" stroke-width="0.8"/>
+      <path d="M362 237 L392 237" stroke-width="1"/>
+      <path d="M392 233 L400 231 L401 239 L392 241" stroke-width="0.7"/>
+      <path d="M344 250 L362 250 L362 260 L344 260 Z" stroke-width="0.8"/>
+      <path d="M362 255 L392 255" stroke-width="1"/>
+      <path d="M392 251 L400 249 L401 257 L392 259" stroke-width="0.7"/>
+      <path d="M344 268 L362 268 L362 278 L344 278 Z" stroke-width="0.8"/>
+      <path d="M362 273 L392 273" stroke-width="1"/>
+      <path d="M392 269 L400 267 L401 275 L392 277" stroke-width="0.7"/>
+    </g>
+    <text x="380" y="204" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">北軍</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">為呂氏右袒，為劉氏左袒</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">軍中皆左袒</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　牘背</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M552 202 L578 202 L578 282 L552 282 Z" stroke-width="1.1"/>
+      <path d="M548 222 L582 222 M548 258 L582 258" stroke-width="0.6"/>
+      <path d="M556 214 L556 282 M574 214 L574 282" stroke-width="0.3"/>
+      <path d="M628 210 L664 210 L664 282 L628 282 Z" stroke-width="1.1"/>
+      <path d="M636 230 L656 230 M636 244 L656 244 M636 258 L656 258 M636 272 L648 272" stroke-width="0.6"/>
+
+    </g>
+    <text x="565" y="192" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">牘</text>
+    <text x="646" y="200" font-size="7.5" fill="#8C2E23" text-anchor="middle" stroke="none">牘背</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">獄吏乃書牘背示之</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">「以公主為證」</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+J57B_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="jz" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　細柳</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M118 286 L118 218 L226 218 L226 286" stroke-width="1"/>
+      <path d="M126 218 L126 210 L142 210 L142 218 M162 218 L162 210 L178 210 L178 218 M198 218 L198 210 L214 210 L214 218" stroke-width="0.6"/>
+      <path d="M150 286 L150 246 M194 286 L194 246" stroke-width="0.8"/>
+      <path d="M146 246 L198 246" stroke-width="0.8"/>
+      <path d="M154 286 L192 250 M192 286 L154 250" stroke-width="0.9"/>
+      <circle cx="66" cy="274" r="10"/><circle cx="102" cy="274" r="10"/>
+      <circle cx="66" cy="274" r="2.4"/><circle cx="102" cy="274" r="2.4"/>
+      <path d="M56 252 L112 252 L112 264 L56 264 Z" stroke-width="1"/>
+      <path d="M58 240 L110 240 L110 252 L58 252 Z" stroke-width="0.7"/>
+      <path d="M112 258 L122 254" stroke-width="0.8"/>
+    </g>
+    <text x="204" y="204" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">細柳</text>
+    <text x="86" y="232" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">天子車</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">軍中聞將軍令，不聞天子之詔</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">於是天子乃按轡徐行</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　絕糧</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M292 286 L292 216 L364 216 L364 286" stroke-width="1"/>
+      <path d="M300 286 L300 222 L356 222 L356 286" stroke-width="0.6"/>
+      <path d="M292 216 L292 208 L310 208 L310 216 M328 216 L328 208 L346 208 L346 216" stroke-width="0.6"/>
+      <circle cx="392" cy="280" r="7"/><circle cx="392" cy="280" r="2"/>
+      <path d="M384 262 L420 262 L420 274 L384 274 Z" stroke-width="1"/>
+      <path d="M392 262 Q396 250 406 254 Q412 250 416 262" stroke-width="0.7"/>
+      <path d="M432 246 L462 262" stroke-width="0.9"/>
+      <path d="M462 262 L454 258 M462 262 L458 270" stroke-width="0.7"/>
+      <path d="M444 238 L470 252" stroke-width="0.9"/>
+      <path d="M470 252 L463 249 M470 252 L466 259" stroke-width="0.7"/>
+      <path d="M436 274 L464 286" stroke-width="0.9"/>
+      <path d="M464 286 L457 282 M464 286 L460 278" stroke-width="0.7"/>
+    </g>
+    <text x="328" y="202" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">昌邑</text>
+    <text x="452" y="230" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">輕騎絕道</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">願以梁委之，絕其糧道</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">太尉不奉詔，堅壁不出</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　無箸</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M556 226 L700 226 L700 234 L556 234 Z" stroke-width="1"/>
+      <path d="M566 234 L566 286 M690 234 L690 286" stroke-width="0.7"/>
+      <path d="M584 258 L656 258 L650 284 L590 284 Z" stroke-width="1"/>
+      <path d="M600 262 L642 262 L638 278 L604 278 Z" stroke-width="0.8"/>
+      <path d="M606 266 L636 266 M606 272 L636 272" stroke-width="0.3"/>
+      <path d="M674 254 L694 244 M680 258 L694 252" stroke-width="0.5" stroke-dasharray="5 4"/>
+      <path d="M671 274 L685 274 L685 284 L671 284 Z" stroke-width="0.8"/>
+      <path d="M675 274 L675 284 M681 274 L681 284" stroke-width="0.3"/>
+    </g>
+    <text x="618" y="248" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">大胾</text>
+    <text x="686" y="256" font-size="7.5" fill="#7C6D5C" text-anchor="middle" stroke="none">無櫡</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">獨置大胾，無切肉，又不置櫡</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">此怏怏者非少主臣也</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+J57A_JS = r"""
+const svg=document.getElementById("jh"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+J57B_JS = r"""
+const svg=document.getElementById("jz"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh057_sanben():
+    return page("三本", "世家二十七　絳侯周勃世家　薄曲　左袒　牘背", J57A_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　薄曲","say":"绛侯周勃者，沛人也。其先卷人，徙沛。勃以织薄曲为生，常为人吹箫给丧事，材官引强。"},
+                    {"k":"二　左袒","say":"太尉将之入军门，行令军中曰「为吕氏右袒，为刘氏左袒，军中皆左袒」。太尉遂将北军，然尚有南军。丞相平乃召朱虚侯章，令佐太尉。"},
+                    {"k":"三　牘背","say":"勃恐，不知置辞。吏稍侵辱之。勃以千金与狱吏，狱吏乃书牍背示之，曰「以公主为证」。公主者，孝文帝女也，勃太子胜之尚之，故狱吏教引以为证。"},
+                ], ensure_ascii=False) + ";\n" + J57A_JS,
+                height=620, tip="三格：织薄曲·北军左袒·狱吏牍背")
+
+def sh057_sanjie():
+    return page("三節", "世家二十七　絳侯周勃世家　細柳　絕糧　無箸", J57B_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　细柳","say":"上自劳军。至霸上及棘门军，直驰入，将以下骑送迎。已而之细柳军，军士吏被甲，锐兵刃，彀弓弩，持满。天子先驱至，不得入。先驱曰「天子且至！」军门都尉曰「将军令曰：军中闻将军令，不闻天子之诏」。"},
+                    {"k":"二　绝粮","say":"太尉既会兵荥阳，吴方攻梁，梁急，请救。太尉引兵东北走昌邑，深壁而守。梁日使使请太尉，太尉守便宜，不肯往。梁上书言景帝，景帝使使诏救梁。太尉不奉诏，坚壁不出，而使轻骑兵弓高侯等绝吴楚兵后食道。"},
+                    {"k":"三　无箸","say":"顷之，景帝居禁中，召条侯，赐食。独置大胾，无切肉，又不置櫡。条侯心不平，顾谓尚席取櫡。景帝视而笑曰「此不足君所乎？」条侯免冠谢。上起，条侯因趋出。景帝以目送之，曰「此怏怏者非少主臣也！」"},
+                ], ensure_ascii=False) + ";\n" + J57B_JS,
+                height=620, tip="三格：细柳军门·昌邑绝粮·赐食无箸")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -5296,6 +5469,8 @@ FIGS = {
     "sh055-b-santui": sh055_santui,
     "sh056-a-sanji": sh056_sanji,
     "sh056-b-sanzi": sh056_sanzi,
+    "sh057-a-sanben": sh057_sanben,
+    "sh057-b-sanjie": sh057_sanjie,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
