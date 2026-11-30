@@ -2274,6 +2274,129 @@ function show(i){const d=DATA[i];const note=document.getElementById('note');
 show(1);
 """
 
+ZY_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="panels" viewBox="0 34 760 344" style="width:100%;height:344px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="96" font-size="10" fill="#8C2E23">一　六百里</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="92" cy="158" r="8"/><path d="M92 144 L92 136 M84 136 L100 136"/>
+      <path d="M80 170 L104 170 L99 222 L85 222 Z"/><path d="M80 178 L70 200 M104 178 L114 200"/>
+      <circle cx="182" cy="164" r="8"/><path d="M182 150 L182 142"/>
+      <path d="M170 176 L194 176 L189 222 L175 222 Z"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <rect x="122" y="176" width="30" height="30"/>
+      <path d="M122 186 L152 186 M122 196 L152 196"/>
+    </g>
+    <text x="137" y="224" text-anchor="middle" font-size="9" fill="#8C2E23">六百里</text>
+    <text x="92" y="248" text-anchor="middle" font-size="9" fill="#7C6D5C">张仪</text>
+    <text x="182" y="248" text-anchor="middle" font-size="9" fill="#7C6D5C">怀王</text>
+    <text x="142" y="278" text-anchor="middle" font-size="9" fill="#7C6D5C">请先绝齐，地可复得</text>
+    <text x="142" y="300" text-anchor="middle" font-size="9" fill="#7C6D5C">「商於之地六百里」</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="96" font-size="10" fill="#8C2E23">二　详醉</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M300 186 L344 186 L344 216 L300 216 Z"/>
+      <line x1="300" y1="200" x2="282" y2="200"/>
+      <circle cx="312" cy="234" r="14"/><circle cx="312" cy="234" r="2"/>
+      <circle cx="352" cy="234" r="14"/><circle cx="352" cy="234" r="2"/>
+      <path d="M312 220 L344 220"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <circle cx="404" cy="208" r="6"/>
+      <path d="M400 216 Q410 220 418 216"/>
+      <path d="M418 216 L432 212"/>
+    </g>
+    <text x="322" y="266" text-anchor="middle" font-size="9" fill="#7C6D5C">车</text>
+    <text x="404" y="240" text-anchor="middle" font-size="9" fill="#8C2E23">详醉</text>
+    <text x="360" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">称病不出三月，地不可得</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="74" width="228" height="248" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="96" font-size="10" fill="#8C2E23">三　六里</text>
+    <g fill="none" stroke="#3B3630" stroke-width="1.1">
+      <line x1="540" y1="196" x2="700" y2="196"/>
+      <path d="M540 188 L540 204 M700 188 L700 204"/>
+      <path d="M560 190 L560 202 M580 190 L580 202 M600 190 L600 202 M620 190 L620 202 M640 190 L640 202 M660 190 L660 202 M680 190 L680 202"/>
+    </g>
+    <text x="620" y="182" text-anchor="middle" font-size="9" fill="#8C2E23">广袤六里</text>
+    <text x="620" y="220" text-anchor="middle" font-size="9" fill="#3B3630">一尺之量</text>
+    <text x="620" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">臣所命者六百里，不闻六里</text>
+  </g>
+  <line x1="28" y1="350" x2="732" y2="350" stroke="#D8D1C3"/>
+  <text x="28" y="372" font-size="9.5" fill="#7C6D5C">点任一格，见《楚世家》本文；一诺之地，缩了一百倍</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+ZY_JS = r"""
+const svg=document.getElementById('panels'),note=document.getElementById('note');
+function show(i){const d=DATA[i];note.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">'+d.say+'</span>';}
+svg.addEventListener('click',e=>{const g=e.target.closest?e.target.closest('g[data-i]'):null;if(g)show(+g.getAttribute('data-i'));});
+show(2);
+"""
+
+SD_HTML = r"""
+<div style="max-width:830px;margin:0 auto">
+<svg id="sd" viewBox="0 0 760 440" style="width:100%;height:440px;display:block">
+  <text x="26" y="30" font-size="10.5" fill="#7C6D5C">楚之三次伸手向鼎：一次问轻重，一次求分器，一次谋图周</text>
+  <g id="cards"></g>
+  <g id="ding" stroke="#1B1A17" stroke-width="1.4" fill="none">
+    <path d="M332 178 L332 154 L352 154 L352 178"/>
+    <path d="M398 178 L398 154 L418 154 L418 178"/>
+    <path d="M320 178 Q372 166 424 178 L414 268 Q372 282 330 268 Z"/>
+    <path d="M330 268 L338 330 M372 274 L372 334 M414 268 L408 330"/>
+    <path d="M334 196 L410 196 M332 208 L412 208"/>
+    <path d="M340 226 Q352 218 364 226 T388 226 M340 244 Q352 236 364 244 T388 244"/>
+    <path d="M352 196 L352 208 M372 196 L372 208 M392 196 L392 208"/>
+  </g>
+  <text x="372" y="356" text-anchor="middle" font-size="10.5" fill="#1B1A17">周鼎</text>
+  <text x="26" y="390" font-size="10" fill="#8C2E23">王孙满曰：在德不在鼎。德之休明，虽小必重；其奸回昏乱，虽大必轻。鼎之轻重，未可问也。</text>
+  <text x="26" y="414" font-size="9.5" fill="#7C6D5C">点一卡，见《楚世家》本文；三问而鼎终不落楚</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SD_JS = r"""
+const NS="http://www.w3.org/2000/svg";
+const CARDS=[
+ {x:22,y:120,w:212,h:78,tx:340,ty:220},
+ {x:526,y:66,w:212,h:78,tx:426,ty:186},
+ {x:526,y:246,w:212,h:78,tx:426,ty:272}
+];
+const cards=document.getElementById("cards");
+DATA.forEach((d,i)=>{
+  const c=CARDS[i];
+  const ln=document.createElementNS(NS,"line");
+  ln.setAttribute("x1", c.x<380? c.x+c.w : c.x);
+  ln.setAttribute("y1", c.y+c.h/2);
+  ln.setAttribute("x2", c.tx); ln.setAttribute("y2", c.ty);
+  ln.setAttribute("stroke","#B9B1A3"); ln.setAttribute("stroke-width",.9); ln.setAttribute("stroke-dasharray","4 4");
+  cards.appendChild(ln);
+  const g=document.createElementNS(NS,"g"); g.setAttribute("cursor","pointer");
+  const r=document.createElementNS(NS,"rect");
+  r.setAttribute("x",c.x); r.setAttribute("y",c.y); r.setAttribute("width",c.w); r.setAttribute("height",c.h);
+  r.setAttribute("fill","#8C2E23"); r.setAttribute("fill-opacity",.05);
+  r.setAttribute("stroke","#8C2E23"); r.setAttribute("stroke-width",1.1); g.appendChild(r);
+  const t1=document.createElementNS(NS,"text");
+  t1.setAttribute("x",c.x+15); t1.setAttribute("y",c.y+30); t1.setAttribute("font-size",13); t1.setAttribute("fill","#8C2E23");
+  t1.textContent=d.k; g.appendChild(t1);
+  const t2=document.createElementNS(NS,"text");
+  t2.setAttribute("x",c.x+15); t2.setAttribute("y",c.y+54); t2.setAttribute("font-size",10); t2.setAttribute("fill","#3B3630");
+  t2.textContent=d.y+"　"+d.say.slice(0,12)+"…"; g.appendChild(t2);
+  g.addEventListener("click",()=>show(i)); cards.appendChild(g);
+});
+function show(i){const d=DATA[i];document.getElementById("note").innerHTML=
+ "<b>"+d.k+"</b>　<span style=\'color:#8C2E23\'>"+d.y+"</span><br><span style=\'color:#3B3630\'>"+d.say+"</span>";}
+show(0);
+"""
+
 def sh037_sijiang():
     return page("卫之四降", "世家七　卫康叔世家　卫公—卫侯—卫君—庶人　爵降而祀不绝", SJ2_HTML,
                 "const DATA=" + json.dumps([
@@ -2388,6 +2511,27 @@ def sh039_quwo():
 
 
 
+def sh040_zhangyi():
+    return page("张仪欺楚", "世家十　楚世家　商於六百里　详醉坠车　实为六里", ZY_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "一　六百里", "say": "张仪谓楚王曰：王为仪闭关而绝齐，今使使者从仪西取秦所分楚商於之地方六百里。怀王大悦，乃置相玺于张仪，日与置酒，宣言吾复得吾商於之地。"},
+                    {"k": "二　详醉", "say": "张仪至秦，详醉坠车，称病不出三月，地不可得。楚王曰：仪以吾绝齐为尚薄邪？乃使勇士宋遗北辱齐王。齐王大怒，折楚符而合于秦。"},
+                    {"k": "三　六里", "say": "张仪乃起朝，谓楚将军曰：子何不受地？从某至某，广袤六里。楚将军曰：臣之所以见命者六百里，不闻六里。怀王大怒，兴师伐秦。"},
+                ], ensure_ascii=False) + ";\n" + ZY_JS,
+                height=420, tip="三格：许六百里、详醉不出、实予六里")
+
+
+def sh040_sanding():
+    return page("三问周鼎", "世家十　楚世家　庄王问鼎　灵王求鼎　顷襄图周　鼎不落楚", SD_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"庄王问鼎","y":"前606","say":"楚王问鼎小大轻重。王孙满对曰：在德不在鼎……德之休明，虽小必重；其奸回昏乱，虽大必轻。鼎之轻重，未可问也。"},
+                    {"k":"灵王求鼎","y":"前530","say":"灵王曰：齐、晋、鲁、卫，其封皆受宝器，我独不。今吾使使周求鼎以为分，其予我乎？"},
+                    {"k":"顷襄图周","y":"前281","say":"楚欲与齐、韩连和伐秦，因欲图周。周王赧使武公谓楚相昭子曰：三国以兵割周郊地以便输，而南器以尊楚，臣以为不然。"},
+                ], ensure_ascii=False) + ";\n" + SD_JS,
+                height=470, tip="一鼎当中，三面伸手：问、求、图；三问而鼎不落楚")
+
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -2419,6 +2563,8 @@ FIGS = {
     "sh038-b-shiluan": sh038_shiluan,
     "sh039-a-tongye": sh039_tongye,
     "sh039-b-quwo": sh039_quwo,
+    "sh040-a-zhangyi": sh040_zhangyi,
+    "sh040-b-sanding": sh040_sanding,
 }
 
 

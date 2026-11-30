@@ -1,0 +1,70 @@
+<!--h:470--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三问周鼎</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+</style></head>
+<body><div class="wrap"><h1>三问周鼎</h1><div class="subline">世家十　楚世家　庄王问鼎　灵王求鼎　顷襄图周　鼎不落楚</div><hr>
+
+<div style="max-width:830px;margin:0 auto">
+<svg id="sd" viewBox="0 0 760 440" style="width:100%;height:440px;display:block">
+  <text x="26" y="30" font-size="10.5" fill="#7C6D5C">楚之三次伸手向鼎：一次问轻重，一次求分器，一次谋图周</text>
+  <g id="cards"></g>
+  <g id="ding" stroke="#1B1A17" stroke-width="1.4" fill="none">
+    <path d="M332 178 L332 154 L352 154 L352 178"/>
+    <path d="M398 178 L398 154 L418 154 L418 178"/>
+    <path d="M320 178 Q372 166 424 178 L414 268 Q372 282 330 268 Z"/>
+    <path d="M330 268 L338 330 M372 274 L372 334 M414 268 L408 330"/>
+    <path d="M334 196 L410 196 M332 208 L412 208"/>
+    <path d="M340 226 Q352 218 364 226 T388 226 M340 244 Q352 236 364 244 T388 244"/>
+    <path d="M352 196 L352 208 M372 196 L372 208 M392 196 L392 208"/>
+  </g>
+  <text x="372" y="356" text-anchor="middle" font-size="10.5" fill="#1B1A17">周鼎</text>
+  <text x="26" y="390" font-size="10" fill="#8C2E23">王孙满曰：在德不在鼎。德之休明，虽小必重；其奸回昏乱，虽大必轻。鼎之轻重，未可问也。</text>
+  <text x="26" y="414" font-size="9.5" fill="#7C6D5C">点一卡，见《楚世家》本文；三问而鼎终不落楚</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+
+<hr><div class="tip">一鼎当中，三面伸手：问、求、图；三问而鼎不落楚</div></div>
+<script>const DATA=[{"k": "庄王问鼎", "y": "前606", "say": "楚王问鼎小大轻重。王孙满对曰：在德不在鼎……德之休明，虽小必重；其奸回昏乱，虽大必轻。鼎之轻重，未可问也。"}, {"k": "灵王求鼎", "y": "前530", "say": "灵王曰：齐、晋、鲁、卫，其封皆受宝器，我独不。今吾使使周求鼎以为分，其予我乎？"}, {"k": "顷襄图周", "y": "前281", "say": "楚欲与齐、韩连和伐秦，因欲图周。周王赧使武公谓楚相昭子曰：三国以兵割周郊地以便输，而南器以尊楚，臣以为不然。"}];
+
+const NS="http://www.w3.org/2000/svg";
+const CARDS=[
+ {x:22,y:120,w:212,h:78,tx:340,ty:220},
+ {x:526,y:66,w:212,h:78,tx:426,ty:186},
+ {x:526,y:246,w:212,h:78,tx:426,ty:272}
+];
+const cards=document.getElementById("cards");
+DATA.forEach((d,i)=>{
+  const c=CARDS[i];
+  const ln=document.createElementNS(NS,"line");
+  ln.setAttribute("x1", c.x<380? c.x+c.w : c.x);
+  ln.setAttribute("y1", c.y+c.h/2);
+  ln.setAttribute("x2", c.tx); ln.setAttribute("y2", c.ty);
+  ln.setAttribute("stroke","#B9B1A3"); ln.setAttribute("stroke-width",.9); ln.setAttribute("stroke-dasharray","4 4");
+  cards.appendChild(ln);
+  const g=document.createElementNS(NS,"g"); g.setAttribute("cursor","pointer");
+  const r=document.createElementNS(NS,"rect");
+  r.setAttribute("x",c.x); r.setAttribute("y",c.y); r.setAttribute("width",c.w); r.setAttribute("height",c.h);
+  r.setAttribute("fill","#8C2E23"); r.setAttribute("fill-opacity",.05);
+  r.setAttribute("stroke","#8C2E23"); r.setAttribute("stroke-width",1.1); g.appendChild(r);
+  const t1=document.createElementNS(NS,"text");
+  t1.setAttribute("x",c.x+15); t1.setAttribute("y",c.y+30); t1.setAttribute("font-size",13); t1.setAttribute("fill","#8C2E23");
+  t1.textContent=d.k; g.appendChild(t1);
+  const t2=document.createElementNS(NS,"text");
+  t2.setAttribute("x",c.x+15); t2.setAttribute("y",c.y+54); t2.setAttribute("font-size",10); t2.setAttribute("fill","#3B3630");
+  t2.textContent=d.y+"　"+d.say.slice(0,12)+"…"; g.appendChild(t2);
+  g.addEventListener("click",()=>show(i)); cards.appendChild(g);
+});
+function show(i){const d=DATA[i];document.getElementById("note").innerHTML=
+ "<b>"+d.k+"</b>　<span style=\'color:#8C2E23\'>"+d.y+"</span><br><span style=\'color:#3B3630\'>"+d.say+"</span>";}
+show(0);
+</script></body></html>
