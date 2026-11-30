@@ -2954,6 +2954,153 @@ def sh040_sanding():
 
 
 
+WX_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="wx" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　轼闾</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M56 152 L132 152 M64 152 L64 280 M124 152 L124 280 M56 280 L132 280"/>
+      <circle cx="96" cy="208" r="7"/><path d="M96 200 L96 194"/>
+      <path d="M84 218 L108 218 L112 262 L80 262 Z"/>
+      <path d="M84 226 L74 250 M108 226 L118 250"/>
+      <circle cx="200" cy="266" r="16"/><circle cx="200" cy="266" r="4"/>
+      <path d="M176 224 L224 224 L224 248 L176 248 Z"/>
+      <path d="M184 224 L184 248 M192 224 L192 248 M208 224 L208 248 M216 224 L216 248" stroke-width="0.9"/>
+      <path d="M224 238 L246 234 M246 228 L246 240"/>
+      <circle cx="200" cy="198" r="7"/><path d="M200 190 L200 184"/>
+      <path d="M192 208 L208 208 L204 228 L196 228 Z"/>
+      <path d="M208 210 L220 216"/>
+      <path d="M212 216 L232 212"/>
+    </g>
+    <text x="94" y="286" text-anchor="middle" font-size="8.5" fill="#7C6D5C">段干木</text>
+    <text x="196" y="296" text-anchor="middle" font-size="8.5" fill="#7C6D5C">文侯</text>
+    <text x="142" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">過其閭，未嘗不軾</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　五視</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M276 152 L380 122 L484 152"/>
+      <path d="M288 152 L288 286 M472 152 L472 286"/>
+      <path d="M272 286 L488 286"/>
+      <circle cx="316" cy="200" r="7"/><path d="M316 192 L316 186"/>
+      <path d="M308 210 L324 210 L320 266 L312 266 Z"/>
+      <path d="M308 218 L298 242 M324 218 L334 242"/>
+      <circle cx="440" cy="200" r="7"/><path d="M440 192 L440 186"/>
+      <path d="M432 210 L448 210 L444 266 L436 266 Z"/>
+      <path d="M432 218 L422 242 M448 218 L458 242"/>
+      <rect x="366" y="252" width="72" height="6"/>
+      <path d="M372 258 L372 284 M432 258 L432 284"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M374 250 L374 224 M386 250 L386 224 M398 250 L398 224 M410 250 L410 224 M422 250 L422 224"/>
+      <path d="M374 224 L422 224"/>
+    </g>
+    <text x="316" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">文侯</text>
+    <text x="440" y="292" text-anchor="middle" font-size="9" fill="#7C6D5C">李克</text>
+    <text x="398" y="216" text-anchor="middle" font-size="8" fill="#8C2E23">五視</text>
+    <text x="380" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">五者足以定之矣，何待克哉</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　驕人</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M516 286 L516 200 L720 200"/>
+      <circle cx="552" cy="226" r="7"/><path d="M552 218 L552 212"/>
+      <path d="M540 236 L564 236 L560 286 L544 286 Z"/>
+      <path d="M564 244 L578 240"/>
+      <circle cx="620" cy="268" r="15"/><circle cx="620" cy="268" r="4"/>
+      <path d="M598 230 L642 230 L642 252 L598 252 Z"/>
+      <path d="M642 242 L660 238"/>
+      <circle cx="682" cy="222" r="8"/><path d="M682 212 L682 204"/>
+      <path d="M669 234 L695 234 L701 286 L663 286 Z"/>
+      <path d="M669 244 L650 236 M695 244 L714 232"/>
+    </g>
+    <text x="552" y="304" text-anchor="middle" font-size="9" fill="#7C6D5C">子擊</text>
+    <text x="684" y="306" text-anchor="middle" font-size="9" fill="#7C6D5C">田子方</text>
+    <text x="618" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">亦貧賤者驕人耳</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《魏世家》本文；文侯之贤，在轼、在五视、在不以贵骄人</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+WX_JS = r"""
+const svg=document.getElementById("wx"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(1);
+"""
+
+QF_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="qf" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　邯鄲</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M48 286 L48 196 L60 196 L60 184 L72 184 L72 196 L84 196 L84 184 L96 184 L96 196 L108 196 L108 184 L120 184 L120 196 L132 196 L132 286"/>
+      <path d="M76 286 L76 236 Q92 222 108 236 L108 286"/>
+      <path d="M150 286 L150 210 M150 210 L164 218 L150 226"/>
+      <path d="M186 286 L186 210 M186 210 L200 218 L186 226"/>
+      <path d="M222 286 L222 210 M222 210 L236 218 L222 226"/>
+      <path d="M140 286 L246 286"/>
+    </g>
+    <text x="92" y="304" text-anchor="middle" font-size="8.5" fill="#7C6D5C">邯鄲</text>
+    <text x="196" y="300" text-anchor="middle" font-size="8.5" fill="#7C6D5C">秦軍</text>
+    <text x="142" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">二十年，秦圍邯鄲，無忌救趙</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　矯符</text>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <path d="M320 214 L320 254 L352 254 L352 242 L344 234 L352 226 L352 214 Z"/>
+      <path d="M400 214 L400 254 L368 254 L368 242 L376 234 L368 226 L368 214 Z"/>
+      <path d="M320 224 L344 224 M400 224 L376 224"/>
+    </g>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="330" cy="272" r="8"/><path d="M330 262 L330 254"/>
+      <path d="M317 284 L343 284 L337 320 L323 320 Z"/>
+      <path d="M317 292 L306 306 M343 292 L354 306"/>
+      <circle cx="400" cy="272" r="8"/><path d="M400 262 L400 254"/>
+      <path d="M387 284 L413 284 L407 320 L393 320 Z"/>
+    </g>
+    <text x="330" y="334" text-anchor="middle" font-size="8.5" fill="#7C6D5C">信陵君</text>
+    <text x="400" y="334" text-anchor="middle" font-size="8.5" fill="#7C6D5C">晉鄙</text>
+    <text x="360" y="206" text-anchor="middle" font-size="9" fill="#8C2E23">符</text>
+    <text x="380" y="190" text-anchor="middle" font-size="9" fill="#8C2E23">矯奪將軍晉鄙兵</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　河外</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M530 286 L530 210 M530 210 L546 218 L530 226"/>
+      <path d="M566 286 L566 210 M566 210 L582 218 L566 226"/>
+      <path d="M602 286 L602 210 M602 210 L618 218 L602 226"/>
+      <path d="M638 286 L638 210 M638 210 L654 218 L638 226"/>
+      <path d="M520 286 L664 286"/>
+      <circle cx="700" cy="238" r="8"/><path d="M700 228 L700 220"/>
+      <path d="M688 250 L712 250 L716 286 L684 286 Z"/>
+      <path d="M712 250 L724 240"/>
+    </g>
+    <text x="592" y="304" text-anchor="middle" font-size="8.5" fill="#7C6D5C">五國兵</text>
+    <text x="700" y="300" text-anchor="middle" font-size="8.5" fill="#7C6D5C">蒙驁</text>
+    <text x="618" y="326" text-anchor="middle" font-size="9" fill="#8C2E23">敗之河外，走蒙驁</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《魏世家》本文；窃符一节本篇只一句，详见卷七十七《魏公子列传》</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+QF_JS = WX_JS.replace('"wx"','"qf"').replace('show(1);','show(1);')
+
+
 def sh043_xiaogong():
     return page("下宫之难", "世家十三　趙世家　屠岸賈誅趙氏　杵臼程嬰藏孤　趙武復立", XG_HTML,
                 "const DATA=" + json.dumps([
@@ -2971,6 +3118,25 @@ def sh043_hufu():
                     {"k":"三　沙丘","say":"二十七年，传国于王子何，自号主父。封长子章为代安阳君，章心不服。主父及王游沙丘，异宫，章与田不礼作乱，诈以主父令召王；肥义先入，被杀。公子成、李兑起兵杀章，因围主父宫，令宫中后出者夷。主父欲出不得，又不得食，探爵鷇而食之，三月余而饿死沙丘宫。"},
                 ], ensure_ascii=False) + ";\n" + HF_JS,
                 height=620, tip="三格：议服、辩服、饿死；一变服而强，一变礼而乱")
+
+
+def sh044_wanwenhou():
+    return page("文侯礼贤", "世家十三　魏世家　過段干木之閭而軾　李克五視　田子方驕人", WX_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　轼闾","say":"文侯受子夏经艺，客段干木，过其闾，未尝不轼也。秦尝欲伐魏，或曰：魏君贤人是礼，国人称仁，上下和合，未可图也。文侯由此得誉于诸侯。"},
+                    {"k":"二　五视","say":"文侯谓李克曰：家贫则思良妻，国乱则思良相。今所置非成则璜，二子何如？李克曰：居视其所亲，富视其所与，达视其所举，穷视其所不为，贫视其所不取，五者足以定之矣，何待克哉！文侯曰：先生就舍，寡人之相定矣。魏成子为相。"},
+                    {"k":"三　骄人","say":"子击逢文侯之师田子方于朝歌，引车避，下谒。田子方不为礼。子击曰：富贵者骄人乎？且贫贱者骄人乎？子方曰：亦贫贱者骄人耳。诸侯而骄人则失其国，大夫而骄人则失其家；贫贱者行不合、言不用，则去之楚越，若脱屣然。子击不怿而去。"},
+                ], ensure_ascii=False) + ";\n" + WX_JS,
+                height=620, tip="三格：轼闾、五视、骄人；文侯之贤，在其礼与不问")
+
+def sh044_qiefu():
+    return page("窃符救赵", "世家十三　魏世家　秦圍邯鄲　矯奪晉鄙兵　河外走蒙驁", QF_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　邯郸","say":"安釐王二十年，秦围邯郸，信陵君无忌矫夺将军晋鄙兵以救赵，赵得全。无忌因留赵。本篇止此一句，其详在《魏公子列传》：侯嬴抱关、如姬窃符、朱亥椎晋鄙。"},
+                    {"k":"二　矫符","say":"无忌矫夺晋鄙兵以救赵。符者，君命之半；无忌取符于卧内，合之于将，故曰矫。以君之符，夺君之军，救君之邻——事成则为义，事败则为叛。"},
+                    {"k":"三　河外","say":"安釐王三十年，无忌归魏，率五国兵攻秦，败之河外，走蒙骜。魏太子增质于秦，秦怒欲囚之；或为增说秦王，乃止。三十四年，安釐王卒，信陵君无忌卒。"},
+                ], ensure_ascii=False) + ";\n" + QF_JS,
+                height=620, tip="三格：围邯郸、矫符夺军、河外破秦；符可矫，义不可矫")
 
 
 FIGS = {
@@ -3012,6 +3178,8 @@ FIGS = {
     "sh042-b-zichan": sh042_zichan,
     "sh043-a-xiaogong": sh043_xiaogong,
     "sh043-b-hufu": sh043_hufu,
+    "sh044-a-wanwenhou": sh044_wanwenhou,
+    "sh044-b-qiefu": sh044_qiefu,
 }
 
 
