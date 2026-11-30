@@ -3807,6 +3807,202 @@ def sh048_zhangchu():
                 height=620, tip="三格：王陈、周文、庄贾；其兴也勃，其亡也忽")
 
 
+XU_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="xu" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　魏宮</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M46 286 L46 152 M232 286 L232 152" stroke-width="0.9"/>
+      <path d="M40 152 L40 140 L238 140 L238 152" stroke-width="0.9"/>
+      <path d="M34 140 L139 118 L244 140" stroke-width="0.9"/>
+      <path d="M40 286 L240 286"/>
+      <circle cx="86" cy="212" r="7"/><path d="M86 205 L86 200"/>
+      <path d="M76 222 L96 222 L92 262 L80 262 Z"/>
+      <path d="M76 232 L64 250 M96 232 L106 250"/>
+      <text x="86" y="278" font-size="8" fill="#7C6D5C" text-anchor="middle">魏媼</text>
+      <circle cx="134" cy="208" r="7"/><path d="M134 201 L134 196"/>
+      <path d="M124 218 L144 218 L140 264 L128 264 Z"/>
+      <path d="M124 228 L112 244 M144 228 L154 244"/>
+      <text x="134" y="280" font-size="8" fill="#7C6D5C" text-anchor="middle">薄姬</text>
+      <circle cx="192" cy="206" r="8"/><path d="M192 198 L192 192"/>
+      <path d="M182 216 L202 216 L198 268 L186 268 Z"/>
+      <path d="M182 220 L166 196"/>
+      <path d="M202 232 L216 250"/>
+      <path d="M222 224 L226 218 M222 224 L228 230" stroke-width="0.8"/>
+      <text x="196" y="284" font-size="8" fill="#7C6D5C" text-anchor="middle">許負</text>
+    </g>
+    <text x="142" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">許負相薄姬</text>
+    <text x="142" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">云「當生天子」</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　織室</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M288 286 L468 286"/>
+      <path d="M296 286 L296 172 M296 172 L360 172 M360 172 L360 286" stroke-width="0.9"/>
+      <path d="M304 180 L304 270 M312 180 L312 270 M320 180 L320 270 M328 180 L328 270 M336 180 L336 270 M344 180 L344 270 M352 180 L352 270" stroke-width="0.5"/>
+      <path d="M296 172 L360 172" stroke-width="1.3"/>
+      <path d="M300 196 L356 196" stroke-width="1"/>
+      <path d="M300 200 L356 200 M300 204 L356 204" stroke-width="0.5"/>
+      <path d="M356 196 L366 190 M356 204 L366 198" stroke-width="0.6"/>
+      <path d="M376 286 L376 200 M376 200 L406 200 M406 200 L406 286" stroke-width="0.9"/>
+      <path d="M376 200 L406 200" stroke-width="1.1"/>
+      <circle cx="414" cy="212" r="7"/><path d="M414 205 L414 200"/>
+      <path d="M404 222 L424 222 L420 262 L408 262 Z"/>
+      <path d="M404 232 L394 250 M424 232 L434 250"/>
+      <text x="414" y="278" font-size="8" fill="#7C6D5C" text-anchor="middle">薄姬</text>
+      <text x="328" y="164" font-size="8" fill="#7C6D5C" text-anchor="middle">織機</text>
+
+      <path d="M440 200 L448 196 M440 210 L448 214" stroke-width="0.6"/>
+    </g>
+    <text x="380" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">薄姬輸織室</text>
+    <text x="380" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">歲餘不得幸</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　蒼龍</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M520 250 L724 250" stroke-width="0.8"/>
+      <path d="M556 240 L600 240 L606 250" stroke-width="1"/>
+      <circle cx="548" cy="228" r="7"/>
+      <path d="M556 236 L604 236 L606 250" stroke-width="1.2"/>
+      <path d="M606 250 L612 244" stroke-width="0.8"/>
+      <path d="M566 216 Q596 186 626 216 Q656 246 688 214" stroke-width="1.4"/>
+      <path d="M688 214 Q700 204 706 216 M688 214 Q696 226 704 222" stroke-width="1"/>
+      <path d="M566 216 Q560 208 566 200" stroke-width="1"/>
+      <path d="M636 206 L640 196 M654 214 L658 202" stroke-width="0.7"/>
+      <text x="612" y="164" font-size="8" fill="#7C6D5C" text-anchor="middle">蒼龍據腹</text>
+      <text x="576" y="270" font-size="8" fill="#7C6D5C" text-anchor="middle">薄姬</text>
+      <path d="M640 262 L660 262" stroke-width="0.8"/>
+    </g>
+    <text x="618" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">夢蒼龍據吾腹</text>
+    <text x="618" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">一幸生男，是為代王</text>
+  </g>
+  <path d="M520 300 L520 302" fill="none" stroke="#B9B1A3" stroke-width="0.6"/>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+XU_JS = r"""
+const svg=document.getElementById("xu"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(1);
+"""
+
+YI_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="yi" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　誤置</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M56 286 L232 286" stroke-width="0.8"/>
+      <path d="M96 182 L96 276 M118 182 L118 276 M140 182 L140 276 M162 182 L162 276 M184 182 L184 276" stroke-width="0.6"/>
+      <path d="M90 182 L190 182" stroke-width="1.2"/>
+      <path d="M90 276 L190 276" stroke-width="0.9"/>
+      <text x="140" y="172" font-size="8" fill="#7C6D5C" text-anchor="middle">籍　趙／代</text>
+      <text x="120" y="240" font-size="8" fill="#7C6D5C" text-anchor="middle">趙</text>
+      <text x="176" y="240" font-size="8" fill="#7C6D5C" text-anchor="middle">代</text>
+      <circle cx="60" cy="216" r="7"/>
+      <path d="M50 226 L70 226 L66 266 L54 266 Z"/>
+      <path d="M50 234 L40 250 M70 234 L80 250"/>
+      <path d="M52 218 L48 228 M68 218 L72 228" stroke-width="0.7"/>
+      <circle cx="212" cy="196" r="8"/><path d="M212 188 L212 182"/>
+      <path d="M202 206 L222 206 L218 258 L206 258 Z"/>
+      <path d="M202 216 L192 204"/>
+      <path d="M192 204 L196 210 M192 204 L198 202" stroke-width="0.7"/>
+      <path d="M222 218 L232 240"/>
+      <text x="212" y="276" font-size="8" fill="#7C6D5C" text-anchor="middle">宦者</text>
+      <text x="60" y="282" font-size="8" fill="#7C6D5C" text-anchor="middle">竇姬</text>
+    </g>
+    <text x="130" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">必置我籍趙之伍中</text>
+    <text x="130" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">宦者忘之，誤置代伍</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　奪婚</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M280 286 L480 286" stroke-width="0.8"/>
+      <path d="M300 250 Q330 210 360 250 L300 250" stroke-width="1.1"/>
+      <path d="M306 244 Q330 222 354 244" stroke-width="0.7"/>
+      <path d="M330 214 L330 206 M324 208 L336 208" stroke-width="0.8"/>
+      <text x="330" y="266" font-size="8" fill="#7C6D5C" text-anchor="middle">龜甲</text>
+      <path d="M368 200 L376 246 M384 198 L390 244 M400 202 L404 240" stroke-width="0.8"/>
+      <text x="386" y="266" font-size="8" fill="#7C6D5C" text-anchor="middle">蓍</text>
+      <circle cx="430" cy="204" r="8"/><path d="M430 196 L430 190"/>
+      <path d="M420 214 L440 214 L436 264 L424 264 Z"/>
+      <path d="M420 224 L410 240 M440 224 L450 238"/>
+      <text x="422" y="288" font-size="8" fill="#7C6D5C" text-anchor="middle">臧兒</text>
+      <circle cx="466" cy="212" r="7"/>
+      <path d="M456 222 L476 222 L472 262 L460 262 Z"/>
+      <path d="M456 230 L444 246 M476 230 L486 244"/>
+      <text x="484" y="288" font-size="8" fill="#7C6D5C" text-anchor="middle">金氏</text>
+    </g>
+    <text x="376" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">卜曰「兩女皆當貴」</text>
+    <text x="376" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">乃奪金氏，內之太子宮</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　圖畫</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M520 286 L724 286" stroke-width="0.8"/>
+      <path d="M532 150 L640 150 L640 250 L532 250 Z" stroke-width="0.9"/>
+      <path d="M532 150 L540 142 L648 142 L640 150" stroke-width="0.7"/>
+      <path d="M536 246 L636 246" stroke-width="0.6"/>
+      <circle cx="566" cy="196" r="6"/>
+      <path d="M556 204 L576 204 L572 236 L560 236 Z" stroke-width="0.9"/>
+      <circle cx="598" cy="216" r="4.5"/>
+      <path d="M590 222 L606 222 L604 240 L592 240 Z" stroke-width="0.8"/>
+      <path d="M574 216 Q586 208 590 222" stroke-width="1"/>
+      <text x="586" y="166" font-size="8" fill="#7C6D5C" text-anchor="middle">周公負成王</text>
+      <text x="618" y="272" font-size="8" fill="#7C6D5C" text-anchor="middle">畫工圖之</text>
+      <circle cx="690" cy="252" r="7"/>
+      <path d="M680 260 L700 260 L696 272 L684 272 Z"/>
+      <path d="M680 258 L694 252 M700 258 L712 248" stroke-width="0.9"/>
+      <text x="700" y="286" font-size="8" fill="#7C6D5C" text-anchor="middle">夫人叩頭</text>
+      <path d="M652 236 L656 232 M652 244 L656 248" stroke-width="0.6"/>
+    </g>
+    <text x="618" y="306" text-anchor="middle" font-size="9" fill="#8C2E23">圖畫周公負成王</text>
+    <text x="618" y="328" text-anchor="middle" font-size="9" fill="#8C2E23">「趣行，女不得活」</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+YI_JS = r"""
+const svg=document.getElementById("yi"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh049_xufu():
+    return page("許負與蒼龍", "世家十九　外戚世家　當生天子　薄姬輸織室　一幸生男", XU_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　魏宮","say":"薄太后，父吴人，姓薄氏，秦时与故魏王宗家女魏媪通，生薄姬。及诸侯畔秦，魏豹立为魏王，而魏媪内其女于魏宫。媪之许负所相，相薄姬，云「当生天子」。"},
+                    {"k":"二　织室","say":"豹初与汉击楚，及闻许负言，心独喜，因背汉而畔，中立，更与楚连和。汉使曹参等击虏魏王豹，以其国为郡，而薄姬输织室。豹已死，汉王入织室，见薄姬有色，诏内后宫，岁余不得幸。"},
+                    {"k":"三　苍龙","say":"始姬少时，与管夫人、赵子儿相爱，约曰「先贵无相忘」。已而两人先幸，相与笑薄姬初时约。汉王闻之，问其故，心惨然，怜薄姬，是日召而幸之。薄姬曰「昨暮夜妾梦苍龙据吾腹」，高帝曰「此贵征也，吾为女遂成之」。一幸生男，是为代王。"},
+                ], ensure_ascii=False) + ";\n" + XU_JS,
+                height=620, tip="三格：魏宫许负一相、织室岁余不幸、苍龙一梦；一句话定四十年")
+
+def sh049_yixian():
+    return page("一线之柄", "世家十九　外戚世家　誤置代伍　兩女皆當貴　周公負成王", YI_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　误置","say":"窦太后，赵之清河观津人也。吕太后时，窦姬以良家子入宫侍太后。太后出宫人以赐诸王，各五人，窦姬与在行中。窦姬家在清河，欲如赵近家，请其主遣宦者吏「必置我籍赵之伍中」。宦者忘之，误置其籍代伍中。籍奏，诏可，当行。"},
+                    {"k":"二　夺婚","say":"王太后，槐里人，母曰臧儿。臧儿者，故燕王臧荼孙也。臧儿长女嫁为金王孙妇，生一女矣，而臧儿卜筮之，曰「两女皆当贵」。因欲奇两女，乃夺金氏。金氏怒，不肯予决，乃内之太子宫。"},
+                    {"k":"三　图画","say":"上居甘泉宫，召画工图画周公负成王也。于是左右群臣知武帝意欲立少子也。后数日，帝谴责钩弋夫人。夫人脱簪珥叩头。帝曰「引持去，送掖庭狱」，夫人还顾，帝曰「趣行，女不得活」。夫人死云阳宫。"},
+                ], ensure_ascii=False) + ";\n" + YI_JS,
+                height=620, tip="三格：宦者一笔、臧儿一卜、武帝一图；三朝之柄，系于一线")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -3856,6 +4052,8 @@ FIGS = {
     "sh047-b-chencai": sh047_chencai,
     "sh048-a-dazexiang": sh048_dazexiang,
     "sh048-b-zhangchu": sh048_zhangchu,
+    "sh049-a-xufu": sh049_xufu,
+    "sh049-b-yixian": sh049_yixian,
 }
 
 
