@@ -2610,6 +2610,156 @@ show(3);
 """
 
 
+HQ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="panels" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　誓</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M48 128 L48 296 L128 296 L128 128"/>
+      <path d="M48 128 L48 116 L64 116 L64 128 M72 128 L72 116 L88 116 L88 128 M96 128 L96 116 L112 116 L112 128"/>
+      <path d="M70 296 L70 200 Q88 184 106 200 L106 296"/>
+      <circle cx="152" cy="182" r="8"/><path d="M152 168 L152 160"/>
+      <path d="M140 194 L164 194 L158 250 L146 250 Z"/>
+      <path d="M140 202 L130 226 M164 202 L174 226"/>
+      <path d="M166 214 L178 206 L184 224 L172 232 Z"/>
+      <circle cx="208" cy="250" r="10"/><circle cx="208" cy="250" r="2"/>
+      <circle cx="240" cy="250" r="10"/><circle cx="240" cy="250" r="2"/>
+      <path d="M196 214 L248 214 L248 240 L196 240 Z"/>
+      <path d="M196 226 L186 230"/>
+    </g>
+    <text x="88" y="312" text-anchor="middle" font-size="8.5" fill="#7C6D5C">城潁之門</text>
+    <text x="222" y="274" text-anchor="middle" font-size="8.5" fill="#7C6D5C">母車</text>
+    <text x="142" y="326" text-anchor="middle" font-size="9" fill="#7C6D5C">遷母於城潁　誓曰：不至黃泉，毋相見也</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　獻食</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="318" cy="168" r="9"/><path d="M318 152 L318 144"/>
+      <path d="M304 182 L332 182 L325 248 L311 248 Z"/>
+      <path d="M304 192 L294 220 M332 192 L342 220"/>
+      <circle cx="448" cy="172" r="9"/><path d="M448 156 L448 148"/>
+      <path d="M434 186 L462 186 L455 248 L441 248 Z"/>
+      <path d="M434 196 L424 222 M462 196 L472 222"/>
+      <rect x="350" y="250" width="62" height="7"/>
+      <path d="M358 257 L358 282 M404 257 L404 282"/>
+      <path d="M368 250 Q368 234 381 234 Q394 234 394 250"/>
+      <path d="M373 234 L373 228 M389 234 L389 228"/>
+    </g>
+    <text x="318" y="272" text-anchor="middle" font-size="9" fill="#7C6D5C">潁考叔</text>
+    <text x="448" y="272" text-anchor="middle" font-size="9" fill="#7C6D5C">莊公</text>
+    <text x="381" y="296" text-anchor="middle" font-size="8.5" fill="#7C6D5C">食</text>
+    <text x="380" y="326" text-anchor="middle" font-size="9" fill="#7C6D5C">臣有母，請君食賜臣母</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　隧</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M532 296 L532 200 Q618 146 704 200 L704 296"/>
+      <path d="M556 296 L556 212 Q618 172 680 212 L680 296"/>
+      <path d="M532 200 L556 212 M704 200 L680 212"/>
+    </g>
+    <g fill="none" stroke="#8C2E23" stroke-width="1.1">
+      <circle cx="598" cy="226" r="9"/>
+      <path d="M584 240 L612 240 L605 292 L591 292 Z"/>
+      <circle cx="644" cy="226" r="9"/>
+      <path d="M630 240 L658 240 L651 292 L637 292 Z"/>
+    </g>
+    <text x="598" y="310" text-anchor="middle" font-size="9" fill="#8C2E23">母</text>
+    <text x="644" y="310" text-anchor="middle" font-size="9" fill="#8C2E23">莊公</text>
+    <text x="618" y="328" text-anchor="middle" font-size="9" fill="#7C6D5C">穿地至黃泉，隧而相見</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《郑世家》本文；一誓既出，遂穿地及泉</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+HQ_JS = r"""
+const svg=document.getElementById("panels"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(2);
+"""
+
+SC_HTML = r"""
+<div style="max-width:830px;margin:0 auto">
+<svg id="sc" viewBox="0 0 760 400" style="width:100%;height:400px;display:block">
+  <text x="24" y="28" font-size="10.5" fill="#7C6D5C">子产三相：对季札以礼、对韩宣子以德、对晋平公以博物</text>
+  <g id="cards"></g>
+  <g stroke="#1B1A17" stroke-width="1.1" fill="none">
+    <path d="M112 164 L112 116 L124 102 L136 116 L136 164"/>
+    <path d="M124 110 L124 162"/>
+    <path d="M106 164 L142 164 L142 172 L106 172 Z"/>
+    <path d="M362 168 Q348 142 364 116 Q372 104 380 94 Q390 118 392 136 Q394 156 376 168 Z"/>
+    <path d="M376 160 Q366 146 372 132 Q380 146 378 160"/>
+    <path d="M356 172 L398 172"/>
+    <circle cx="592" cy="116" r="2.6"/><circle cx="618" cy="128" r="2.6"/><circle cx="644" cy="114" r="2.6"/>
+    <path d="M592 106 L592 100 M592 126 L592 132 M586 110 L580 106 M598 122 L604 126
+          M618 118 L618 112 M618 138 L618 144 M612 122 L606 118 M624 134 L630 138
+          M644 104 L644 98 M644 124 L644 130 M638 108 L632 104 M650 120 L656 124"/>
+  </g>
+  <text x="24" y="352" font-size="10" fill="#8C2E23">「子產仁人，鄭所以存者子產也」　及聞子產死，孔子為泣曰：古之遺愛也</text>
+  <text x="24" y="376" font-size="9.5" fill="#7C6D5C">点一卡，见《郑世家》本文；三对一断：礼、德、博物</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+SC_JS = r"""
+const NS="http://www.w3.org/2000/svg";
+const POS=[{x:24,y:52},{x:280,y:52},{x:536,y:52}];
+const cards=document.getElementById("cards");
+DATA.forEach((d,i)=>{
+  const c=POS[i], w=200, h=250;
+  const g=document.createElementNS(NS,"g"); g.setAttribute("cursor","pointer");
+  const r=document.createElementNS(NS,"rect");
+  r.setAttribute("x",c.x); r.setAttribute("y",c.y); r.setAttribute("width",w); r.setAttribute("height",h);
+  r.setAttribute("fill","#8C2E23"); r.setAttribute("fill-opacity",.05);
+  r.setAttribute("stroke","#8C2E23"); r.setAttribute("stroke-width",1.1); g.appendChild(r);
+  const t1=document.createElementNS(NS,"text");
+  t1.setAttribute("x",c.x+100); t1.setAttribute("y",c.y+186); t1.setAttribute("font-size",14);
+  t1.setAttribute("text-anchor","middle"); t1.setAttribute("fill","#8C2E23");
+  t1.textContent=d.k; g.appendChild(t1);
+  const t2=document.createElementNS(NS,"text");
+  t2.setAttribute("x",c.x+100); t2.setAttribute("y",c.y+212); t2.setAttribute("font-size",10.5);
+  t2.setAttribute("text-anchor","middle"); t2.setAttribute("fill","#1B1A17");
+  t2.textContent=d.line; g.appendChild(t2);
+  const t3=document.createElementNS(NS,"text");
+  t3.setAttribute("x",c.x+100); t3.setAttribute("y",c.y+234); t3.setAttribute("font-size",9.5);
+  t3.setAttribute("text-anchor","middle"); t3.setAttribute("fill","#3B3630");
+  t3.textContent=d.q; g.appendChild(t3);
+  g.addEventListener("click",()=>show(i)); cards.appendChild(g);
+});
+function show(i){const d=DATA[i];document.getElementById("note").innerHTML=
+ "<b>"+d.k+"</b>　<span style='color:#8C2E23'>"+d.line+"</span><br><span style='color:#3B3630'>"+d.say+"</span>";}
+show(0);
+"""
+
+
+def sh042_huangquan():
+    return page("黄泉见母", "世家十二　鄭世家　遷母城潁　潁考叔獻食　穿地及泉", HQ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　誓","say":"莊公遷其母武姜於城潁，誓言曰：不至黃泉，毋相見也。居歲餘，已悔思母。"},
+                    {"k":"二　獻食","say":"潁谷之考叔有獻於公，公賜食。考叔曰：臣有母，請君食賜臣母。莊公曰：我甚思母，惡負盟，柰何？考叔曰：穿地至黃泉，則相見矣。"},
+                    {"k":"三　隧","say":"於是遂從之，見母。莊公入而賦：大隧之中，其樂也融融。姜出而賦：大隧之外，其樂也泄泄。遂為母子如初。"},
+                ], ensure_ascii=False) + ";\n" + HQ_JS,
+                height=520, tip="三格：一誓、一獻、一隧；誓在口，泉在地")
+
+
+def sh042_zichan():
+    return page("子产三对", "世家十二　鄭世家　季札告以禮　韓宣子問以德　平公疾非神祟", SC_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"对季札　礼","line":"子为政，必以礼","q":"不然，郑将败","say":"吴使延陵季子于郑，见子产如旧交，谓子产曰：郑之执政者侈，难将至，政将及子。子为政，必以礼；不然，郑将败。子产厚遇季子。"},
+                    {"k":"对韩宣子　德","line":"为政必以德","q":"毋忘所以立　郑火，不如修德","say":"四年，晋昭公卒，其六卿强，公室卑。子产谓韩宣子曰：为政必以德，毋忘所以立。六年，郑火，公欲禳之。子产曰：不如修德。"},
+                    {"k":"对平公　博物","line":"疾非神祟","q":"饮食哀乐女色所生也","say":"郑使子产于晋，问平公疾。平公曰：卜而曰实沈、台骀为祟。子产对以实沈为参神、台骀为汾洮神，然后曰：若君疾，饮食哀乐女色所生也。平公及叔向曰：善，博物君子也！"},
+                ], ensure_ascii=False) + ";\n" + SC_JS,
+                height=580, tip="三卡：礼、德、博物；孔子闻其死，泣曰古之遗爱")
+
+
 def sh041_xuandan():
     return page("悬胆", "世家十一　越王句踐世家　置膽於坐　坐臥仰膽　飲食嘗膽", XD_HTML,
                 height=580, tip="一梁一胆一人：胆悬于坐，仰而尝之")
@@ -2682,6 +2832,8 @@ FIGS = {
     "sh040-b-sanding": sh040_sanding,
     "sh041-a-xuandan": sh041_xuandan,
     "sh041-b-sizhiren": sh041_sizhiren,
+    "sh042-a-huangquan": sh042_huangquan,
+    "sh042-b-zichan": sh042_zichan,
 }
 
 

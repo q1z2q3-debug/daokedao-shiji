@@ -1,0 +1,68 @@
+<!--h:580--><!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子产三对</title><style>
+:root{--ink:#1B1A17;--dark:#3B3630;--light:#B9B1A3;--red:#8C2E23;--gold:#A8843C;--paper:#F7F4EE}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.wrap{padding:18px 22px 8px}
+h1{font-size:22px;letter-spacing:5px;text-align:center;margin:6px 0 2px;font-weight:600}
+.subline{text-align:center;font-size:12px;color:var(--dark);letter-spacing:1.5px;margin-bottom:10px}
+hr{border:0;border-top:1px solid var(--gold);opacity:.45;margin:10px 0}
+.tip{font-size:12.5px;color:var(--dark);letter-spacing:.5px}
+</style></head>
+<body><div class="wrap"><h1>子产三对</h1><div class="subline">世家十二　鄭世家　季札告以禮　韓宣子問以德　平公疾非神祟</div><hr>
+
+<div style="max-width:830px;margin:0 auto">
+<svg id="sc" viewBox="0 0 760 400" style="width:100%;height:400px;display:block">
+  <text x="24" y="28" font-size="10.5" fill="#7C6D5C">子产三相：对季札以礼、对韩宣子以德、对晋平公以博物</text>
+  <g id="cards"></g>
+  <g stroke="#1B1A17" stroke-width="1.1" fill="none">
+    <path d="M112 164 L112 116 L124 102 L136 116 L136 164"/>
+    <path d="M124 110 L124 162"/>
+    <path d="M106 164 L142 164 L142 172 L106 172 Z"/>
+    <path d="M362 168 Q348 142 364 116 Q372 104 380 94 Q390 118 392 136 Q394 156 376 168 Z"/>
+    <path d="M376 160 Q366 146 372 132 Q380 146 378 160"/>
+    <path d="M356 172 L398 172"/>
+    <circle cx="592" cy="116" r="2.6"/><circle cx="618" cy="128" r="2.6"/><circle cx="644" cy="114" r="2.6"/>
+    <path d="M592 106 L592 100 M592 126 L592 132 M586 110 L580 106 M598 122 L604 126
+          M618 118 L618 112 M618 138 L618 144 M612 122 L606 118 M624 134 L630 138
+          M644 104 L644 98 M644 124 L644 130 M638 108 L632 104 M650 120 L656 124"/>
+  </g>
+  <text x="24" y="352" font-size="10" fill="#8C2E23">「子產仁人，鄭所以存者子產也」　及聞子產死，孔子為泣曰：古之遺愛也</text>
+  <text x="24" y="376" font-size="9.5" fill="#7C6D5C">点一卡，见《郑世家》本文；三对一断：礼、德、博物</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+
+<hr><div class="tip">三卡：礼、德、博物；孔子闻其死，泣曰古之遗爱</div></div>
+<script>const DATA=[{"k": "对季札　礼", "line": "子为政，必以礼", "q": "不然，郑将败", "say": "吴使延陵季子于郑，见子产如旧交，谓子产曰：郑之执政者侈，难将至，政将及子。子为政，必以礼；不然，郑将败。子产厚遇季子。"}, {"k": "对韩宣子　德", "line": "为政必以德", "q": "毋忘所以立　郑火，不如修德", "say": "四年，晋昭公卒，其六卿强，公室卑。子产谓韩宣子曰：为政必以德，毋忘所以立。六年，郑火，公欲禳之。子产曰：不如修德。"}, {"k": "对平公　博物", "line": "疾非神祟", "q": "饮食哀乐女色所生也", "say": "郑使子产于晋，问平公疾。平公曰：卜而曰实沈、台骀为祟。子产对以实沈为参神、台骀为汾洮神，然后曰：若君疾，饮食哀乐女色所生也。平公及叔向曰：善，博物君子也！"}];
+
+const NS="http://www.w3.org/2000/svg";
+const POS=[{x:24,y:52},{x:280,y:52},{x:536,y:52}];
+const cards=document.getElementById("cards");
+DATA.forEach((d,i)=>{
+  const c=POS[i], w=200, h=250;
+  const g=document.createElementNS(NS,"g"); g.setAttribute("cursor","pointer");
+  const r=document.createElementNS(NS,"rect");
+  r.setAttribute("x",c.x); r.setAttribute("y",c.y); r.setAttribute("width",w); r.setAttribute("height",h);
+  r.setAttribute("fill","#8C2E23"); r.setAttribute("fill-opacity",.05);
+  r.setAttribute("stroke","#8C2E23"); r.setAttribute("stroke-width",1.1); g.appendChild(r);
+  const t1=document.createElementNS(NS,"text");
+  t1.setAttribute("x",c.x+100); t1.setAttribute("y",c.y+186); t1.setAttribute("font-size",14);
+  t1.setAttribute("text-anchor","middle"); t1.setAttribute("fill","#8C2E23");
+  t1.textContent=d.k; g.appendChild(t1);
+  const t2=document.createElementNS(NS,"text");
+  t2.setAttribute("x",c.x+100); t2.setAttribute("y",c.y+212); t2.setAttribute("font-size",10.5);
+  t2.setAttribute("text-anchor","middle"); t2.setAttribute("fill","#1B1A17");
+  t2.textContent=d.line; g.appendChild(t2);
+  const t3=document.createElementNS(NS,"text");
+  t3.setAttribute("x",c.x+100); t3.setAttribute("y",c.y+234); t3.setAttribute("font-size",9.5);
+  t3.setAttribute("text-anchor","middle"); t3.setAttribute("fill","#3B3630");
+  t3.textContent=d.q; g.appendChild(t3);
+  g.addEventListener("click",()=>show(i)); cards.appendChild(g);
+});
+function show(i){const d=DATA[i];document.getElementById("note").innerHTML=
+ "<b>"+d.k+"</b>　<span style='color:#8C2E23'>"+d.line+"</span><br><span style='color:#3B3630'>"+d.say+"</span>";}
+show(0);
+</script></body></html>
