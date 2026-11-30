@@ -232,6 +232,44 @@ def junxian():
 
 FIGS["sh017-a-jun-guo"] = junxian
 
+def hou_di():
+    s = head("侯第谱", "表六　高祖功臣侯者年表　百四十有三　太初见侯五", "十八")
+    cell, nx, ny = 18, 13, 11
+    x0, y0 = 120, 196
+    s.append(t(x0 + nx * cell / 2, y0 - 30, "功臣侯百四十有三", 8.6, INK, "middle", "bold"))
+    s.append(t(x0 + nx * cell / 2, y0 - 14, "一格一侯", 7.4, DARK, "middle"))
+    for k in range(nx * ny):
+        r, c = divmod(k, nx)
+        x, y = x0 + c * cell, y0 + r * cell
+        alive = (k % 29 == 2)
+        if alive:
+            s.append('<rect x="%.1f" y="%.1f" width="%d" height="%d" fill="%s" opacity="0.46" stroke="%s" stroke-width="0.5"/>'
+                     % (x + 1, y + 1, cell - 2, cell - 2, RED, RED))
+        else:
+            s.append('<rect x="%.1f" y="%.1f" width="%d" height="%d" fill="none" stroke="%s" stroke-width="0.45"/>'
+                     % (x + 1, y + 1, cell - 2, cell - 2, LIGHT))
+    s.append(t(x0 + nx * cell / 2, y0 + ny * cell + 20, "太初百年之间，见侯五", 8.4, RED, "middle"))
+    s.append(t(x0 + nx * cell / 2, y0 + ny * cell + 38, "余皆坐法陨命亡国", 7.6, DARK, "middle"))
+    bx, base, unit = 400, 394, 0.0035
+    s.append(line(bx, base, bx + 200, base, 0.5, INK))
+    for i, (lab, hu, note) in enumerate([("初封", 10000, "大侯不过万家"), ("文景", 40000, "萧曹绛灌至四万")]):
+        h = hu * unit
+        x = bx + 26 + i * 74
+        s.append('<rect x="%.1f" y="%.1f" width="44" height="%.1f" fill="%s" opacity="0.30" stroke="%s" stroke-width="0.4"/>'
+                 % (x, base - h, h, RED, INK))
+        s.append(t(x + 22, base - h - 8, lab, 8.0, INK, "middle", "bold"))
+        s.append(t(x + 22, base + 16, note, 7.4, DARK, "middle"))
+    s.append(t(bx + 92, base - 172, "户", 8.0, DARK, "middle"))
+    s.append(line(60, 442, 700, 442, 0.3, GOLD))
+    s.append(t(380, 464, "封爵之誓：使河如带，泰山若厉，国以永宁，爰及苗裔", 8.4, DARK, "middle"))
+    s.append(t(380, 492, "始未尝不欲固其根本，而枝叶稍陵夷衰微", 9.0, RED, "middle", "bold", 0.4))
+    s.append(t(380, 518, "图 · 侯第", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh018-a-hou-di"] = hou_di
+
+
 
 
 
