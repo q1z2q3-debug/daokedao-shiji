@@ -201,6 +201,38 @@ def kedu():
 
 FIGS["sh016-a-ke-du"] = kedu
 
+def junxian():
+    s = head("郡国百格", "表五　汉兴以来诸侯王年表　汉郡十五 → 八九十", "十七")
+    def grid(cx, cy, fill_n, label, sub):
+        cell, n = 15, 10
+        size = cell * n
+        x0, y0 = cx - size / 2, cy - size / 2
+        s.append('<rect x="%.1f" y="%.1f" width="%d" height="%d" fill="none" stroke="%s" stroke-width="0.6"/>'
+                 % (x0, y0, size, size, INK))
+        for k in range(n * n):
+            r, c = divmod(k, n)
+            x, y = x0 + c * cell, y0 + r * cell
+            if k < fill_n:
+                s.append('<rect x="%.1f" y="%.1f" width="%d" height="%d" fill="%s" opacity="0.34"/>'
+                         % (x, y, cell, cell, RED))
+            s.append(line(x, y, x + cell, y, 0.16, LIGHT))
+            s.append(line(x, y, x, y + cell, 0.16, LIGHT))
+        s.append(t(cx, y0 + size + 20, label, 8.6, INK, "middle", "bold"))
+        s.append(t(cx, y0 + size + 36, sub, 7.4, DARK, "middle"))
+    grid(258, 296, 15, "高祖末：汉郡十五", "同姓九国据山以东，大者五六郡")
+    grid(512, 296, 85, "太初：汉郡八九十", "诸侯大国不过十余城，小侯数十里")
+    s.append(t(385, 246, "一百格示天下", 7.2, DARK, "middle"))
+    s.append(t(385, 420, "赤者汉郡，白者诸侯", 8.0, DARK, "middle"))
+    s.append(line(60, 440, 700, 440, 0.3, GOLD))
+    s.append(t(380, 462, "推恩分子弟：齐分为七、赵分为六、梁分为五、淮南分三", 8.2, DARK, "middle"))
+    s.append(t(380, 490, "强本干，弱枝叶——削之者，非削其名，削其地", 9.0, RED, "middle", "bold", 0.4))
+    s.append(t(380, 516, "图 · 郡国", 8.0, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh017-a-jun-guo"] = junxian
+
+
 
 
 
