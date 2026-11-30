@@ -3430,6 +3430,161 @@ def sh045_shangdang():
                 height=620, tip="三格：道绝、献地、长平；嫁祸者亦不免于祸")
 
 
+JG_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="jg" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　黎鉏</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M44 286 L44 160 L128 136 L212 160 L212 286"/>
+      <path d="M44 176 L212 176"/>
+      <circle cx="86" cy="206" r="7"/><path d="M86 198 L86 192"/>
+      <path d="M76 216 L96 216 L92 262 L80 262 Z"/>
+      <path d="M96 224 L110 240"/>
+      <circle cx="168" cy="206" r="7"/><path d="M168 198 L168 192"/>
+      <path d="M158 216 L178 216 L174 262 L162 262 Z"/>
+      <path d="M158 224 L146 236 M178 224 L190 236"/>
+      <rect x="120" y="240" width="34" height="44"/>
+      <path d="M128 240 L128 284 M137 240 L137 284 M146 240 L146 284"/>
+    </g>
+    <text x="86" y="280" text-anchor="middle" font-size="8.5" fill="#7C6D5C">景公</text>
+    <text x="168" y="280" text-anchor="middle" font-size="8.5" fill="#7C6D5C">黎鉏</text>
+    <text x="120" y="306" text-anchor="middle" font-size="8.5" fill="#7C6D5C">簡</text>
+    <text x="128" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">魯用孔丘，其勢危齊</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　夾谷</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M280 286 L280 262 L300 262 L300 250 L320 250 L320 238 L440 238 L440 250 L460 250 L460 262 L480 262 L480 286"/>
+      <circle cx="330" cy="204" r="7"/><path d="M330 196 L330 190"/>
+      <path d="M320 214 L340 214 L336 234 L324 234 Z"/>
+      <circle cx="418" cy="204" r="7"/><path d="M418 196 L418 190"/>
+      <path d="M408 214 L428 214 L424 234 L412 234 Z"/>
+      <circle cx="374" cy="188" r="7"/><path d="M374 180 L374 174"/>
+      <path d="M364 198 L384 198 L380 234 L368 234 Z"/>
+      <path d="M384 202 L392 174 M392 174 L406 182 M364 204 L356 242"/>
+      <path d="M462 286 L462 218 M462 218 L484 226 L462 234"/>
+      <path d="M290 286 L290 224 M290 224 L308 232 L290 240"/>
+      <ellipse cx="404" cy="270" rx="12" ry="7"/>
+    </g>
+    <text x="330" y="252" text-anchor="middle" font-size="8.5" fill="#7C6D5C">魯君</text>
+    <text x="418" y="252" text-anchor="middle" font-size="8.5" fill="#7C6D5C">齊侯</text>
+    <text x="374" y="252" text-anchor="middle" font-size="8.5" fill="#7C6D5C">孔子</text>
+    <text x="374" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">歷階而登，舉袂而言</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　歸田</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <path d="M524 216 L524 184 L548 184 L548 216"/>
+      <path d="M524 184 L524 172 M532 184 L532 172 M540 184 L540 172 L548 184 L548 172"/>
+      <path d="M530 216 L530 198 Q536 192 542 198 L542 216"/>
+      <path d="M562 216 L562 184 L586 184 L586 216"/>
+      <path d="M562 184 L562 172 M570 184 L570 172 M578 184 L578 172 L586 184 L586 172"/>
+      <path d="M568 216 L568 196 Q574 190 580 196 L580 216"/>
+      <path d="M600 216 L600 184 L624 184 L624 216"/>
+      <path d="M600 184 L600 172 M608 184 L608 172 M616 184 L616 172 L624 184 L624 172"/>
+      <path d="M606 216 L606 198 Q612 192 618 198 L618 216"/>
+      <path d="M520 262 L628 262"/>
+      <path d="M632 240 L664 240 M656 234 L664 240 L656 246"/>
+      <path d="M668 286 L668 214 M668 214 L690 222 L668 230"/>
+      <path d="M644 286 L700 286"/>
+    </g>
+    <text x="546" y="232" text-anchor="middle" font-size="8" fill="#7C6D5C">鄆</text>
+    <text x="584" y="232" text-anchor="middle" font-size="8" fill="#7C6D5C">汶陽</text>
+    <text x="622" y="232" text-anchor="middle" font-size="8" fill="#7C6D5C">龜陰</text>
+    <text x="672" y="304" text-anchor="middle" font-size="8.5" fill="#7C6D5C">魯</text>
+    <text x="576" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">歸所侵魯之田以謝過</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《孔子世家》本文；夹谷一会，以礼折齐</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+JG_JS = r"""
+const svg=document.getElementById("jg"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(1);
+"""
+
+CC_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="cc" viewBox="0 34 760 356" style="width:100%;height:356px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="88" font-size="10" fill="#8C2E23">一　圍</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <ellipse cx="142" cy="216" rx="86" ry="56" stroke-dasharray="8 7"/>
+      <circle cx="118" cy="204" r="6"/><path d="M118 197 L118 192"/>
+      <path d="M109 213 L127 213 L124 244 L112 244 Z"/>
+      <rect x="136" y="222" width="30" height="24"/>
+      <path d="M142 222 L142 246 M150 222 L150 246 M158 222 L158 246"/>
+      <circle cx="190" cy="204" r="6"/><path d="M190 197 L190 192"/>
+      <path d="M181 213 L199 213 L196 244 L184 244 Z"/>
+      <circle cx="72" cy="254" r="6"/><path d="M72 247 L72 242"/>
+      <path d="M63 263 L81 263 L78 290 L66 290 Z"/>
+      <path d="M96 268 L96 232 M96 232 L104 238 L96 244"/>
+      <path d="M214 268 L214 232 M214 232 L222 238 L214 244"/>
+      <path d="M60 286 L226 286"/>
+    </g>
+    <text x="118" y="266" text-anchor="middle" font-size="8" fill="#7C6D5C">孔子</text>
+    <text x="190" y="266" text-anchor="middle" font-size="8" fill="#7C6D5C">弟子</text>
+    <text x="96" y="320" text-anchor="middle" font-size="8" fill="#7C6D5C">徒役</text>
+    <text x="150" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">相與發徒役圍孔子於野</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="88" font-size="10" fill="#8C2E23">二　弦歌</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="352" cy="200" r="7"/><path d="M352 192 L352 186"/>
+      <path d="M342 210 L362 210 L358 258 L346 258 Z"/>
+      <path d="M342 218 L322 236 M362 218 L380 236"/>
+      <path d="M312 240 L396 240 M312 240 L312 260 L396 260 L396 240"/>
+      <path d="M318 240 L318 260 M330 240 L330 260 M342 240 L342 260 M354 240 L354 260 M366 240 L366 260 M378 240 L378 260"
+            stroke-width="0.8"/>
+      <circle cx="300" cy="276" r="6"/><path d="M291 285 L309 285 L306 292 L294 292 Z"/>
+      <circle cx="404" cy="276" r="6"/><path d="M395 285 L413 285 L410 292 L398 292 Z"/>
+      <path d="M282 292 L428 292"/>
+    </g>
+    <text x="352" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">孔子</text>
+    <text x="296" y="304" text-anchor="middle" font-size="8" fill="#7C6D5C">從者病</text>
+    <text x="406" y="304" text-anchor="middle" font-size="8" fill="#7C6D5C">從者病</text>
+    <text x="354" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">講誦弦歌不衰</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="66" width="228" height="272" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="88" font-size="10" fill="#8C2E23">三　不容</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.1">
+      <circle cx="560" cy="200" r="7"/><path d="M560 192 L560 186"/>
+      <path d="M550 210 L570 210 L566 258 L554 258 Z"/>
+      <path d="M570 218 L586 232"/>
+      <circle cx="666" cy="204" r="7"/><path d="M666 196 L666 190"/>
+      <path d="M656 214 L676 214 L672 258 L660 258 Z"/>
+      <path d="M656 222 L642 238 M676 222 L690 238"/>
+      <rect x="620" y="228" width="30" height="36"/>
+      <path d="M626 228 L626 264 M634 228 L634 264 M642 228 L642 264"/>
+      <path d="M532 272 L706 272"/>
+    </g>
+    <text x="560" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">孔子</text>
+    <text x="666" y="276" text-anchor="middle" font-size="8" fill="#7C6D5C">顏回</text>
+    <text x="634" y="286" text-anchor="middle" font-size="8" fill="#7C6D5C">簡</text>
+    <text x="620" y="330" text-anchor="middle" font-size="9" fill="#8C2E23">不容何病，不容然後見君子</text>
+  </g>
+  <line x1="28" y1="346" x2="732" y2="346" stroke="#D8D1C3"/>
+  <text x="28" y="366" font-size="9.5" fill="#7C6D5C">点任一格，见《孔子世家》本文；绝粮七日，弦歌不衰</text>
+</svg>
+<div id="note" style="font-size:13px;line-height:1.9;border-top:1px solid #D8D1C3;padding-top:8px;min-height:52px"></div>
+</div>
+"""
+
+CC_JS = JG_JS.replace('"jg"', '"cc"').replace("show(1);", "show(0);")
+
+
 def sh046_chenwan():
     return page("田氏之兴", "世家十六　田敬仲完世家　觀之否　完奔齊　鳳皇于蜚", CW_HTML,
                 "const DATA=" + json.dumps([
@@ -3447,6 +3602,25 @@ def sh046_qiwang():
                     {"k":"三　松柏","say":"四十四年，秦兵击齐，齐王听相后胜计，不战，以兵降秦，秦虏王建，迁之共，遂灭齐为郡。齐人歌之曰「松耶柏耶？住建共者客耶」，疾建用客之不详也。"},
                 ], ensure_ascii=False) + ";\n" + QW_JS,
                 height=620, tip="三格：济西、爱粟、松柏；得齐以德，失齐以吝")
+
+
+def sh047_jiagu():
+    return page("夹谷之会", "世家十七　孔子世家　黎鉏進言　歷階而登　歸田謝過", JG_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　黎鉏","say":"定公十年春，鲁及齐平。齐大夫黎鉏言于景公曰「鲁用孔丘，其势危齐」，乃使使告鲁为好会，会于夹谷。定公且以乘车好往；孔子摄相事，曰「有文事者必有武备」，请具左右司马。"},
+                    {"k":"二　夹谷","say":"会齐侯夹谷，为坛位，土阶三等，以会遇之礼相见。齐有司请奏四方之乐，旍旄羽袚矛戟剑拨鼓噪而至；孔子趋而进，历阶而登，不尽一等，举袂而言曰「吾两君为好会，夷狄之乐何为于此」。景公心怍，麾而去之。"},
+                    {"k":"三　归田","say":"齐又请奏宫中之乐，优倡侏儒为戏而前，孔子曰「匹夫而营惑诸侯者罪当诛」，有司加法焉。景公惧而动，归而大恐，乃归所侵鲁之郓、汶阳、龟阴之田以谢过。"},
+                ], ensure_ascii=False) + ";\n" + JG_JS,
+                height=620, tip="三格：黎鉏、夹谷、归田；以礼折齐，不出一兵")
+
+def sh047_chencai():
+    return page("陈蔡之间", "世家十七　孔子世家　徒役圍於野　絕糧弦歌　三問而後笑", CC_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　围","say":"孔子迁于蔡三岁，吴伐陈，楚救陈。闻孔子在陈蔡之间，楚使人聘孔子。陈蔡大夫谋曰「孔子用于楚，则陈蔡用事大夫危矣」，乃相与发徒役围孔子于野，不得行，绝粮，从者病，莫能兴。"},
+                    {"k":"二　弦歌","say":"孔子讲诵弦歌不衰。子路愠见曰「君子亦有穷乎」，孔子曰「君子固穷，小人穷斯滥矣」。子贡色作；孔子曰「赐，尔以予为多学而识之者与」，曰「非也，予一以贯之」。"},
+                    {"k":"三　不容","say":"孔子召子路、子贡、颜回三问「吾道非邪，吾何为于此」。颜回曰「夫子之道至大，故天下莫能容。虽然，夫子推而行之，不容何病，不容然后见君子」；孔子欣然而笑曰「有是哉颜氏之子！使尔多财，吾为尔宰」。"},
+                ], ensure_ascii=False) + ";\n" + CC_JS,
+                height=620, tip="三格：围、弦歌、不容；道之不行，已知之矣")
 
 
 FIGS = {
@@ -3494,6 +3668,8 @@ FIGS = {
     "sh045-b-shangdang": sh045_shangdang,
     "sh046-a-chenwan": sh046_chenwan,
     "sh046-b-qiwang": sh046_qiwang,
+    "sh047-a-jiagu": sh047_jiagu,
+    "sh047-b-chencai": sh047_chencai,
 }
 
 
