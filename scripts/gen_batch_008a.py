@@ -421,6 +421,38 @@ def li_zhi_qi():
 
 FIGS["sh023-a-yu-shi"] = li_zhi_qi
 
+def wu_yin():
+    old = F.BANNER
+    F.BANNER = "八　书"
+    s = head("五音双配", "书二　乐书　宫动脾而和正圣　宫为君商为臣", "二十四")
+    F.BANNER = old
+    cols = [("宫", "脾", "圣", "君"), ("商", "肺", "义", "臣"), ("角", "肝", "仁", "民"),
+            ("徵", "心", "礼", "事"), ("羽", "肾", "智", "物")]
+    yin_y, body_y, she_y = 236, 300, 356
+    s.append(t(380, 178, "五音　配　五藏　配　五德", 8.2, DARK, "middle"))
+    s.append(t(380, 400, "五音　配　君臣民事物", 8.2, DARK, "middle"))
+    s.append(line(96, 214, 664, 214, 0.4, LIGHT))
+    s.append(line(96, 384, 664, 384, 0.4, LIGHT))
+    for i, (yin, zang, de, shi) in enumerate(cols):
+        x = 150 + i * 116
+        s.append(t(x, yin_y, yin, 17, INK, "middle", "bold"))
+        s.append(t(x, body_y, zang, 8.4, DARK, "middle"))
+        s.append(t(x, body_y + 16, "和正" + de, 7.4, RED, "middle"))
+        s.append(line(x, 320, x, 344, 0.3, GOLD))
+        s.append('<rect x="%.1f" y="%d" width="56" height="22" fill="none" stroke="%s" stroke-width="0.6"/>'
+                 % (x - 28, she_y, INK))
+        s.append(t(x, she_y + 15, shi, 8.2, INK, "middle"))
+    s.append(line(60, 430, 700, 430, 0.3, GOLD))
+    s.append(t(380, 452, "五者不乱，则无怗懘之音", 8.6, INK, "middle"))
+    s.append(t(380, 472, "乐者，音之所由生也，其本在人心之感于物也", 7.8, DARK, "middle"))
+    s.append(t(380, 486, "乐所以内辅正心，外异贵贱", 8.8, RED, "middle", "bold", 0.4))
+    s.append(t(380, 510, "图 · 五音", 7.6, DARK, "middle"))
+    return "".join(s)
+
+
+FIGS["sh024-a-wu-yin"] = wu_yin
+
+
 
 
 
