@@ -1015,6 +1015,145 @@ if(renderer){
 """
 
 
+def sh030_qianfa():
+    three = open(os.path.join(VENDOR, "three.min.js"), encoding="utf-8").read()
+    orbit = open(os.path.join(VENDOR, "OrbitControls.js"), encoding="utf-8").read()
+    html = page("五铢钱", "书八　平准书　半两四铢　白金三品　赤侧当五　上林三官", QF_HTML, height=560,
+                tip="汉钱四变：文帝四铢半两，武帝三铢、白金三品、五铢；五铢行世最久，周郭其下以防磨鋊")
+    html = html.replace("</body></html>",
+                        "<script>" + three + "</script><script>" + orbit + "</script><script>" + QF_JS + "</script></body></html>")
+    return html
+
+
+def sh030_pingzhun():
+    return page("三路财源", "书八　平准书　盐铁官营　算缗告缗　均输平准", PZ_HTML,
+                "const DATA=" + json.dumps([
+                    {"k": "盐铁", "x": 170, "y": 110, "say": "敢私铸铁器煮盐者，釱左趾，没入其器物；使孔仅、东郭咸阳乘传举行天下盐铁。"},
+                    {"k": "缗钱", "x": 170, "y": 310, "say": "率缗钱二千而一算；杨可告缗遍天下，中家以上大抵皆遇告。"},
+                    {"k": "均输平准", "x": 170, "y": 210, "say": "置平准于京师，都受天下委输；贵即卖之，贱则买之。"},
+                    {"k": "大农", "x": 400, "y": 160, "say": "大农以均输调盐铁助赋，故能赡之；山东漕益岁六百万石。"},
+                    {"k": "水衡少府", "x": 400, "y": 280, "say": "及杨可告缗钱，上林财物众，乃令水衡主上林；上林既充满，益广。"},
+                    {"k": "军费", "x": 640, "y": 105, "say": "捕斩首虏之士受赐黄金二十余万斤；汉军之士马死者十余万，兵甲之财转漕之费不与焉。"},
+                    {"k": "赈灾", "x": 640, "y": 200, "say": "山东被水菑，民多饥乏，乃徙贫民于关以西及充朔方以南新秦中，七十余万口，衣食皆仰给县官。"},
+                    {"k": "宫室巡幸", "x": 640, "y": 300, "say": "乃作柏梁台，高数十丈；宫室之修，由此日丽。"},
+], ensure_ascii=False) + ";\n" + PZ_JS,
+                height=500, tip="盐铁、缗钱、均输三路所入，皆以给军费、赈灾、宫室巡幸；财路既开，本末之辨亦在其中")
+
+
+QF_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="stage" style="width:100%;height:400px;border:1px solid #B9B1A3;background:linear-gradient(#F3EFE7,#E6DFD2)"></div>
+<div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:#3B3630">
+  <span>拖动旋转 · 滚轮缩放</span>
+  <button id="btnA" style="font:inherit;padding:3px 10px;border:1px solid #B9B1A3;background:#F7F4EE;cursor:pointer">正视</button>
+  <span id="read" style="color:#8C2E23">点钱面，见其制</span>
+</div>
+</div>
+"""
+
+QF_JS = r"""
+const W=()=>stage.clientWidth,H=()=>400;
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xF3EFE7);
+const camera=new THREE.PerspectiveCamera(36,W()/H(),0.1,500);
+let renderer=null;
+try{renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:"low-power"});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(W(),H());stage.appendChild(renderer.domElement);}catch(e){renderer=null;}
+
+if(!renderer){
+  const ns='http://www.w3.org/2000/svg';
+  const sv=document.createElementNS(ns,'svg'); sv.setAttribute('viewBox','0 0 760 400');
+  sv.style.width='100%'; sv.style.height='400px';
+  const el=(t,a,txt)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);if(txt!==undefined)n.textContent=txt;return n;};
+  const coin=(cx,cy,r,half,label,note)=>{
+    sv.appendChild(el('circle',{cx,cy,r,fill:'none',stroke:'#1B1A17','stroke-width':1.6}));
+    sv.appendChild(el('circle',{cx,cy,r:r-6,fill:'none',stroke:'#A8843C','stroke-width':.8}));
+    sv.appendChild(el('rect',{x:cx-half,y:cy-half,width:half*2,height:half*2,fill:'#F3EFE7',stroke:'#1B1A17','stroke-width':1.2}));
+    sv.appendChild(el('text',{x:cx-half-20,y:cy+6,'text-anchor':'middle','font-size':19,fill:'#1B1A17'},'五'));
+    sv.appendChild(el('text',{x:cx+half+20,y:cy+6,'text-anchor':'middle','font-size':19,fill:'#1B1A17'},'銖'));
+    sv.appendChild(el('text',{x:cx,y:cy+r+22,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},label));
+    sv.appendChild(el('text',{x:cx,y:cy+r+38,'text-anchor':'middle','font-size':9.5,fill:'#3B3630'},note));
+  };
+  coin(300,205,108,28,'五銖','上林三官　周郭其下');
+  sv.appendChild(el('text',{x:560,y:210,'text-anchor':'middle','font-size':10.5,fill:'#8C2E23'},'无 WebGL'));
+  sv.appendChild(el('text',{x:560,y:230,'text-anchor':'middle','font-size':10,fill:'#3B3630'},'退为正视白描'));
+  sv.appendChild(el('text',{x:380,y:372,'text-anchor':'middle','font-size':10,fill:'#7C6D5C'},'自半两、三铢、赤侧，终定于五铢；方孔者，贯钱之绳所过'));
+  stage.appendChild(sv); btnA.style.display='none'; read.textContent='正视白描：周郭、方孔、五銖';
+}
+
+if(renderer){
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE8E2D6,1.05));
+  const dl=new THREE.DirectionalLight(0xffffff,0.6); dl.position.set(3,8,9); scene.add(dl);
+  const bronze=new THREE.MeshStandardMaterial({color:0xA8843C,metalness:.55,roughness:.42});
+  const shape=new THREE.Shape(); shape.absarc(0,0,1,0,Math.PI*2,false);
+  const hole=new THREE.Path();
+  hole.moveTo(-.2,-.2); hole.lineTo(.2,-.2); hole.lineTo(.2,.2); hole.lineTo(-.2,.2); hole.lineTo(-.2,-.2);
+  shape.holes.push(hole);
+  const geo=new THREE.ExtrudeGeometry(shape,{depth:.09,bevelEnabled:true,bevelThickness:.03,bevelSize:.03,bevelSegments:2,curveSegments:48});
+  const coin=new THREE.Mesh(geo,bronze); coin.rotation.x=-Math.PI/2.15; coin.position.y=0.1; scene.add(coin);
+  const rim=new THREE.Mesh(new THREE.TorusGeometry(1.0,.035,12,64),bronze);
+  rim.rotation.x=Math.PI/2.15; rim.position.y=0.02; scene.add(rim);
+
+  const controls=new THREE.OrbitControls(camera,renderer.domElement);
+  controls.enableDamping=true; controls.dampingFactor=.08; controls.minDistance=2.2; controls.maxDistance=8;
+  camera.position.set(0.6,2.6,3.4); controls.target.set(0,0,0); controls.update();
+  btnA.onclick=()=>{camera.position.set(0.6,2.6,3.4);controls.target.set(0,0,0);controls.update();};
+  renderer.domElement.addEventListener('pointerdown',()=>{read.textContent='五銖：周郭其下，令不可磨取鋊焉';read.style.color='#1B1A17';});
+  function tick(){requestAnimationFrame(tick);controls.update();renderer.render(scene,camera);}
+  tick();
+  addEventListener('resize',()=>{camera.aspect=W()/H();camera.updateProjectionMatrix();renderer.setSize(W(),H());});
+}
+"""
+
+PZ_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<div id="map" style="height:410px"></div>
+<div id="panel" style="font-size:13px;line-height:1.9;min-height:58px;border-top:1px solid #D8D1C3;padding-top:8px"></div>
+</div>
+"""
+
+PZ_JS = r"""
+const NS='http://www.w3.org/2000/svg';
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('viewBox','0 0 760 410');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+svg.style.width='100%';svg.style.height='410px';svg.style.display='block';
+const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e;};
+const DEF=document.createElementNS(NS,'defs');
+DEF.innerHTML='<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8C2E23"/></marker>';
+svg.appendChild(DEF);
+const arrow=(x1,y1,x2,y2)=>{
+  svg.appendChild(el('line',{x1,y1,x2,y2,stroke:'#8C2E23','stroke-width':1,'stroke-opacity':.65,'marker-end':'url(#ar)'}));
+};
+const box=(d,i,cls)=>{
+  const g=el('rect',{x:d.x-62,y:d.y-17,width:124,height:34,rx:3,fill:'#F7F4EE',stroke:'#1B1A17','stroke-width':1.1});
+  g.setAttribute('data-i',i); g.style.cursor='pointer'; svg.appendChild(g);
+  const t=el('text',{x:d.x,y:d.y+5,'text-anchor':'middle','font-size':11,fill:'#1B1A17'},d.k);
+  t.setAttribute('data-i',i); t.style.cursor='pointer'; svg.appendChild(t);
+};
+svg.appendChild(el('text',{x:170,y:38,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},'三路所入'));
+svg.appendChild(el('text',{x:400,y:38,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},'所司'));
+svg.appendChild(el('text',{x:640,y:38,'text-anchor':'middle','font-size':11,fill:'#8C2E23'},'三处所出'));
+
+DATA.forEach((d,i)=>box(d,i));
+// 入线
+arrow(232,110,338,158); arrow(232,210,338,178); arrow(232,310,338,282);
+// 出线
+arrow(462,150,578,108); arrow(462,168,578,198); arrow(462,280,578,300);
+svg.appendChild(el('text',{x:400,y:230,'text-anchor':'middle','font-size':9.5,fill:'#7C6D5C'},'「縣官大空」→「用益饒矣」'));
+svg.appendChild(el('text',{x:60,y:392,'font-size':9.5,fill:'#7C6D5C'},'三条财路皆起于「縣官大空」，三处所出皆归「兵革數動」与「天子巡狩」。'));
+document.getElementById('map').appendChild(svg);
+const panel=document.getElementById('panel');
+function show(i){
+  const d=DATA[i];
+  panel.innerHTML='<b>'+d.k+'</b><br><span style="color:#3B3630">《平准书》：「'+d.say+'」</span>';
+}
+svg.addEventListener('click',e=>{
+  const i=e.target.getAttribute && e.target.getAttribute('data-i');
+  if(i!==null && i!==undefined) show(+i);
+});
+show(0);
+"""
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -1026,6 +1165,8 @@ FIGS = {
     "sh028-b-sici": sh028_sici,
     "sh029-a-hedao": sh029_hedao,
     "sh029-b-kou": sh029_kou,
+    "sh030-a-qianfa": sh030_qianfa,
+    "sh030-b-pingzhun": sh030_pingzhun,
 }
 
 
