@@ -4901,6 +4901,158 @@ svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[da
 show(0);
 """
 
+# -*- coding: utf-8 -*-
+L55A_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="lh" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　鐵椎</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M94 194 L144 194 L152 206 L152 274 L144 286 L94 286 L86 274 L86 206 Z" stroke-width="1.2"/>
+      <path d="M94 214 L144 214 M94 234 L144 234 M94 254 L144 254 M94 274 L144 274" stroke-width="0.4"/>
+      <path d="M152 226 L214 234 L214 248 L152 242 Z" stroke-width="1"/>
+      <path d="M152 234 L214 241" stroke-width="0.4"/>
+    </g>
+    <text x="119" y="182" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">百二十斤</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">良與客狙擊秦皇帝博浪沙中</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">誤中副車</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　履</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M300 254 L300 286 M372 254 L372 286" stroke-width="1"/>
+      <path d="M288 246 L384 246 L384 256 L288 256 Z" stroke-width="1.1"/>
+      <path d="M296 246 L296 234 M318 246 L318 234 M340 246 L340 234 M362 246 L362 234 M382 246 L382 234" stroke-width="0.6"/>
+      <path d="M292 234 L386 234" stroke-width="0.9"/>
+      <path d="M318 286 L320 270 Q330 262 346 266 L354 272 L370 272 L370 286 Z" stroke-width="1"/>
+      <path d="M322 276 L352 278 M320 282 L366 282" stroke-width="0.4"/>
+      <circle cx="424" cy="212" r="8"/>
+      <path d="M412 221 L436 221 L444 286 L404 286 Z" stroke-width="0.9"/>
+      <path d="M414 234 L434 236 M412 250 L440 252 M410 266 L444 268" stroke-width="0.35"/>
+      <path d="M414 234 L400 248 M436 234 L450 246" stroke-width="0.7"/>
+    </g>
+    <text x="344" y="228" font-size="8" fill="#8C2E23" text-anchor="middle" stroke="none">圯</text>
+    <text x="424" y="190" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">圯上老父</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">直墮其履圯下，顧謂良曰</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">「孺子，下取履！」</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　前箸</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M560 244 L690 244 L690 254 L560 254 Z" stroke-width="1.1"/>
+      <path d="M572 254 L572 286 M678 254 L678 286" stroke-width="1"/>
+      <path d="M574 222 L618 222 L610 244 L582 244 Z" stroke-width="1"/>
+      <path d="M572 222 L620 222" stroke-width="0.6"/>
+      <path d="M584 236 L608 236" stroke-width="0.4"/>
+      <path d="M612 236 L684 230 M612 242 L684 236" stroke-width="0.9"/>
+    </g>
+    <text x="656" y="218" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">前箸</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">臣請藉前箸為大王籌之</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">輟食吐哺，罵曰豎儒</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+L55B_HTML = r"""
+<div style="max-width:820px;margin:0 auto">
+<svg id="lt" viewBox="0 30 760 364" style="width:100%;height:364px;display:block">
+  <g data-i="0" cursor="pointer">
+    <rect x="28" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="42" y="84" font-size="10" fill="#8C2E23" stroke="none">一　辭封</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M40 286 L244 286" stroke-width="0.7"/>
+      <path d="M92 234 L156 234 L156 286 L92 286 Z" stroke-width="1.2"/>
+      <path d="M92 248 L156 248" stroke-width="0.4"/>
+      <path d="M104 234 L104 220 L144 220 L144 234" stroke-width="1"/>
+      <path d="M114 220 L114 234 M134 220 L134 234" stroke-width="0.5"/>
+      <path d="M144 226 Q178 216 176 246 Q174 272 192 270" stroke-width="0.8"/>
+      <path d="M190 280 L204 284 M190 280 L196 292" stroke-width="0.6"/>
+    </g>
+    <text x="124" y="276" font-size="12" fill="#8C2E23" text-anchor="middle" stroke="none">留</text>
+    <text x="168" y="210" font-size="8" fill="#7C6D5C" text-anchor="middle" stroke="none">綬</text>
+    <text x="142" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">願封留足矣，不敢當三萬戶</text>
+    <text x="142" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">乃封張良為留侯</text>
+  </g>
+  <g data-i="1" cursor="pointer">
+    <rect x="266" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="280" y="84" font-size="10" fill="#8C2E23" stroke="none">二　不將</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M276 286 L484 286" stroke-width="0.7"/>
+      <path d="M322 210 L322 286 L374 286 L374 210 Z" stroke-width="1.2"/>
+      <path d="M374 210 L392 226 L374 242 L392 258 L374 274 L374 286" stroke-width="1"/>
+      <path d="M374 224 L394 240" stroke-width="0.4"/>
+      <path d="M334 230 L334 262 M346 230 L346 262 M358 228 L358 264" stroke-width="0.4"/>
+    </g>
+    <text x="348" y="194" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">符</text>
+    <text x="380" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">良未嘗有戰鬬功</text>
+    <text x="380" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">常為畫策，未嘗特將</text>
+  </g>
+  <g data-i="2" cursor="pointer">
+    <rect x="504" y="62" width="228" height="280" fill="none" stroke="#B9B1A3"/>
+    <text x="518" y="84" font-size="10" fill="#8C2E23" stroke="none">三　辟穀</text>
+    <g fill="none" stroke="#1B1A17" stroke-width="1.2">
+      <path d="M516 286 L724 286" stroke-width="0.7"/>
+      <path d="M596 286 L600 210" stroke-width="1.2"/>
+      <path d="M600 226 L566 206 M600 226 L634 208" stroke-width="0.9"/>
+      <path d="M600 250 L574 238 M600 262 L630 250" stroke-width="0.8"/>
+      <path d="M566 206 L556 200 M566 206 L560 214 M634 208 L644 200 M634 208 L646 214" stroke-width="0.5"/>
+      <path d="M660 286 L656 268 L668 262 L680 270 L686 286 Z" stroke-width="1"/>
+      <path d="M700 286 L696 274 L708 270 L718 278 L720 286 Z" stroke-width="0.9"/>
+      <path d="M540 190 Q548 182 556 190 M632 178 Q640 170 648 178" stroke-width="0.5"/>
+    </g>
+    <text x="600" y="196" font-size="9" fill="#8C2E23" text-anchor="middle" stroke="none">赤松</text>
+    <text x="618" y="310" text-anchor="middle" font-size="10" fill="#8C2E23" stroke="none">願棄人間事，欲從赤松子游</text>
+    <text x="618" y="330" text-anchor="middle" font-size="9" fill="#7C6D5C" stroke="none">乃學辟穀，道引輕身</text>
+  </g>
+</svg>
+<div id="note" style="margin-top:8px;padding:10px 14px;border-top:1px solid #B9B1A3;
+ font-size:13px;line-height:1.9;min-height:96px;color:#3B3630"></div>
+</div>
+"""
+
+L55A_JS = r"""
+const svg=document.getElementById("lh"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+L55B_JS = r"""
+const svg=document.getElementById("lt"),note=document.getElementById("note");
+function show(i){const d=DATA[i];note.innerHTML="<b>"+d.k+"</b><br><span style='color:#3B3630'>"+d.say+"</span>";}
+svg.addEventListener("click",e=>{const g=e.target.closest?e.target.closest("g[data-i]"):null;if(g)show(+g.getAttribute("data-i"));});
+show(0);
+"""
+
+
+def sh055_sanwu():
+    return page("三物", "世家二十五　留侯世家　鐵椎　履　前箸", L55A_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　铁椎","say":"良尝学礼淮阳，东见仓海君，得力士，为铁椎重百二十斤。秦皇帝东游，良与客狙击博浪沙中，误中副车。秦大索天下，良乃更名姓，亡匿下邳。"},
+                    {"k":"二　履","say":"良步游下邳圯上，一老父衣褐，直堕其履圯下，曰「孺子，下取履！」良鄂然，欲殴之；为其老，彊忍，下取履。父曰「履我！」良因长跪履之，父以足受，笑而去。"},
+                    {"k":"三　前箸","say":"汉王方食，曰「子房前！客有为吾计桡楚权者」。良曰「谁为陛下画此计者？陛下事去矣」。王曰「何哉？」良对曰「臣请藉前箸为大王筹之」。……王辍食吐哺，骂曰「竖儒，几败而公事」，令趣销印。"},
+                ], ensure_ascii=False) + ";\n" + L55A_JS,
+                height=620, tip="三格：铁椎、履、前箸；三物皆在手中")
+
+def sh055_santui():
+    return page("三退", "世家二十五　留侯世家　辭封　不將　辟穀", L55B_HTML,
+                "const DATA=" + json.dumps([
+                    {"k":"一　辞封","say":"汉六年封功臣，良未尝有战鬬功。高帝曰「自择齐三万户」。良曰「始臣起下邳，与上会留，此天以臣授陛下。臣愿封留足矣，不敢当三万户」。乃封为留侯。"},
+                    {"k":"二　不将","say":"张良多病，未尝特将也，常为画策，时时从汉王。高帝曰「运筹策帷帐中，决胜千里外，子房功也」。"},
+                    {"k":"三　辟谷","say":"留侯称曰「以三寸舌为帝者师，封万户，位列侯，此布衣之极，于良足矣。愿弃人间事，欲从赤松子游耳」。乃学辟谷，道引轻身。高帝崩，吕后德之，彊食之曰「何至自苦如此」，留侯不得已，彊听而食。"},
+                ], ensure_ascii=False) + ";\n" + L55B_JS,
+                height=620, tip="三格：辞三万户而取留、未尝特将、辟谷从赤松")
+
+
 FIGS = {
     "sh025-a-san-fen": sh025_sunyi,
     "sh025-b-bian-zhong": sh025_bianzhong,
@@ -4961,6 +5113,8 @@ FIGS = {
     "sh053-b-ziqu": sh053_ziqu,
     "sh054-a-sanjie": sh054_sanjie,
     "sh054-b-qingjing": sh054_qingjing,
+    "sh055-a-sanwu": sh055_sanwu,
+    "sh055-b-santui": sh055_santui,
     "sh051-b-cetui": sh051_tiansheng,
 }
 
